@@ -180,6 +180,16 @@ const episodes = [
 		image: '/images/hami/episodes/EmdY-7tIWR4.avif',
 		copy: '四人で山林キャンプへ。火起こしに奮闘しながら、ハミがごろっと具材のカレー作りに挑む。',
 		youtubeId: 'EmdY-7tIWR4',
+	},
+	{
+		no: 'MIRU DAY',
+		episodeNumberUnconfirmed: true,
+		title: 'ミルちゃんの1日編',
+		food: 'ランボー／ターミナルクラッカー',
+		image: '/images/hami/mil-day/mil-day-youtube-thumbnail.avif',
+		copy: 'ぐうたらなミルちゃんの一日。メイド喫茶では、映画を元ネタにした二つの注文が届きます。',
+		youtubeId: 'hK8jtmv5EY8',
+		recipeHref: '/hami-preview/recipes/miru-day-food-guide/',
 		isLatest: true,
 	},
 ];
@@ -387,7 +397,7 @@ const siteUrl = Astro.site ?? new URL('https://niku.studio');
 const canonicalUrl = new URL('/hami-preview/', siteUrl).toString();
 const pageTitle = 'ハミちゃんの日常飯 | 日常系ごはんアニメ特設サイト';
 const pageDescription =
-	`ハミちゃんの日常飯は、食べることが大好きなハミちゃん、無口で食欲旺盛なミルちゃん、激辛に強く猫舌なあくたんを中心に、中華飯店の店主・林素も食卓を囲む日常系ごはんアニメです。公開済みの本編${mainEpisodeCount}本、広島旅行特別編、対応する家庭向けレシピを案内しています。最新本編は「山林のカレー編（前編）」です。`;
+	`ハミちゃんの日常飯は、食べることが大好きなハミちゃん、無口で食欲旺盛なミルちゃん、激辛に強く猫舌なあくたんを中心に、中華飯店の店主・林素も食卓を囲む日常系ごはんアニメです。公開済みの本編${mainEpisodeCount}本、広島旅行特別編、対応する家庭向けレシピを案内しています。最新本編は「ミルちゃんの1日編」です。`;
 const pageKeywords = [
 	'ハミちゃんの日常飯',
 	'ハミちゃん',
@@ -418,6 +428,9 @@ const pageKeywords = [
 	'チャーハン',
 	'カタ焼きそば',
 	'キャンプカレー',
+	'ミルちゃんの1日編',
+	'ランボー',
+	'ターミナルクラッカー',
 	'広島旅行',
 	'もみじ饅頭',
 	'広島お好み焼き',
@@ -517,9 +530,10 @@ const hamiStructuredData = {
 			},
 			breadcrumb: { '@id': `${canonicalUrl}#breadcrumb` },
 			datePublished: '2026-06-03',
-			dateModified: '2026-10-09',
+			dateModified: '2026-10-23',
 			relatedLink: [
 				new URL('/hami-preview/recipes/', siteUrl).toString(),
+				new URL('/hami-preview/recipes/miru-day-food-guide/', siteUrl).toString(),
 				new URL('/hami-preview/recipes/hiroshima-gourmet/', siteUrl).toString(),
 				new URL('/hami-preview/hiroshima/', siteUrl).toString(),
 				new URL('/hami-preview/fanworks/', siteUrl).toString(),
@@ -836,6 +850,9 @@ const hamiStructuredData = {
 						<a class="watch-direct-link" href={youtubeWatchUrl(latestEpisode.youtubeId)} target="_blank" rel="noreferrer">
 							YouTubeで直接見る <span aria-hidden="true">↗</span>
 						</a>
+						<a class="watch-direct-link" href="/hami-preview/recipes/miru-day-food-guide/">
+							作中メニュー案内を見る <span aria-hidden="true">→</span>
+						</a>
 					</div>
 					<div class="watch-picks" aria-label="おすすめエピソード">
 						{watchPicks.map((pick) => (
@@ -898,7 +915,10 @@ const hamiStructuredData = {
 							<span><small>HAMICHAN RECIPE COLLECTION</small><strong>家庭向けレシピをひらく</strong></span>
 							<b aria-hidden="true">→</b>
 						</a>
-						<p class="recipe-spotlight-note">対応する回でわかることと、家庭向けに補った分量・手順を分けて掲載しています。</p>
+						<p class="recipe-spotlight-note">
+							対応する回でわかることと、家庭向けに補った分量・手順を分けて掲載しています。
+							<a href="/hami-preview/recipes/miru-day-food-guide/">ミルちゃんの1日編の作中メニュー案内はこちら。</a>
+						</p>
 					</div>
 
 					<div class="recipe-spotlight-showcase" aria-label="オムライス、焼き餃子、激辛ラーメンと、ハミちゃん、ミルちゃん、あくたん">
@@ -1217,6 +1237,7 @@ const hamiStructuredData = {
 			<nav aria-label="Footer navigation">
 				<a href="#top">ページ上部へ</a>
 				<a href="/hami-preview/recipes/">全{recipeCount}レシピ</a>
+				<a href="/hami-preview/recipes/miru-day-food-guide/">ミルちゃんの1日・作中メニュー案内</a>
 				<a href="/hami-preview/hiroshima/">広島旅行特別編</a>
 				<a href="/hami-preview/recipes/hiroshima-gourmet/">広島編の食べもの案内</a>
 				<a href="/hami-preview/fanworks/">二次創作ガイドライン</a>

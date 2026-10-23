@@ -1006,5 +1006,23 @@
     "height": 720,
     "bytes": 228337,
     "hasAlpha": false
+  },
+  "/images/hami/mil-day/rambo-eggs.avif": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 72289,
+    "hasAlpha": false
+  },
+  "/images/hami/mil-day/terminal-crackers.avif": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 48505,
+    "hasAlpha": false
+  },
+  "/images/hami/mil-day/mil-day-youtube-thumbnail.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 121827,
+    "hasAlpha": false
   }
 }

@@ -1,0 +1,205 @@
+---
+import HamiImage from '../../../components/hami/HamiImage.astro';
+import HamiRecipeLayout from '../../../layouts/HamiRecipeLayout.astro';
+
+const canonicalPath = '/hami-preview/recipes/miru-day-food-guide/';
+const title = 'ミルちゃんの1日編・作中メニュー案内 | ハミちゃんの日常飯';
+const description =
+	'「ハミちゃんの日常飯 ミルちゃんの1日編」に登場する「ランボー」と「ターミナルクラッカー」を、作中での提供と元ネタの映画とともに紹介するページです。';
+const youtubeVideoId = 'hK8jtmv5EY8';
+const youtubeUrl = `https://www.youtube.com/watch?v=${youtubeVideoId}`;
+const siteUrl = Astro.site ?? Astro.url.origin;
+const canonicalUrl = new URL(canonicalPath, siteUrl).href;
+const heroImageUrl = new URL('/images/hami/mil-day/mil-day-youtube-thumbnail.avif', siteUrl).href;
+const youtubeThumbnailUrl = new URL('/images/hami/mil-day/mil-day-youtube-thumbnail.jpg', siteUrl).href;
+
+const menuItems = [
+	{
+		id: 'rambo',
+		order: '01',
+		label: 'MAID CAFE · ORDER 01',
+		name: 'ランボー',
+		image: '/images/hami/mil-day/rambo-eggs.avif',
+		description:
+			'メイド喫茶で客が注文した一杯。ミルちゃんは透明なジョッキに生卵を5個、ひとつずつ割り入れてから、客の前へ運びます。',
+		point: '透明なジョッキと生卵5個。作中の演出を紹介しています。生卵の一気飲みはおすすめしません。',
+		filmTitle: '元ネタは映画『ロッキー』（1976）',
+		filmDescription:
+			'シルベスター・スタローン演じるボクサーが、世界王者との試合に挑む物語。朝のトレーニング前に生卵を飲む場面が、この一杯の元ネタです。',
+		filmUrl: 'https://www.youtube.com/watch?v=snqs566G_Zg',
+		filmLinkLabel: '映画の場面をYouTubeで見る',
+	},
+	{
+		id: 'terminal-crackers',
+		order: '02',
+		label: 'MAID CAFE · ORDER 02',
+		name: 'ターミナルクラッカー',
+		image: '/images/hami/mil-day/terminal-crackers.avif',
+		description:
+			'別の客が注文した一皿。ミルちゃんはクラッカー5枚の間にケチャップとマスタードを交互に挟んだ塔を作り、同じ塔を二つ、皿にのせます。',
+		point: '1枚目にケチャップを塗って2枚目を重ね、次はマスタード。交互に挟みながら5枚まで重ね、同じものをもう一つ作ります。',
+		filmTitle: '元ネタは映画『ターミナル』（2004）',
+		filmDescription:
+			'空港から出られなくなったヴィクターが、空港で生活を続ける物語です。クラッカーに調味料を挟む食事を作る場面を元にしています。',
+		filmUrl: 'https://www.wowow.co.jp/detail/019428',
+		filmLinkLabel: '映画『ターミナル』の作品紹介を見る',
+	},
+];
+
+const structuredData = {
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'CollectionPage',
+			'@id': canonicalUrl,
+			url: canonicalUrl,
+			name: title,
+			description,
+			inLanguage: 'ja-JP',
+			primaryImageOfPage: heroImageUrl,
+			mainEntity: {
+				'@type': 'ItemList',
+				itemListElement: menuItems.map((item, index) => ({
+					'@type': 'ListItem',
+					position: index + 1,
+					name: item.name,
+					url: `${canonicalUrl}#${item.id}`,
+				})),
+			},
+		},
+		{
+			'@type': 'VideoObject',
+			'@id': `${canonicalUrl}#video`,
+			name: '【ぐうたら】ハミちゃんの日常飯　ミルちゃんの1日編【グルメアニメ】',
+			description,
+			url: youtubeUrl,
+			embedUrl: `https://www.youtube.com/embed/${youtubeVideoId}`,
+			thumbnailUrl: [youtubeThumbnailUrl],
+			inLanguage: 'ja-JP',
+		},
+		{
+			'@type': 'BreadcrumbList',
+			itemListElement: [
+				{
+					'@type': 'ListItem',
+					position: 1,
+					name: 'ハミちゃんの日常飯',
+					item: new URL('/hami-preview/', siteUrl).href,
+				},
+				{
+					'@type': 'ListItem',
+					position: 2,
+					name: 'おうち再現レシピ',
+					item: new URL('/hami-preview/recipes/', siteUrl).href,
+				},
+				{
+					'@type': 'ListItem',
+					position: 3,
+					name: 'ミルちゃんの1日編・作中メニュー案内',
+					item: canonicalUrl,
+				},
+			],
+		},
+	],
+};
+---
+
+<HamiRecipeLayout
+	{title}
+	{description}
+	{canonicalPath}
+	ogImage="/images/hami/mil-day/mil-day-youtube-thumbnail.jpg"
+	{structuredData}
+	brandSubtitle="ミルちゃんの1日・作中メニュー案内"
+	navigationLabel="ミルちゃんの1日編の案内"
+	navigationLinks={[
+		{ href: youtubeUrl, label: 'YouTubeで本編を見る', external: true },
+		{ href: '/hami-preview/recipes/', label: 'レシピ一覧' },
+		{ href: '/hami-preview/', label: '特設トップ' },
+	]}
+	footerTagline="作中メニューと映画の元ネタを、物語の続きとして。"
+>
+	<section class="hiroshima-guide-hero miru-day-guide-hero">
+		<div class="hiroshima-guide-hero__copy">
+			<p class="eyebrow">FOODS IN MIRU-CHAN'S DAY</p>
+			<h1>二つの注文と、<br /><em>映画の元ネタ。</em></h1>
+			<p>
+				「ミルちゃんの1日編」のメイド喫茶に登場する、ちょっと変わった二品。
+				材料と組み立て、元ネタになった映画の場面を紹介します。
+			</p>
+			<div class="hiroshima-guide-hero__actions">
+				<a class="pill-button pill-button--coral" href={youtubeUrl} target="_blank" rel="noreferrer">
+					YouTubeで本編を見る <span aria-hidden="true">↗</span>
+				</a>
+				<a class="text-link" href="/hami-preview/recipes/">家庭向けレシピ一覧へ <span aria-hidden="true">→</span></a>
+			</div>
+		</div>
+		<figure class="hiroshima-guide-hero__visual miru-day-guide-hero__visual">
+			<HamiImage
+				src="/images/hami/mil-day/mil-day-youtube-thumbnail.avif"
+				alt="YouTube動画「ミルちゃんの1日編」のサムネイル"
+			/>
+		</figure>
+	</section>
+
+	<section class="hiroshima-guide miru-day-guide recipe-container" aria-labelledby="miru-day-guide-title">
+		<header class="recipe-section-heading">
+			<div>
+				<p class="section-kicker">TWO ORDERS, TWO FILMS</p>
+				<h2 id="miru-day-guide-title">ミルちゃんが出す、二つのメニュー</h2>
+			</div>
+			<p>メイド喫茶の注文名から、映画の一場面がのぞきます。</p>
+		</header>
+
+		<div class="hiroshima-guide__grid">
+			{menuItems.map((item) => (
+				<article class="hiroshima-guide-card miru-day-guide-card" id={item.id}>
+					<div class="hiroshima-guide-card__visual">
+						<HamiImage src={item.image} alt={`${item.name}の作中メニューイメージ`} />
+						<span>{item.order}</span>
+					</div>
+					<div class="hiroshima-guide-card__copy">
+						<p class="section-kicker">{item.label}</p>
+						<h3>{item.name}</h3>
+						<p>{item.description}</p>
+						<aside class="hiroshima-guide-card__point">
+							<strong>作中の提供</strong>
+							<p>{item.point}</p>
+						</aside>
+						<aside class="miru-day-film-note">
+							<strong>{item.filmTitle}</strong>
+							<p>{item.filmDescription}</p>
+							<a href={item.filmUrl} target="_blank" rel="noreferrer">
+								{item.filmLinkLabel} <span aria-hidden="true">↗</span>
+							</a>
+						</aside>
+					</div>
+				</article>
+			))}
+		</div>
+	</section>
+
+	<section class="hiroshima-watch-band miru-day-watch-band">
+		<div class="recipe-container hiroshima-watch-band__inner">
+			<a
+				class="hiroshima-watch-thumbnail miru-day-watch-thumbnail"
+				href={youtubeUrl}
+				target="_blank"
+				rel="noreferrer"
+				aria-label="ハミちゃんの日常飯 ミルちゃんの1日編をYouTubeで見る"
+			>
+				<HamiImage src="/images/hami/mil-day/mil-day-youtube-thumbnail.avif" alt="YouTube動画「ミルちゃんの1日編」のサムネイル" />
+				<span aria-hidden="true">▶</span>
+			</a>
+			<div class="hiroshima-watch-band__copy">
+				<p class="section-kicker">WATCH MIRU-CHAN'S DAY</p>
+				<h2>続きは、<br />ミルちゃんの一日へ。</h2>
+				<p class="hiroshima-watch-band__title">【ぐうたら】ハミちゃんの日常飯　ミルちゃんの1日編【グルメアニメ】</p>
+				<p>メイド喫茶の二つの注文も含めて、YouTube本編でどうぞ。</p>
+				<a class="pill-button pill-button--cream" href={youtubeUrl} target="_blank" rel="noreferrer">
+					ミルちゃんの1日編を見る <span aria-hidden="true">↗</span>
+				</a>
+			</div>
+		</div>
+	</section>
+</HamiRecipeLayout>
