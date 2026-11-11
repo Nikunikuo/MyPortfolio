@@ -1024,5 +1024,119 @@
     "height": 720,
     "bytes": 121827,
     "hasAlpha": false
+  },
+  "/images/hami/isekai/party-hami.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 45686,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/party-miru.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 67488,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/party-akutan.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 70961,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/party-rinsu.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 58312,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/trail-bridge.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 121594,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/camp-prep.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 109861,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/crown-boar.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 45615,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/floating-pot.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 69709,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/white-stew.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 49967,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/bread-dip.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 49413,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/lunch.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 76731,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/happy-boar.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 43954,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/isekai-key-visual.avif": {
+    "width": 1672,
+    "height": 941,
+    "bytes": 395245,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/zhsU84XZQ3g.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 262717,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/Qmwu4k7h_Uk.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 184097,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/VTDq3S32Sxg.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 165846,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/FMjbhGjBM-Y.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 166655,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/AZ5NiRogRuE.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 59701,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/gRXfHoLbauQ.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 260539,
+    "hasAlpha": false
   }
 }

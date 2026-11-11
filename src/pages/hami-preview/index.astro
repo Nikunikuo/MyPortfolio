@@ -182,6 +182,24 @@ const episodes = [
 		youtubeId: 'EmdY-7tIWR4',
 	},
 	{
+		no: 'CURRY 2',
+		episodeNumberUnconfirmed: true,
+		title: '山林のカレー編（後編）',
+		food: 'キャンプの朝ごはん',
+		image: '/images/hami/episodes/Qmwu4k7h_Uk.avif',
+		copy: '山林キャンプの後編。一夜明けた川辺で、四人の朝ごはんが始まる。',
+		youtubeId: 'Qmwu4k7h_Uk',
+	},
+	{
+		no: 'OFFICE',
+		episodeNumberUnconfirmed: true,
+		title: 'オフィスおやつ編',
+		food: 'オフィスおやつ',
+		image: '/images/hami/episodes/VTDq3S32Sxg.avif',
+		copy: '職場の棚にずらりと並ぶお菓子。ハミちゃんのおやつ時間に、思わぬ異変が。',
+		youtubeId: 'VTDq3S32Sxg',
+	},
+	{
 		no: 'MIRU DAY',
 		episodeNumberUnconfirmed: true,
 		title: 'ミルちゃんの1日編',
@@ -190,11 +208,46 @@ const episodes = [
 		copy: 'ぐうたらなミルちゃんの一日。メイド喫茶では、映画を元ネタにした二つの注文が届きます。',
 		youtubeId: 'hK8jtmv5EY8',
 		recipeHref: '/hami-preview/recipes/miru-day-food-guide/',
+	},
+	{
+		no: 'FESTIVAL',
+		episodeNumberUnconfirmed: true,
+		title: '食べ歩きのはずだった編',
+		food: '屋台の焼きそば',
+		image: '/images/hami/episodes/FMjbhGjBM-Y.avif',
+		copy: 'お祭りへ食べ歩きに来たはずが、林素の焼きそば屋台を手伝うことに。',
+		youtubeId: 'FMjbhGjBM-Y',
+	},
+	{
+		no: 'ISEKAI',
+		episodeNumberUnconfirmed: true,
+		title: '異世界転生！？編',
+		food: '野営の白いシチュー',
+		image: '/images/hami/episodes/zhsU84XZQ3g.avif',
+		copy: 'RPGの装備で旅する四人が、草原の野営で白いシチューを囲む。においにつられて、王冠のイノシシまで。',
+		youtubeId: 'zhsU84XZQ3g',
+		pageHref: '/hami-preview/isekai/',
 		isLatest: true,
 	},
 ];
 
 const specials = [
+	{
+		no: 'SONG',
+		title: '主題歌MV『しあわせの歌』',
+		food: '主題歌',
+		image: '/images/hami/episodes/gRXfHoLbauQ.avif',
+		copy: '北はカニ、南はチャンプルー。日本中を食べつくす、ぽんぽん電波ソング。',
+		youtubeId: 'gRXfHoLbauQ',
+	},
+	{
+		no: 'BEHIND',
+		title: '制作の裏側',
+		food: 'メイキング',
+		image: '/images/hami/episodes/AZ5NiRogRuE.avif',
+		copy: 'ハミちゃんの映像を、裏側でどう作っているのかを紹介します。',
+		youtubeId: 'AZ5NiRogRuE',
+	},
 	{
 		no: 'INTRO',
 		title: 'はじめての「ハミちゃんの日常飯」',
@@ -397,7 +450,7 @@ const siteUrl = Astro.site ?? new URL('https://niku.studio');
 const canonicalUrl = new URL('/hami-preview/', siteUrl).toString();
 const pageTitle = 'ハミちゃんの日常飯 | 日常系ごはんアニメ特設サイト';
 const pageDescription =
-	`ハミちゃんの日常飯は、食べることが大好きなハミちゃん、無口で食欲旺盛なミルちゃん、激辛に強く猫舌なあくたんを中心に、中華飯店の店主・林素も食卓を囲む日常系ごはんアニメです。公開済みの本編${mainEpisodeCount}本、広島旅行特別編、対応する家庭向けレシピを案内しています。最新本編は「ミルちゃんの1日編」です。`;
+	`ハミちゃんの日常飯は、食べることが大好きなハミちゃん、無口で食欲旺盛なミルちゃん、激辛に強く猫舌なあくたんを中心に、中華飯店の店主・林素も食卓を囲む日常系ごはんアニメです。公開済みの本編${mainEpisodeCount}本、広島旅行特別編、対応する家庭向けレシピを案内しています。最新本編は「異世界転生！？編」です。`;
 const pageKeywords = [
 	'ハミちゃんの日常飯',
 	'ハミちゃん',
@@ -431,6 +484,11 @@ const pageKeywords = [
 	'ミルちゃんの1日編',
 	'ランボー',
 	'ターミナルクラッカー',
+	'オフィスおやつ',
+	'屋台の焼きそば',
+	'異世界転生！？編',
+	'ファンタジー',
+	'白いシチュー',
 	'広島旅行',
 	'もみじ饅頭',
 	'広島お好み焼き',
@@ -530,9 +588,10 @@ const hamiStructuredData = {
 			},
 			breadcrumb: { '@id': `${canonicalUrl}#breadcrumb` },
 			datePublished: '2026-06-03',
-			dateModified: '2026-10-23',
+			dateModified: '2026-11-11',
 			relatedLink: [
 				new URL('/hami-preview/recipes/', siteUrl).toString(),
+				new URL('/hami-preview/isekai/', siteUrl).toString(),
 				new URL('/hami-preview/recipes/miru-day-food-guide/', siteUrl).toString(),
 				new URL('/hami-preview/recipes/hiroshima-gourmet/', siteUrl).toString(),
 				new URL('/hami-preview/hiroshima/', siteUrl).toString(),
@@ -850,9 +909,16 @@ const hamiStructuredData = {
 						<a class="watch-direct-link" href={youtubeWatchUrl(latestEpisode.youtubeId)} target="_blank" rel="noreferrer">
 							YouTubeで直接見る <span aria-hidden="true">↗</span>
 						</a>
-						<a class="watch-direct-link" href="/hami-preview/recipes/miru-day-food-guide/">
-							作中メニュー案内を見る <span aria-hidden="true">→</span>
-						</a>
+						{latestEpisode.pageHref && (
+							<a class="watch-direct-link" href={latestEpisode.pageHref}>
+								特設ページを見る <span aria-hidden="true">→</span>
+							</a>
+						)}
+						{latestEpisode.recipeHref && (
+							<a class="watch-direct-link" href={latestEpisode.recipeHref}>
+								作中メニュー案内を見る <span aria-hidden="true">→</span>
+							</a>
+						)}
 					</div>
 					<div class="watch-picks" aria-label="おすすめエピソード">
 						{watchPicks.map((pick) => (
@@ -866,6 +932,32 @@ const hamiStructuredData = {
 							</a>
 						))}
 					</div>
+				</div>
+			</section>
+
+			<section class="hiroshima-spotlight isekai-spotlight" aria-labelledby="isekai-spotlight-title">
+				<div class="hiroshima-spotlight-inner">
+					<div class="hiroshima-spotlight-copy">
+						<div class="hiroshima-launch-badge"><span>NEW</span><strong>異世界転生！？編、公開中。</strong></div>
+						<p class="section-kicker">FANTASY SPECIAL / ISEKAI</p>
+						<h2 id="isekai-spotlight-title">剣も魔法も、<br /><em>ひと休み。</em></h2>
+						<p>
+							勇者ハミちゃん、魔法使いミルちゃん、戦士あくたん、舞踏家リンスー。
+							RPGの装備で旅する四人が、草原の野営で白いシチューを囲みます。
+						</p>
+						<div class="hiroshima-spotlight-actions">
+							<a href="/hami-preview/isekai/">特設ページへ <span aria-hidden="true">→</span></a>
+							<a href={youtubeWatchUrl('zhsU84XZQ3g')} target="_blank" rel="noreferrer">本編を見る <span aria-hidden="true">↗</span></a>
+						</div>
+					</div>
+					<figure class="hiroshima-spotlight-visual">
+						<HamiImage
+							src="/images/hami/isekai/isekai-key-visual.avif"
+							alt="勇者のハミちゃん、魔法使いのミルちゃん、戦士のあくたん、舞踏家のリンスーが並ぶ、異世界転生！？編のキービジュアル"
+							loading="lazy"
+						/>
+						<figcaption>いつもの四人が、剣と魔法の世界へ。</figcaption>
+					</figure>
 				</div>
 			</section>
 
@@ -1237,6 +1329,7 @@ const hamiStructuredData = {
 			<nav aria-label="Footer navigation">
 				<a href="#top">ページ上部へ</a>
 				<a href="/hami-preview/recipes/">全{recipeCount}レシピ</a>
+				<a href="/hami-preview/isekai/">異世界転生！？編の特設ページ</a>
 				<a href="/hami-preview/recipes/miru-day-food-guide/">ミルちゃんの1日・作中メニュー案内</a>
 				<a href="/hami-preview/hiroshima/">広島旅行特別編</a>
 				<a href="/hami-preview/recipes/hiroshima-gourmet/">広島編の食べもの案内</a>
@@ -2649,6 +2742,56 @@ const hamiStructuredData = {
 		font-family: "Yomogi", "M PLUS Rounded 1c", sans-serif;
 		font-size: 0.82rem;
 		font-weight: 700;
+	}
+
+	.isekai-spotlight {
+		border-color: rgba(47, 79, 154, 0.2);
+		background:
+			radial-gradient(circle at 8% 8%, rgba(255, 226, 150, 0.6), transparent 21%),
+			radial-gradient(circle at 92% 92%, rgba(84, 116, 196, 0.26), transparent 30%),
+			linear-gradient(135deg, #eef2ff, #fff8e8 52%, #dfe7fb);
+	}
+
+	.isekai-spotlight::after {
+		background: rgba(47, 79, 154, 0.08);
+	}
+
+	.isekai-spotlight .hiroshima-launch-badge {
+		border-color: rgba(47, 79, 154, 0.22);
+		color: #253a73;
+		box-shadow: 0 8px 18px rgba(47, 79, 154, 0.11);
+	}
+
+	.isekai-spotlight .hiroshima-launch-badge span,
+	.isekai-spotlight .hiroshima-spotlight-actions a {
+		background: #2f4f9a;
+		border-color: #2f4f9a;
+	}
+
+	.isekai-spotlight .section-kicker,
+	.isekai-spotlight h2 em,
+	.isekai-spotlight .hiroshima-spotlight-visual figcaption {
+		color: #2f4f9a;
+	}
+
+	.isekai-spotlight .hiroshima-spotlight-copy > p:not(.section-kicker) {
+		color: #4c5470;
+	}
+
+	.isekai-spotlight .hiroshima-spotlight-actions a {
+		box-shadow: 0 9px 0 rgba(31, 47, 94, 0.2), 0 16px 28px rgba(47, 79, 154, 0.16);
+	}
+
+	.isekai-spotlight .hiroshima-spotlight-actions a + a {
+		background: rgba(255, 255, 255, 0.8);
+		border-color: rgba(47, 79, 154, 0.42);
+		color: #253a73;
+		box-shadow: 0 9px 0 rgba(47, 79, 154, 0.12), 0 16px 28px rgba(47, 79, 154, 0.1);
+	}
+
+	.isekai-spotlight .hiroshima-spotlight-visual {
+		box-shadow: 0 24px 44px rgba(39, 54, 102, 0.2);
+		transform: rotate(-2deg);
 	}
 
 	.recipe-spotlight {

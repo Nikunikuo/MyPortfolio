@@ -2117,6 +2117,294 @@ h3 {
 	background: rgba(164, 95, 61, 0.94);
 }
 
+/* 異世界転生！？編: key visual に合わせた紺と金 */
+.isekai-hero {
+	background:
+		radial-gradient(circle at 82% 14%, rgba(242, 201, 104, 0.45), transparent 25%),
+		radial-gradient(circle at 6% 92%, rgba(84, 116, 196, 0.18), transparent 30%),
+		linear-gradient(145deg, #f4f6ff 0%, #fff7e6 52%, #e9eefb 100%);
+}
+
+.isekai-hero h1 {
+	font-size: clamp(2.45rem, 3.7vw, 3.85rem);
+}
+
+.isekai-hero h1 em,
+.isekai-special-callout .hiroshima-special-callout__copy h2 em,
+.isekai-food h2 em {
+	color: #2f4f9a;
+	font-style: normal;
+}
+
+.isekai-hero .hiroshima-hero__badges span {
+	border-color: rgba(47, 79, 154, 0.28);
+	color: #2f4f9a;
+}
+
+.isekai-hero .hiroshima-hero__visual figcaption,
+.isekai-route .hiroshima-route__tram figcaption {
+	color: #2f4f9a;
+}
+
+.isekai-party {
+	padding: 87px 0 95px;
+	background:
+		linear-gradient(rgba(255, 253, 248, 0.92), rgba(255, 253, 248, 0.92)),
+		url('/images/hami/cutlery-pattern.svg') repeat;
+}
+
+.isekai-party-grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 22px;
+}
+
+.isekai-party-card {
+	overflow: hidden;
+	border: 1px solid rgba(47, 79, 154, 0.16);
+	border-radius: 23px;
+	background: var(--hami-paper);
+	box-shadow: 0 13px 33px rgba(39, 54, 102, 0.09);
+}
+
+.isekai-party-card__visual {
+	position: relative;
+	overflow: hidden;
+	aspect-ratio: 4 / 3;
+	background: #e6ebf7;
+}
+
+.isekai-party-card__visual img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.isekai-party-card__visual > span {
+	position: absolute;
+	left: 11px;
+	top: 11px;
+	padding: 5px 10px;
+	border: 1px solid rgba(242, 201, 104, 0.7);
+	border-radius: 999px;
+	background: rgba(37, 58, 115, 0.92);
+	color: #ffe6a3;
+	font-size: 0.66rem;
+	font-weight: 800;
+	letter-spacing: 0.06em;
+}
+
+.isekai-party-card__copy {
+	padding: 18px 18px 22px;
+}
+
+.isekai-party-card__gear {
+	margin-bottom: 3px;
+	color: #2f4f9a;
+	font-size: 0.66rem;
+	font-weight: 800;
+	letter-spacing: 0.08em;
+}
+
+.isekai-party-card h3 {
+	margin-bottom: 8px;
+	font-size: 1.28rem;
+}
+
+.isekai-party-card__copy > p:last-child {
+	margin-bottom: 0;
+	color: var(--hami-muted);
+	font-size: 0.84rem;
+	line-height: 1.75;
+}
+
+.isekai-route .hiroshima-route__list li > span {
+	background: #2f4f9a;
+}
+
+.isekai-route .hiroshima-route__list small,
+.isekai-voices blockquote span {
+	color: #2f4f9a;
+}
+
+.isekai-food {
+	padding: 92px 0;
+	background:
+		radial-gradient(circle at 92% 12%, rgba(242, 201, 104, 0.3), transparent 26%),
+		linear-gradient(150deg, #fff8ea 0%, #fdf1dc 100%);
+}
+
+.isekai-food__inner {
+	display: grid;
+	grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+	align-items: center;
+	gap: clamp(30px, 5vw, 64px);
+}
+
+.isekai-food h2 {
+	margin-bottom: 20px;
+	font-size: clamp(2rem, 3.2vw, 3.05rem);
+}
+
+.isekai-food__copy > p:not(.section-kicker) {
+	max-width: 560px;
+	color: var(--hami-muted);
+}
+
+.isekai-food__copy > p.isekai-food__note {
+	margin: 22px 0 0;
+	padding-top: 14px;
+	border-top: 1px dashed rgba(93, 53, 39, 0.22);
+	font-size: 0.78rem;
+}
+
+.isekai-food__visuals {
+	display: grid;
+	grid-template-columns: 1.15fr 0.85fr;
+	align-items: end;
+	gap: 16px;
+}
+
+.isekai-food__visuals figure {
+	margin: 0;
+	padding: 7px 7px 22px;
+	border: 1px solid rgba(93, 53, 39, 0.12);
+	border-radius: 18px 9px 19px 10px;
+	background: white;
+	box-shadow: 0 14px 30px rgba(93, 53, 39, 0.12);
+}
+
+.isekai-food__visuals figure:first-child {
+	transform: rotate(-1.5deg);
+}
+
+.isekai-food__visuals figure:last-child {
+	transform: rotate(2deg) translateY(-18px);
+}
+
+.isekai-food__visuals img {
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	border-radius: 12px;
+	object-fit: cover;
+}
+
+.isekai-shorts {
+	padding: 10px 0 92px;
+}
+
+.isekai-shorts__grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 22px;
+}
+
+.isekai-short-card {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	align-items: center;
+	gap: 18px;
+	padding: 12px;
+	border: 1px solid rgba(47, 79, 154, 0.16);
+	border-radius: 22px;
+	background: var(--hami-paper);
+	box-shadow: 0 10px 24px rgba(39, 54, 102, 0.08);
+	color: var(--hami-ink);
+	text-decoration: none;
+	transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.isekai-short-card:hover {
+	transform: translateY(-4px);
+	box-shadow: var(--hami-shadow);
+}
+
+.isekai-short-card__visual {
+	position: relative;
+	display: block;
+	overflow: hidden;
+	border-radius: 14px;
+}
+
+.isekai-short-card__visual img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 16 / 10;
+	object-fit: cover;
+}
+
+.isekai-short-card__visual > b {
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	display: grid;
+	place-items: center;
+	width: 46px;
+	aspect-ratio: 1;
+	border: 3px solid rgba(255, 255, 255, 0.9);
+	border-radius: 50%;
+	background: rgba(37, 58, 115, 0.9);
+	color: white;
+	font-size: 0.9rem;
+	transform: translate(-50%, -50%);
+}
+
+.isekai-short-card__copy small,
+.isekai-short-card__copy strong {
+	display: block;
+}
+
+.isekai-short-card__copy small {
+	margin-bottom: 4px;
+	color: #2f4f9a;
+	font-size: 0.66rem;
+	font-weight: 800;
+	letter-spacing: 0.08em;
+}
+
+.isekai-short-card__copy strong {
+	font-family: 'Kaisei Decol', serif;
+	font-size: 1.12rem;
+	line-height: 1.45;
+}
+
+.isekai-watch-band {
+	background:
+		radial-gradient(circle at 86% 14%, rgba(242, 201, 104, 0.3), transparent 23%),
+		linear-gradient(135deg, #1f2f5e, #2f4f9a 52%, #4767b4);
+}
+
+.isekai-watch-band .hiroshima-watch-thumbnail img {
+	aspect-ratio: 16 / 9;
+}
+
+.isekai-watch-band .hiroshima-watch-thumbnail::after {
+	background: linear-gradient(135deg, rgba(20, 28, 60, 0.03), rgba(20, 28, 60, 0.4));
+}
+
+.isekai-watch-band .hiroshima-watch-thumbnail > span {
+	background: rgba(47, 79, 154, 0.94);
+}
+
+.isekai-special-callout {
+	border-color: rgba(47, 79, 154, 0.2);
+	background:
+		radial-gradient(circle at 6% 8%, rgba(242, 201, 104, 0.42), transparent 24%),
+		radial-gradient(circle at 98% 96%, rgba(84, 116, 196, 0.18), transparent 34%),
+		linear-gradient(135deg, #f1f4ff 0%, #fff8ea 54%, #e8eefb 100%);
+	box-shadow: 0 18px 46px rgba(39, 54, 102, 0.12);
+}
+
+.isekai-special-callout .hiroshima-special-callout__visual {
+	box-shadow: 0 18px 36px rgba(39, 54, 102, 0.17);
+}
+
+.isekai-special-callout .hiroshima-special-callout__visual > span {
+	border-color: #2f4f9a;
+	color: #253a73;
+	font-size: 0.76rem;
+}
+
 @media (max-width: 980px) {
 	.recipe-index-hero {
 		grid-template-columns: 1fr;
@@ -2805,6 +3093,93 @@ h3 {
 @media (prefers-reduced-motion: reduce) {
 	.hiroshima-food-card,
 	.hiroshima-food-card > a:first-child img {
+		transition: none;
+	}
+}
+
+@media (max-width: 980px) {
+	.isekai-party-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.isekai-food__inner {
+		grid-template-columns: 1fr;
+	}
+
+	.isekai-food__visuals {
+		width: min(640px, 100%);
+		margin-inline: auto;
+	}
+
+	.isekai-shorts__grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 720px) {
+	.isekai-hero h1 {
+		font-size: clamp(2.1rem, 9.6vw, 3.2rem);
+	}
+
+	.isekai-party,
+	.isekai-food {
+		padding: 62px 0 68px;
+	}
+
+	.isekai-party-grid {
+		gap: 16px;
+	}
+
+	.isekai-party-card__copy {
+		padding: 15px;
+	}
+
+	.isekai-party-card h3 {
+		font-size: 1.12rem;
+	}
+
+	.isekai-party-card__copy > p:last-child {
+		font-size: 0.8rem;
+	}
+
+	.isekai-food h2 {
+		font-size: clamp(1.8rem, 8.2vw, 2.45rem);
+	}
+
+	.isekai-shorts {
+		padding-bottom: 66px;
+	}
+
+	.isekai-short-card {
+		gap: 13px;
+		padding: 10px;
+	}
+
+	.isekai-short-card__copy strong {
+		font-size: 0.98rem;
+	}
+}
+
+@media (max-width: 460px) {
+	.isekai-party-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.isekai-party-card__visual {
+		aspect-ratio: 16 / 9;
+	}
+
+	.isekai-food__visuals {
+		grid-template-columns: 1fr;
+	}
+
+	.isekai-food__visuals figure:last-child {
+		transform: rotate(1.5deg);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.isekai-short-card {
 		transition: none;
 	}
 }

@@ -1,0 +1,299 @@
+---
+import HamiImage from '../../../components/hami/HamiImage.astro';
+import HamiRecipeLayout from '../../../layouts/HamiRecipeLayout.astro';
+
+const canonicalPath = '/hami-preview/isekai/';
+const title = 'ハミちゃんの日常飯 異世界転生！？編 | ハミちゃんの日常飯';
+const description =
+	'勇者ハミちゃん、魔法使いミルちゃん、戦士あくたん、舞踏家リンスー。RPGの装備で旅をする四人が、草原の野営で厚切りベーコンの白いシチューを囲む「ハミちゃんの日常飯」異世界転生！？編の案内ページです。';
+const youtubeVideoId = 'zhsU84XZQ3g';
+const youtubeVideoTitle = 'ハミちゃんの日常飯　異世界転生！？編【グルメアニメ】';
+const youtubeUrl = `https://www.youtube.com/watch?v=${youtubeVideoId}&list=PLQowZoIyUibREBdE8UuNSy5B2t5l7RFOi`;
+const siteUrl = Astro.site ?? Astro.url.origin;
+const canonicalUrl = new URL(canonicalPath, siteUrl).href;
+const keyVisualPath = '/images/hami/isekai/isekai-key-visual.avif';
+const youtubeThumbnailPath = '/images/hami/isekai/isekai-youtube-thumbnail.jpg';
+const youtubeThumbnailUrl = new URL(youtubeThumbnailPath, siteUrl).href;
+
+const party = [
+	{
+		name: 'ハミちゃん',
+		role: '勇者',
+		gear: '盾',
+		image: '/images/hami/isekai/party-hami.avif',
+		alt: '青い盾を構えるハミちゃんと、浮いた鍋を見上げる王冠のイノシシ',
+		copy: '地図を持って先頭を歩く勇者。盾で前に出るけれど、お腹がすくのもいちばん先。',
+	},
+	{
+		name: 'ミルちゃん',
+		role: '魔法使い',
+		gear: '杖',
+		image: '/images/hami/isekai/party-miru.avif',
+		alt: '金色の魔法の輪の中で、シチューの鍋を浮かせるミルちゃん',
+		copy: '杖の先から小さな炎を落とす魔法使い。いちばん強い魔法は、シチューの鍋を守るときに。',
+	},
+	{
+		name: 'あくたん',
+		role: '戦士',
+		gear: '剣',
+		image: '/images/hami/isekai/party-akutan.avif',
+		alt: '剣を構えて王冠のイノシシと向き合うあくたん',
+		copy: '薪割りも前衛も引き受ける戦士。「横は任せろ」は、なぜか二回。',
+	},
+	{
+		name: 'リンスー',
+		role: '舞踏家',
+		gear: '扇',
+		image: '/images/hami/isekai/party-rinsu.avif',
+		alt: '青い衣装で扇を手に舞うリンスー',
+		copy: '扇の風で焚き火を育て、舞で魔物の足をゆるめる。鍋の仕上げも任せられる。',
+	},
+];
+
+const shorts = [
+	{
+		id: 'bGXCS0NF5No',
+		title: 'シチューの匂いで魔物が来た',
+		image: '/images/hami/isekai/floating-pot.avif',
+		alt: '魔法陣の下で杖を掲げ、鍋を浮かせるミルちゃん',
+	},
+	{
+		id: 'trlwftQHmXo',
+		title: '王冠イノシシの本当の狙い',
+		image: '/images/hami/isekai/happy-boar.avif',
+		alt: '目を細めて笑う王冠のイノシシ',
+	},
+];
+
+const structuredData = {
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'WebPage',
+			'@id': canonicalUrl,
+			url: canonicalUrl,
+			name: title,
+			description,
+			inLanguage: 'ja-JP',
+			primaryImageOfPage: new URL(keyVisualPath, siteUrl).href,
+			mainEntity: { '@id': `${canonicalUrl}#video` },
+		},
+		{
+			'@type': 'VideoObject',
+			'@id': `${canonicalUrl}#video`,
+			name: youtubeVideoTitle,
+			description,
+			url: youtubeUrl,
+			embedUrl: `https://www.youtube.com/embed/${youtubeVideoId}`,
+			thumbnailUrl: [youtubeThumbnailUrl],
+			uploadDate: '2026-10-31T19:30:16-07:00',
+			duration: 'PT4M40S',
+			inLanguage: 'ja-JP',
+		},
+		{
+			'@type': 'BreadcrumbList',
+			itemListElement: [
+				{
+					'@type': 'ListItem',
+					position: 1,
+					name: 'ハミちゃんの日常飯',
+					item: new URL('/hami-preview/', siteUrl).href,
+				},
+				{
+					'@type': 'ListItem',
+					position: 2,
+					name: '異世界転生！？編',
+					item: canonicalUrl,
+				},
+			],
+		},
+	],
+};
+---
+
+<HamiRecipeLayout
+	{title}
+	{description}
+	{canonicalPath}
+	ogImage={youtubeThumbnailPath}
+	{structuredData}
+	brandSubtitle="異世界転生！？編"
+	navigationLabel="異世界転生！？編の案内"
+	navigationLinks={[
+		{ href: '#party', label: 'パーティ紹介' },
+		{ href: youtubeUrl, label: '本編を見る', external: true },
+		{ href: '/hami-preview/', label: '特設トップ' },
+	]}
+	footerTagline="冒険の途中でも、ごはんの時間はゆずれない。"
+>
+	<section class="hiroshima-hero isekai-hero">
+		<div class="hiroshima-hero__copy">
+			<p class="eyebrow">FANTASY SPECIAL · ISEKAI</p>
+			<h1>冒険の途中ですが、<br /><em>ごはんにします。</em></h1>
+			<p class="hiroshima-hero__lead">
+				いつもの四人が、RPGの装備を身につけて旅の途中。
+				次の町はまだ見えないのに、先にお腹が限界をむかえます。
+				草原の野営で、厚切りベーコンの白いシチューを。
+			</p>
+			<div class="hiroshima-hero__badges" aria-label="パーティの役職">
+				{party.map((member) => (
+					<span>{member.role} {member.name}</span>
+				))}
+			</div>
+			<div class="hiroshima-hero__actions">
+				<a class="pill-button pill-button--coral" href={youtubeUrl} target="_blank" rel="noreferrer">
+					YouTubeで本編を見る <span aria-hidden="true">↗</span>
+				</a>
+				<a class="text-link" href="#party">
+					パーティを見る <span aria-hidden="true">→</span>
+				</a>
+			</div>
+		</div>
+		<figure class="hiroshima-hero__visual">
+			<HamiImage
+				src={keyVisualPath}
+				alt="勇者のハミちゃん、魔法使いのミルちゃん、戦士のあくたん、舞踏家のリンスーが、浮かぶ城を背に並ぶキービジュアル"
+				fetchpriority="high"
+			/>
+			<figcaption>いつもの四人が、剣と魔法の世界へ。</figcaption>
+		</figure>
+	</section>
+
+	<section class="isekai-party" id="party" aria-labelledby="isekai-party-title">
+		<div class="recipe-container">
+			<header class="recipe-section-heading">
+				<div>
+					<p class="section-kicker">PARTY MEMBERS</p>
+					<h2 id="isekai-party-title">旅の四人</h2>
+				</div>
+				<p>役職はついても、食卓での性格はいつもどおりです。</p>
+			</header>
+			<div class="isekai-party-grid">
+				{party.map((member) => (
+					<article class="isekai-party-card">
+						<div class="isekai-party-card__visual">
+							<HamiImage src={member.image} alt={member.alt} />
+							<span>{member.role}</span>
+						</div>
+						<div class="isekai-party-card__copy">
+							<p class="isekai-party-card__gear">{member.role} · {member.gear}</p>
+							<h3>{member.name}</h3>
+							<p>{member.copy}</p>
+						</div>
+					</article>
+				))}
+			</div>
+		</div>
+	</section>
+
+	<section class="hiroshima-route isekai-route recipe-container" aria-labelledby="isekai-route-title">
+		<div class="hiroshima-route__heading">
+			<p class="section-kicker">ON THE ROAD</p>
+			<h2 id="isekai-route-title">冒険のあしあと</h2>
+			<p>町に着くより先に、鍋の時間がやってきます。</p>
+		</div>
+		<ol class="hiroshima-route__list">
+			<li>
+				<span>01</span>
+				<div><small>草原の道</small><strong>次の町より先に、お腹が限界。</strong></div>
+			</li>
+			<li>
+				<span>02</span>
+				<div><small>小川のそばの石壁</small><strong>厚切りベーコンで、野営のシチュー。</strong></div>
+			</li>
+			<li>
+				<span>03</span>
+				<div><small>森の奥から</small><strong>においにつられて、王冠のイノシシ。</strong></div>
+			</li>
+			<li>
+				<span>04</span>
+				<div><small>鍋をめぐって</small><strong>戦うか、それとも――。</strong></div>
+			</li>
+		</ol>
+		<figure class="hiroshima-route__tram">
+			<HamiImage src="/images/hami/isekai/crown-boar.avif" alt="眉を寄せてこちらをにらむ、金の王冠をのせたイノシシ" />
+			<figcaption>森から現れた、王冠のイノシシ。ねらいは……？</figcaption>
+		</figure>
+	</section>
+
+	<section class="isekai-food" aria-labelledby="isekai-food-title">
+		<div class="recipe-container isekai-food__inner">
+			<div class="isekai-food__copy">
+				<p class="section-kicker">TODAY'S CAMP MEAL</p>
+				<h2 id="isekai-food-title">厚切りベーコンの<br /><em>白いシチュー</em></h2>
+				<p>
+					ベーコンを焼いた脂で、じゃがいもと玉ねぎを炒めて、ふたをして煮込む。
+					火はミルちゃんの魔法と、リンスーの扇の風で育てます。
+				</p>
+				<p>
+					仕上げは、丸いパンを割ってシチューに浸すこと。
+					ハミちゃんいわく「これ、パンにつけるの、すごくいい……」。
+				</p>
+				<p class="isekai-food__note">作中に登場する一皿の紹介です。家庭向けの分量レシピではありません。</p>
+			</div>
+			<div class="isekai-food__visuals">
+				<figure>
+					<HamiImage src="/images/hami/isekai/white-stew.avif" alt="鍋いっぱいの、厚切りベーコンとじゃがいもの白いシチューを木の器によそう場面" />
+				</figure>
+				<figure>
+					<HamiImage src="/images/hami/isekai/bread-dip.avif" alt="丸いパンを両手で割るハミちゃんと、手前の白いシチュー" />
+				</figure>
+			</div>
+		</div>
+	</section>
+
+	<section class="hiroshima-voices isekai-voices recipe-container" aria-labelledby="isekai-voices-title">
+		<div>
+			<p class="section-kicker">PARTY TALK</p>
+			<h2 id="isekai-voices-title">野営の、<br />ひとこと。</h2>
+		</div>
+		<div class="hiroshima-voices__quotes">
+			<blockquote><span>ミル</span><p>「……ここで食べたい」</p></blockquote>
+			<blockquote><span>ハミ</span><p>「みんな、こっち！」</p></blockquote>
+			<blockquote><span>あくたん</span><p>「無理すんな。横は任せろ」</p></blockquote>
+			<blockquote><span>リンスー</span><p>「少し止めるある。その間に下がるよろし！」</p></blockquote>
+		</div>
+	</section>
+
+	<section class="isekai-shorts recipe-container" aria-labelledby="isekai-shorts-title">
+		<header class="recipe-section-heading">
+			<div>
+				<p class="section-kicker">SHORTS</p>
+				<h2 id="isekai-shorts-title">まずは一分で、のぞいてみる。</h2>
+			</div>
+			<p>本編の見どころを切り出したショート動画です。</p>
+		</header>
+		<div class="isekai-shorts__grid">
+			{shorts.map((short) => (
+				<a class="isekai-short-card" href={`https://www.youtube.com/shorts/${short.id}`} target="_blank" rel="noreferrer">
+					<span class="isekai-short-card__visual">
+						<HamiImage src={short.image} alt={short.alt} />
+						<b aria-hidden="true">▶</b>
+					</span>
+					<span class="isekai-short-card__copy">
+						<small>YouTube Shorts</small>
+						<strong>{short.title}</strong>
+					</span>
+				</a>
+			))}
+		</div>
+	</section>
+
+	<section class="hiroshima-watch-band isekai-watch-band">
+		<div class="recipe-container hiroshima-watch-band__inner">
+			<a class="hiroshima-watch-thumbnail" href={youtubeUrl} target="_blank" rel="noreferrer" aria-label="ハミちゃんの日常飯 異世界転生！？編をYouTubeで見る">
+				<HamiImage src="/images/hami/isekai/lunch.avif" alt="石壁のそばで、パンとシチューを笑顔で食べるハミちゃんとリンスー" />
+				<span aria-hidden="true">▶</span>
+			</a>
+			<div class="hiroshima-watch-band__copy">
+				<p class="section-kicker">WATCH THE EPISODE</p>
+				<h2>剣も魔法も、<br />ひと休み。</h2>
+				<p class="hiroshima-watch-band__title">{youtubeVideoTitle}</p>
+				<p>草原の旅から、鍋をめぐる王冠のイノシシとの出会いまで。YouTube本編で公開中です。</p>
+				<a class="pill-button pill-button--cream" href={youtubeUrl} target="_blank" rel="noreferrer">
+					本編をYouTubeで見る <span aria-hidden="true">↗</span>
+				</a>
+			</div>
+		</div>
+	</section>
+</HamiRecipeLayout>
