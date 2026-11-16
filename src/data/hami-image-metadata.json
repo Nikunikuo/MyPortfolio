@@ -1138,5 +1138,23 @@
     "height": 720,
     "bytes": 260539,
     "hasAlpha": false
+  },
+  "/images/hami/akutan-dynamic.avif": {
+    "width": 1024,
+    "height": 1536,
+    "bytes": 75025,
+    "hasAlpha": true
+  },
+  "/images/hami/linsu-dynamic.avif": {
+    "width": 1024,
+    "height": 1536,
+    "bytes": 121335,
+    "hasAlpha": true
+  },
+  "/images/hami/linsu-chahan-meal.avif": {
+    "width": 1672,
+    "height": 941,
+    "bytes": 119049,
+    "hasAlpha": false
   }
 }

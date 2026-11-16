@@ -1106,23 +1106,6 @@ const hamiStructuredData = {
 				</dl>
 			</section>
 
-			<section class="new-face-band" aria-labelledby="new-face-title">
-				<div class="new-face-visual">
-					<HamiImage src="/images/hami/episodes/mSerpmgt3QI.avif" alt="チャーハンを作る林素と、目を輝かせるハミちゃん" />
-				</div>
-				<div class="new-face-copy">
-					<p class="section-kicker">LIN SU / NEW FACE</p>
-					<h2 id="new-face-title">中華飯店で、<br />もうひとり。</h2>
-					<p>
-						中華飯店の店主・林素（リン・スー）。財布探しでハミちゃんと知り合い、食卓を囲む仲間に。
-					</p>
-					<div class="new-face-actions">
-						<span>紛失のチャーハン編・公開中</span>
-						<a href={youtubeWatchUrl('mSerpmgt3QI')} target="_blank" rel="noreferrer">紛失のチャーハン編を見る</a>
-					</div>
-				</div>
-			</section>
-
 			<section class="character-band" id="characters" aria-label="Character">
 				<header class="character-section-header">
 					<p class="section-kicker">CHARACTER</p>
@@ -1172,19 +1155,16 @@ const hamiStructuredData = {
 						</div>
 					</article>
 					<article class="character-card akutan-card" id="akutan">
-						<div class="akutan-meal-frame">
+						<div class="character-meal-frame">
 							<HamiImage src="/images/hami/akutan-reveal.avif" alt="激辛ラーメンを持ち上げる阿久科辛子" />
-							<span>SPICY &amp; KIND</span>
 						</div>
-						<div class="akutan-profile-row">
-							<div class="akutan-expression-strip">
-								<HamiImage src="/images/hami/akutan-expressions.avif" alt="あくたんの不敵な笑顔、集中、動揺、柔らかな笑顔" />
-							</div>
+						<div class="character-profile-row">
+							<HamiImage src="/images/hami/akutan-dynamic.avif" alt="阿久科辛子" class="character-stand" />
 							<div class="character-copy">
 								<p class="section-kicker">AKUTAN</p>
 								<h3>阿久科 辛子</h3>
 								<p>
-									長身でスマートな体型、赤と黒のロングウルフ、赤い目、黒いライダース。低く少しハスキーな声の姉御肌。
+									赤と黒のロングウルフと黒いライダースが目印の、長身でスマートな姉御肌。
 									激辛には強いのに熱さには弱い猫舌で、ぶっきらぼうな優しさを行動で見せる。
 								</p>
 								<div class="food-badges" aria-label="あくたんの特徴">
@@ -1195,10 +1175,31 @@ const hamiStructuredData = {
 							</div>
 						</div>
 					</article>
+					<article class="character-card linsu-card" id="lin-su">
+						<div class="character-meal-frame">
+							<HamiImage src="/images/hami/linsu-chahan-meal.avif" alt="中華飯店で自分のチャーハンを頬張る林素" />
+						</div>
+						<div class="character-profile-row">
+							<HamiImage src="/images/hami/linsu-dynamic.avif" alt="林素" class="character-stand" />
+							<div class="character-copy">
+								<p class="section-kicker">LIN SU</p>
+								<h3>林 素 <small>リン・スー</small></h3>
+								<p>
+									中華飯店を営む店主で、拳法の達人。小柄で幼く見られがちだが、れっきとした大人。
+									財布探しでハミちゃんと知り合い、四人で食卓を囲む仲間になった。
+								</p>
+								<div class="food-badges" aria-label="リンスーの特徴">
+									<span>飯店の店主</span>
+									<span>拳法の達人</span>
+									<span>左右のお団子</span>
+								</div>
+							</div>
+						</div>
+					</article>
 				</div>
 				<figure class="trio-lineup">
 					<HamiImage src="/images/hami/character-lineup.avif" alt="ハミちゃん、ミルちゃん、あくたんの全身と身長差" />
-					<figcaption>小さなリアクション王、静かな大食い、赤い姉御。三人の食卓です。</figcaption>
+					<figcaption>小さなリアクション王、静かな大食い、赤い姉御。三人の身長差です。</figcaption>
 				</figure>
 			</section>
 
@@ -1963,8 +1964,7 @@ const hamiStructuredData = {
 		margin-bottom: 1.4rem;
 	}
 
-	.watch-header h2,
-	.new-face-copy h2 {
+	.watch-header h2 {
 		margin: 0.32rem 0 0.55rem;
 		font-size: clamp(2rem, 4vw, 3.35rem);
 		line-height: 1.08;
@@ -2139,86 +2139,6 @@ const hamiStructuredData = {
 		font-style: normal;
 		font-weight: 700;
 		line-height: 1.5;
-	}
-
-	.new-face-band {
-		display: grid;
-		grid-template-columns: minmax(0, 1.12fr) minmax(24rem, 0.88fr);
-		width: 100%;
-		margin: 1rem 0 2.5rem;
-		background: var(--charcoal);
-		color: #ffffff;
-	}
-
-	.new-face-visual {
-		min-height: 30rem;
-		overflow: hidden;
-	}
-
-	.new-face-visual img {
-		width: 100%;
-		height: 100%;
-		object-fit: cover;
-	}
-
-	.new-face-copy {
-		position: relative;
-		display: flex;
-		flex-direction: column;
-		justify-content: center;
-		padding: clamp(2rem, 5vw, 5rem);
-		border-left: 0.65rem solid var(--chili);
-	}
-
-	.new-face-copy .section-kicker {
-		color: #ffbe73;
-	}
-
-	.new-face-copy h2 {
-		color: #ffffff;
-	}
-
-	.new-face-copy > p:not(.section-kicker) {
-		margin: 0;
-		color: rgba(255, 255, 255, 0.76);
-		font-weight: 700;
-		line-height: 1.85;
-	}
-
-	.new-face-actions {
-		display: flex;
-		align-items: center;
-		gap: 0.8rem;
-		flex-wrap: wrap;
-		margin-top: 1.4rem;
-	}
-
-	.new-face-actions span {
-		color: #ffbe73;
-		font-size: 0.84rem;
-		font-weight: 900;
-	}
-
-	.new-face-actions a {
-		position: relative;
-		display: inline-flex;
-		align-items: center;
-		min-height: 2.75rem;
-		padding: 0.58rem 1.8rem 0.58rem 1rem;
-		background: #ffffff;
-		color: var(--chili-dark);
-		font-weight: 900;
-		text-decoration: none;
-		clip-path: polygon(0 50%, 0.35rem 18%, 1.2rem 0, 100% 0, calc(100% - 0.35rem) 50%, 100% 100%, 1.2rem 100%, 0.35rem 82%);
-	}
-
-	.new-face-actions a::after {
-		content: "";
-		position: absolute;
-		right: 0.62rem;
-		width: 0.85rem;
-		height: 0.18rem;
-		background: currentColor;
 	}
 
 	.mini-section {
@@ -2435,74 +2355,37 @@ const hamiStructuredData = {
 	}
 
 	.akutan-card {
-		grid-column: 1 / -1;
-		grid-template-columns: minmax(0, 1.08fr) minmax(24rem, 0.92fr);
-		align-items: stretch;
 		background:
-			linear-gradient(90deg, rgba(255, 255, 255, 0.28) 1px, transparent 1px),
-			linear-gradient(0deg, rgba(255, 255, 255, 0.25) 1px, transparent 1px),
-			linear-gradient(135deg, rgba(255, 224, 214, 0.94), rgba(222, 242, 246, 0.9) 62%, rgba(255, 248, 236, 0.9));
-		background-size: 2rem 2rem, 2rem 2rem, auto;
+			radial-gradient(circle at 12% 10%, rgba(255, 255, 255, 0.9), transparent 18rem),
+			linear-gradient(90deg, rgba(255, 255, 255, 0.3) 1px, transparent 1px),
+			linear-gradient(0deg, rgba(255, 255, 255, 0.28) 1px, transparent 1px),
+			linear-gradient(135deg, rgba(255, 224, 214, 0.94), rgba(255, 244, 236, 0.9));
+		background-size: auto, 2rem 2rem, 2rem 2rem, auto;
 	}
 
 	.akutan-card::before {
 		border-color: rgba(182, 46, 57, 0.13);
 	}
 
-	.akutan-meal-frame {
-		position: relative;
-		min-height: 30rem;
-		overflow: hidden;
-		border: 8px solid rgba(255, 255, 255, 0.9);
-		border-radius: 6px;
-		background: var(--charcoal);
-		box-shadow: 0 16px 32px rgba(91, 61, 35, 0.16);
+	.linsu-card {
+		background:
+			radial-gradient(circle at 12% 10%, rgba(255, 255, 255, 0.9), transparent 18rem),
+			linear-gradient(90deg, rgba(255, 255, 255, 0.3) 1px, transparent 1px),
+			linear-gradient(0deg, rgba(255, 255, 255, 0.28) 1px, transparent 1px),
+			linear-gradient(135deg, rgba(220, 232, 252, 0.94), rgba(255, 246, 228, 0.9));
+		background-size: auto, 2rem 2rem, 2rem 2rem, auto;
 	}
 
-	.akutan-meal-frame img {
-		width: 100%;
-		height: 100%;
-		object-fit: cover;
+	.linsu-card::before {
+		border-color: rgba(47, 79, 154, 0.12);
 	}
 
-	.akutan-meal-frame > span {
-		position: absolute;
-		left: 0;
-		bottom: 1.2rem;
-		padding: 0.52rem 1.2rem 0.52rem 1.8rem;
-		background: var(--chili);
-		color: #ffffff;
+	.character-copy h3 small {
+		margin-left: 0.35rem;
+		color: var(--muted);
 		font-size: 0.78rem;
-		font-weight: 900;
-		clip-path: polygon(0 0, 100% 0, calc(100% - 0.5rem) 50%, 100% 100%, 0 100%);
-	}
-
-	.akutan-profile-row {
-		position: relative;
-		z-index: 1;
-		display: grid;
-		grid-template-rows: minmax(11rem, 0.78fr) minmax(0, 1fr);
-		gap: 0.8rem;
-		min-width: 0;
-	}
-
-	.akutan-expression-strip {
-		overflow: hidden;
-		border: 7px solid rgba(255, 255, 255, 0.88);
-		border-radius: 6px;
-		background: #ffffff;
-		box-shadow: 0 12px 26px rgba(91, 61, 35, 0.12);
-	}
-
-	.akutan-expression-strip img {
-		width: 100%;
-		height: 100%;
-		object-fit: cover;
-	}
-
-	.akutan-profile-row .character-copy {
-		align-self: start;
-		padding: 0.8rem 0.8rem 0.5rem;
+		font-weight: 800;
+		letter-spacing: 0.06em;
 	}
 
 	.trio-lineup {
@@ -3939,18 +3822,13 @@ const hamiStructuredData = {
 			grid-template-columns: 1fr;
 		}
 
-		.watch-layout,
-		.akutan-card {
+		.watch-layout {
 			grid-template-columns: 1fr;
 		}
 
+
 		.watch-picks {
 			grid-template-columns: repeat(2, minmax(0, 1fr));
-			grid-template-rows: none;
-		}
-
-		.akutan-profile-row {
-			grid-template-columns: minmax(18rem, 0.7fr) minmax(0, 1fr);
 			grid-template-rows: none;
 		}
 
@@ -4096,7 +3974,6 @@ const hamiStructuredData = {
 		.character-section-header h2,
 		.mini-section h2,
 		.watch-header h2,
-		.new-face-copy h2,
 		.episode-strip h2,
 		.recipe-spotlight h2,
 		.movie-band h2,
@@ -4189,21 +4066,6 @@ const hamiStructuredData = {
 			font-size: 1.15rem;
 		}
 
-		.new-face-band {
-			grid-template-columns: 1fr;
-		}
-
-		.new-face-visual {
-			min-height: auto;
-			aspect-ratio: 16 / 9;
-		}
-
-		.new-face-copy {
-			padding: 2.2rem 1.2rem 2.5rem;
-			border-left: 0;
-			border-top: 0.5rem solid var(--chili);
-		}
-
 		.fact-list div {
 			grid-template-columns: 1fr;
 			gap: 0.28rem;
@@ -4237,24 +4099,6 @@ const hamiStructuredData = {
 		.character-copy p {
 			font-size: 0.88rem;
 			line-height: 1.65;
-		}
-
-		.akutan-card {
-			grid-template-columns: 1fr;
-		}
-
-		.akutan-meal-frame {
-			min-height: auto;
-			aspect-ratio: 16 / 9;
-		}
-
-		.akutan-profile-row {
-			grid-template-columns: 1fr;
-			grid-template-rows: auto auto;
-		}
-
-		.akutan-expression-strip {
-			aspect-ratio: 16 / 9;
 		}
 
 		.trio-lineup {
