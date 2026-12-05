@@ -1156,5 +1156,155 @@
     "height": 941,
     "bytes": 119049,
     "hasAlpha": false
+  },
+  "/images/hami/hakata/flight-home.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 30520,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/hakataya-ramen.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 55048,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/hakataya-tray.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 38412,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/hamburg.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 35893,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/heaven.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 30371,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/ika-dream.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 71421,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/ika-sugata.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 57654,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/ika-tempura.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 35042,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/ikkousha-foam.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 12439,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/ikkousha.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 32256,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/issou-line.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 84850,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/izakaya-feast.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 55608,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/izakaya-hami.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 48769,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/meat-sushi.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 23619,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/nekota-meet.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 60185,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/sashimi-teishoku.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 53784,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/steak-laugh.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 39215,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/steak-set.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 37306,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/umanari.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 53758,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/hakata-key-visual.avif": {
+    "width": 1600,
+    "height": 902,
+    "bytes": 447362,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/s9z_1Q8TCn4.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 152642,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/aAWnrbF4AoY.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 154952,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/On2j6cLnock.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 208550,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/JhQOreeJBo8.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 268137,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/XSGU7V812bQ.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 91580,
+    "hasAlpha": false
   }
 }

@@ -1,0 +1,265 @@
+---
+import HamiImage from '../../../components/hami/HamiImage.astro';
+import HamiRecipeLayout from '../../../layouts/HamiRecipeLayout.astro';
+
+const canonicalPath = '/hami-preview/recipes/hakata-gourmet/';
+const specialPath = '/hami-preview/hakata/';
+const title = '博多編の食べもの案内 | ハミちゃんの日常飯';
+const description =
+	'「ハミちゃんの日常飯」長尺特別編・博多でおなかパンパン！編に登場する、もつ鍋ちゃんぽん、290円の博多ラーメン、鉄板焼きのコース、泡系豚骨、イカの姿造り、魚介豚骨、刺身定食を紹介する、つくり方ではない作中グルメ案内です。';
+const youtubeVideoId = 'JhQOreeJBo8';
+const youtubeVideoTitle = '【長尺特別編】ハミちゃんの日常飯　博多でおなかパンパン！編【グルメアニメ】';
+const youtubeUrl = `https://www.youtube.com/watch?v=${youtubeVideoId}&list=PLQowZoIyUibREBdE8UuNSy5B2t5l7RFOi`;
+const siteUrl = Astro.site ?? Astro.url.origin;
+const canonicalUrl = new URL(canonicalPath, siteUrl).href;
+const keyVisualPath = '/images/hami/hakata/hakata-key-visual.avif';
+const youtubeThumbnailPath = '/images/hami/hakata/hakata-youtube-thumbnail.jpg';
+const youtubeThumbnailUrl = new URL(youtubeThumbnailPath, siteUrl).href;
+
+const foods = [
+	{
+		id: 'izakaya',
+		order: '01',
+		day: 'DAY 1 · 交流会の居酒屋',
+		name: 'イカの姿造りと、もつ鍋ちゃんぽん',
+		image: '/images/hami/hakata/izakaya-hami.avif',
+		description: 'イベント後の打ち上げで並んだ、イカの姿造り、刺身の盛り合わせ、もつ鍋。ここで食べた透き通るイカが、翌日の夜まで続く伏線になります。',
+		point: 'もつ鍋のシメは、ちゃんぽん麺。もつの旨みが溶けたスープを麺が吸って、ハミちゃんの「たまんないよぉっ！」が出ます。',
+		quote: 'ハミ「 わぁ……イカの姿造り、透き通ってる！ コリコリで甘ぁいっ！ 」',
+	},
+	{
+		id: 'hakataya',
+		order: '02',
+		day: 'DAY 1 · 深夜',
+		name: 'はかたやの豚骨ラーメンと焼き餃子',
+		image: '/images/hami/hakata/hakataya-ramen.avif',
+		description: '猫田さんが「博多の深夜は、まずここで締めるのが礼儀」と連れて行く一軒。券売機には、作中で290円の博多ラーメン。麺の硬さはバリカタ、カタ、フツウから選びます。',
+		point: '軽めのスープは、飲んだあとでもするする入る。半分ほど食べたら紅生姜とごまを足して、味をキリッと変えるのが猫田さん流です。',
+		quote: 'ハミ「 さっきまであんなに苦しかったのに、夜中のとんこつってすっと沁みますね！ 」',
+	},
+	{
+		id: 'issou',
+		order: '—',
+		day: 'DAY 2 · 昼前',
+		name: '一双（行列で断念）',
+		image: '/images/hami/hakata/issou-line.avif',
+		description: 'ハミちゃんが食べたかった、泡豚骨で知られる人気店。角を曲がった先まで、およそ400メートルの行列が続いていました。',
+		point: '食べられなかった一軒です。猫田さんの「いつもこんなもんでしょ」を聞いたハミちゃんは、九州の牛肉へ方針を切り替えます。',
+		quote: '猫田「 まぁ一双だしね。いつもこんなもんでしょ。 」',
+	},
+	{
+		id: 'medium-rare',
+		order: '03',
+		day: 'DAY 2 · 昼',
+		name: 'Medium Rare のランチコース',
+		image: '/images/hami/hakata/hamburg.avif',
+		description: '猫田さんが両面開きのスマホで見つけた鉄板焼きの店。作中では6,800円のコースを選び、赤ワインとヒレの追加まで注文します。',
+		point: 'オクラとハモのあんかけ茶碗蒸し、二度炙りの肉寿司、フォアグラ入りハンバーグ、九州産のヒレとロース。最後は、ごはんと明太子を交互に。',
+		quote: 'ハミ「 噛んでないのに脂が甘く溶けて……天国が見えますぅ……！ 」',
+	},
+	{
+		id: 'ikkousha',
+		order: '04',
+		day: 'DAY 2 · 16時',
+		name: '一幸舎の泡系豚骨ラーメン',
+		image: '/images/hami/hakata/ikkousha-foam.avif',
+		description: 'カラオケ店でイベントのレポートを書き上げた帰り道に見つけた、駅前の一軒。朝は行列だったのに、16時はちょうど空いていました。',
+		point: 'スープの表面が、ふわふわに泡立っています。濃厚なのに、泡のおかげで口当たりはまろやか。',
+		quote: 'ハミ「 すっごい濃厚なのに、泡のおかげでまろやかっ！ 」',
+	},
+	{
+		id: 'sakana-ichiba',
+		order: '05',
+		day: 'DAY 2 · 夜',
+		name: 'さかな市場のイカの姿造り',
+		image: '/images/hami/hakata/ika-sugata.avif',
+		description: '前の晩のイカが忘れられず、スマホの音声アシスタントに聞いて見つけた店。店内の生け簀でイカが泳いでいます。イカのワタ和えと辛子明太子もいっしょに。',
+		point: '姿造りは塩とレモンで。エンペラとゲソを残して店員さんに声をかけると、天ぷらにして出してくれます（後造り）。',
+		quote: 'ハミ「 お刺身と天ぷらで二度おいしいなんて、福岡ずるいよぉ〜！ 」',
+	},
+	{
+		id: 'umanari',
+		order: '06',
+		day: 'DAY 3 · 福岡空港の朝',
+		name: '海鳴の魚介豚骨ラーメン',
+		image: '/images/hami/hakata/umanari.avif',
+		description: '帰る日の朝、「もう一杯だけ」と空港で入った一軒。豚骨に魚介を重ねたスープで、前の日の一幸舎とはまったく違う味です。',
+		point: 'ひと口目で、魚介の旨みが波のように押し寄せます。朝でも、ぺろっと完食。',
+		quote: 'ハミ「 昨日の一幸舎とも全然違う！ 魚介の旨みがぶわぁ〜って来るよ！ 」',
+	},
+	{
+		id: 'sashimi-teishoku',
+		order: '07',
+		day: 'DAY 3 · 搭乗前',
+		name: '空港の刺身定食',
+		image: '/images/hami/hakata/sashimi-teishoku.avif',
+		description: 'ラーメンを食べ終えてお腹をさすったハミちゃんが、真顔でつぶやいてからのハシゴ。旅の締めの7軒目です。',
+		point: 'ほかほかのごはんに新鮮な刺身をのせて。福岡の三日間は、ここで「ごちそうさま」。',
+		quote: 'ハミ「 ……うーん。まだ足りないなぁ。 」',
+	},
+];
+
+const shops = ['博多ラーメン はかたや', '博多 一双', 'Medium Rare', '博多 一幸舎', '博多海鮮 さかな市場', 'ラーメン 海鳴'];
+
+const structuredData = {
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'CollectionPage',
+			'@id': canonicalUrl,
+			url: canonicalUrl,
+			name: title,
+			description,
+			inLanguage: 'ja-JP',
+			primaryImageOfPage: new URL(keyVisualPath, siteUrl).href,
+			mainEntity: {
+				'@type': 'ItemList',
+				itemListElement: foods.map((food, index) => ({
+					'@type': 'ListItem',
+					position: index + 1,
+					name: food.name,
+					url: `${canonicalUrl}#${food.id}`,
+				})),
+			},
+		},
+		{
+			'@type': 'VideoObject',
+			'@id': `${canonicalUrl}#video`,
+			name: youtubeVideoTitle,
+			description,
+			url: youtubeUrl,
+			embedUrl: `https://www.youtube.com/embed/${youtubeVideoId}`,
+			thumbnailUrl: [youtubeThumbnailUrl],
+			uploadDate: '2026-12-05T01:00:17-08:00',
+			duration: 'PT20M28S',
+			inLanguage: 'ja-JP',
+		},
+		{
+			'@type': 'BreadcrumbList',
+			itemListElement: [
+				{
+					'@type': 'ListItem',
+					position: 1,
+					name: 'ハミちゃんの日常飯',
+					item: new URL('/hami-preview/', siteUrl).href,
+				},
+				{
+					'@type': 'ListItem',
+					position: 2,
+					name: 'おうち再現レシピ',
+					item: new URL('/hami-preview/recipes/', siteUrl).href,
+				},
+				{
+					'@type': 'ListItem',
+					position: 3,
+					name: '博多編の食べもの案内',
+					item: canonicalUrl,
+				},
+			],
+		},
+	],
+};
+---
+
+<HamiRecipeLayout
+	{title}
+	{description}
+	{canonicalPath}
+	ogImage={youtubeThumbnailPath}
+	{structuredData}
+	brandSubtitle="博多編・食べもの案内"
+	navigationLabel="博多編の案内"
+	navigationLinks={[
+		{ href: specialPath, label: '博多特別編' },
+		{ href: '/hami-preview/recipes/', label: 'レシピ一覧' },
+		{ href: '/hami-preview/', label: '特設トップ' },
+	]}
+	footerTagline="7軒の味を、物語のままもう一度。"
+>
+	<section class="hiroshima-guide-hero hakata-guide-hero">
+		<div class="hiroshima-guide-hero__copy">
+			<p class="eyebrow">FOODS IN THE HAKATA SPECIAL</p>
+			<h1>つくり方ではなく、<br /><em>はしごの順に。</em></h1>
+			<p>
+				ここは、家庭向けの分量や手順を置くレシピページではありません。
+				博多編でハミちゃんが食べた7軒と、行列で入れなかった1軒を、場面の順に紹介する案内です。
+			</p>
+			<div class="hiroshima-guide-hero__actions">
+				<a class="pill-button pill-button--coral" href={specialPath}>特別編のページへ <span aria-hidden="true">→</span></a>
+				<a class="text-link" href={youtubeUrl} target="_blank" rel="noreferrer">YouTubeで本編を見る <span aria-hidden="true">↗</span></a>
+			</div>
+		</div>
+		<figure class="hiroshima-guide-hero__visual">
+			<HamiImage
+				src={keyVisualPath}
+				alt="博多の料理を前に笑うハミちゃんと猫田さん"
+				fetchpriority="high"
+			/>
+		</figure>
+	</section>
+
+	<section class="hiroshima-guide hakata-guide recipe-container" aria-labelledby="hakata-guide-title">
+		<header class="recipe-section-heading">
+			<div>
+				<p class="section-kicker">SEVEN STOPS, ONE DETOUR</p>
+				<h2 id="hakata-guide-title">博多編の食べもの</h2>
+			</div>
+			<p>お腹がいっぱいでも、次の一軒には理由があります。</p>
+		</header>
+
+		<div class="hiroshima-guide__grid">
+			{foods.map((food) => (
+				<article class="hiroshima-guide-card" id={food.id}>
+					<div class="hiroshima-guide-card__visual">
+						<HamiImage src={food.image} alt={food.name} />
+						<span>{food.order}</span>
+					</div>
+					<div class="hiroshima-guide-card__copy">
+						<p class="section-kicker">{food.day}</p>
+						<h3>{food.name}</h3>
+						<p>{food.description}</p>
+						<aside class="hiroshima-guide-card__point">
+							<strong>ワンポイント</strong>
+							<p>{food.point}</p>
+						</aside>
+						<blockquote><span>CHARACTER NOTE</span><p>{food.quote}</p></blockquote>
+					</div>
+				</article>
+			))}
+		</div>
+	</section>
+
+	<section class="hiroshima-ryokan-note hakata-shops-note recipe-container" aria-labelledby="hakata-shops-title">
+		<div>
+			<p class="section-kicker">SHOPS IN THE EPISODE</p>
+			<h2 id="hakata-shops-title">本編で紹介した<br />お店</h2>
+		</div>
+		<div>
+			<ul class="hakata-shops-note__list">
+				{shops.map((shop) => <li>{shop}</li>)}
+			</ul>
+			<p>
+				本編のエンディングにも載せている店名です。価格やメニュー、行列の長さは作中のもので、いまの営業内容とは違うことがあります。
+				お出かけの前に、各店の最新の情報をご確認ください。
+			</p>
+		</div>
+	</section>
+
+	<section class="hiroshima-watch-band isekai-watch-band hakata-watch-band">
+		<div class="recipe-container hiroshima-watch-band__inner">
+			<a class="hiroshima-watch-thumbnail" href={youtubeUrl} target="_blank" rel="noreferrer" aria-label="ハミちゃんの日常飯 博多でおなかパンパン！編をYouTubeで見る">
+				<HamiImage src="/images/hami/hakata/flight-home.avif" alt="帰りの飛行機の座席で、両手を合わせてほほえむハミちゃん" />
+				<span aria-hidden="true">▶</span>
+			</a>
+			<div class="hiroshima-watch-band__copy">
+				<p class="section-kicker">WATCH THE SPECIAL</p>
+				<h2>味の続きは、<br />本編のなかへ。</h2>
+				<p class="hiroshima-watch-band__title">{youtubeVideoTitle}</p>
+				<p>居酒屋から空港まで、7軒の食べ歩きをYouTube本編でどうぞ。</p>
+				<a class="pill-button pill-button--cream" href={youtubeUrl} target="_blank" rel="noreferrer">
+					博多特別編を見る <span aria-hidden="true">↗</span>
+				</a>
+			</div>
+		</div>
+	</section>
+</HamiRecipeLayout>

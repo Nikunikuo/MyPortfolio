@@ -227,11 +227,57 @@ const episodes = [
 		copy: 'RPGの装備で旅する四人が、草原の野営で白いシチューを囲む。においにつられて、王冠のイノシシまで。',
 		youtubeId: 'zhsU84XZQ3g',
 		pageHref: '/hami-preview/isekai/',
+	},
+	{
+		no: 'WARASHIBE',
+		episodeNumberUnconfirmed: true,
+		title: 'わらしべのすき焼き編',
+		food: 'すき焼き',
+		image: '/images/hami/episodes/s9z_1Q8TCn4.avif',
+		copy: '今日はあくたんちですき焼き。卵を買いに行っただけなのに、なぜかマグロを担いで帰ってくる。',
+		youtubeId: 's9z_1Q8TCn4',
+	},
+	{
+		no: 'BUGYO',
+		episodeNumberUnconfirmed: true,
+		title: 'めし奉行編',
+		food: '献上饅頭',
+		image: '/images/hami/episodes/aAWnrbF4AoY.avif',
+		copy: '時代劇のギャグ回。寝たまま裁きをこなす飯奉行ミルちゃんに、書記のハミちゃんは振り回されっぱなし。',
+		youtubeId: 'aAWnrbF4AoY',
+	},
+	{
+		no: 'HOTCAKE',
+		episodeNumberUnconfirmed: true,
+		title: '飛翔のホットケーキ編',
+		food: 'ホットケーキ',
+		image: '/images/hami/episodes/On2j6cLnock.avif',
+		copy: 'フライパンでホットケーキを返したいハミちゃんに、リンスーの拳法特訓。座布団が飛び、ホットケーキも飛ぶ。',
+		youtubeId: 'On2j6cLnock',
+	},
+	{
+		no: 'HAKATA',
+		episodeNumberUnconfirmed: true,
+		title: '博多でおなかパンパン！編',
+		food: '博多グルメ7軒',
+		image: '/images/hami/episodes/JhQOreeJBo8.avif',
+		copy: '20分の長尺特別編。福岡出張のハミちゃんが、地元の猫田さんの案内で、居酒屋から空港まで7軒をハシゴする。',
+		youtubeId: 'JhQOreeJBo8',
+		pageHref: '/hami-preview/hakata/',
+		recipeHref: '/hami-preview/recipes/hakata-gourmet/',
 		isLatest: true,
 	},
 ];
 
 const specials = [
+	{
+		no: 'BEHIND 2',
+		title: '制作の裏側：Topview T1 vs Seedance 2.5 ガチ比較編',
+		food: 'メイキング',
+		image: '/images/hami/episodes/XSGU7V812bQ.avif',
+		copy: 'いつも使っている動画生成AIを、同じ指示とブラインドで6ラウンド比べました。',
+		youtubeId: 'XSGU7V812bQ',
+	},
 	{
 		no: 'SONG',
 		title: '主題歌MV『しあわせの歌』',
@@ -450,7 +496,7 @@ const siteUrl = Astro.site ?? new URL('https://niku.studio');
 const canonicalUrl = new URL('/hami-preview/', siteUrl).toString();
 const pageTitle = 'ハミちゃんの日常飯 | 日常系ごはんアニメ特設サイト';
 const pageDescription =
-	`ハミちゃんの日常飯は、食べることが大好きなハミちゃん、無口で食欲旺盛なミルちゃん、激辛に強く猫舌なあくたんを中心に、中華飯店の店主・林素も食卓を囲む日常系ごはんアニメです。公開済みの本編${mainEpisodeCount}本、広島旅行特別編、対応する家庭向けレシピを案内しています。最新本編は「異世界転生！？編」です。`;
+	`ハミちゃんの日常飯は、食べることが大好きなハミちゃん、無口で食欲旺盛なミルちゃん、激辛に強く猫舌なあくたんを中心に、中華飯店の店主・林素も食卓を囲む日常系ごはんアニメです。公開済みの本編${mainEpisodeCount}本、広島旅行特別編、対応する家庭向けレシピを案内しています。最新本編は20分の長尺特別編「博多でおなかパンパン！編」です。`;
 const pageKeywords = [
 	'ハミちゃんの日常飯',
 	'ハミちゃん',
@@ -494,6 +540,18 @@ const pageKeywords = [
 	'広島お好み焼き',
 	'焼き牡蠣',
 	'あなごめし',
+	'わらしべのすき焼き編',
+	'すき焼き',
+	'めし奉行編',
+	'時代劇',
+	'飛翔のホットケーキ編',
+	'ホットケーキ',
+	'博多でおなかパンパン！編',
+	'博多グルメ',
+	'もつ鍋',
+	'博多ラーメン',
+	'豚骨ラーメン',
+	'イカの姿造り',
 ].join(', ');
 const ogImageUrl = new URL('/images/hami/gekikara-card.png', siteUrl).toString();
 const logoUrl = new URL('/images/hami/logo.png', siteUrl).toString();
@@ -588,9 +646,11 @@ const hamiStructuredData = {
 			},
 			breadcrumb: { '@id': `${canonicalUrl}#breadcrumb` },
 			datePublished: '2026-06-03',
-			dateModified: '2026-11-11',
+			dateModified: '2026-12-06',
 			relatedLink: [
 				new URL('/hami-preview/recipes/', siteUrl).toString(),
+				new URL('/hami-preview/hakata/', siteUrl).toString(),
+				new URL('/hami-preview/recipes/hakata-gourmet/', siteUrl).toString(),
 				new URL('/hami-preview/isekai/', siteUrl).toString(),
 				new URL('/hami-preview/recipes/miru-day-food-guide/', siteUrl).toString(),
 				new URL('/hami-preview/recipes/hiroshima-gourmet/', siteUrl).toString(),
@@ -820,7 +880,7 @@ const hamiStructuredData = {
 				<a href="#characters">CHARACTER</a>
 				<a href="#episodes">EPISODE</a>
 				<a href="#recipes" class="nav-recipe"><span>{recipeCount}</span>RECIPE</a>
-				<a href="/hami-preview/hiroshima/" class="nav-hiroshima"><span>SP</span>広島</a>
+				<a href="/hami-preview/hakata/" class="nav-hiroshima"><span>SP</span>博多</a>
 				<a href="#goods">GOODS</a>
 				<a href="/hami-preview/fanworks/">FANWORKS</a>
 				<a href="#movies">MOVIE</a>
@@ -866,7 +926,7 @@ const hamiStructuredData = {
 						<a href="#watch">最新本編をみる</a>
 						<a href="#episodes">本編から選ぶ</a>
 						<a class="hero-recipe-action" href="/hami-preview/recipes/"><span>PICK UP</span><strong>家庭向けレシピ</strong></a>
-						<a class="hero-hiroshima-action" href="/hami-preview/hiroshima/"><span>SP</span><strong>広島旅行特別編</strong></a>
+						<a class="hero-hiroshima-action" href="/hami-preview/hakata/"><span>SP</span><strong>博多の長尺特別編</strong></a>
 					</div>
 				</div>
 			</section>
@@ -935,10 +995,36 @@ const hamiStructuredData = {
 				</div>
 			</section>
 
+			<section class="hiroshima-spotlight hakata-spotlight" aria-labelledby="hakata-spotlight-title">
+				<div class="hiroshima-spotlight-inner">
+					<div class="hiroshima-spotlight-copy">
+						<div class="hiroshima-launch-badge"><span>NEW</span><strong>博多編、20分の長尺で公開中。</strong></div>
+						<p class="section-kicker">HAKATA / SPECIAL EPISODE</p>
+						<h2 id="hakata-spotlight-title">おなかパンパン、<br /><em>でも、まだいける。</em></h2>
+						<p>
+							もつ鍋、290円の博多ラーメン、二度炙りの肉寿司、泡系豚骨、イカの姿造り。
+							福岡出張のハミちゃんが、地元の猫田さんの案内で7軒をハシゴします。
+						</p>
+						<div class="hiroshima-spotlight-actions">
+							<a href="/hami-preview/hakata/">特別編のページへ <span aria-hidden="true">→</span></a>
+							<a href="/hami-preview/recipes/hakata-gourmet/">7軒の味をのぞく <span aria-hidden="true">→</span></a>
+						</div>
+					</div>
+					<figure class="hiroshima-spotlight-visual">
+						<HamiImage
+							src="/images/hami/hakata/hakata-key-visual.avif"
+							alt="博多の料理を前に笑うハミちゃんと猫田さん。手前では、留守番のミルちゃん、あくたん、リンスーが泣いている"
+							loading="lazy"
+						/>
+						<figcaption>留守番の三人は、たぶん泣いています。</figcaption>
+					</figure>
+				</div>
+			</section>
+
 			<section class="hiroshima-spotlight isekai-spotlight" aria-labelledby="isekai-spotlight-title">
 				<div class="hiroshima-spotlight-inner">
 					<div class="hiroshima-spotlight-copy">
-						<div class="hiroshima-launch-badge"><span>NEW</span><strong>異世界転生！？編、公開中。</strong></div>
+						<div class="hiroshima-launch-badge"><span>FANTASY</span><strong>異世界転生！？編、公開中。</strong></div>
 						<p class="section-kicker">FANTASY SPECIAL / ISEKAI</p>
 						<h2 id="isekai-spotlight-title">剣も魔法も、<br /><em>ひと休み。</em></h2>
 						<p>
@@ -1330,6 +1416,8 @@ const hamiStructuredData = {
 			<nav aria-label="Footer navigation">
 				<a href="#top">ページ上部へ</a>
 				<a href="/hami-preview/recipes/">全{recipeCount}レシピ</a>
+				<a href="/hami-preview/hakata/">博多でおなかパンパン！編の特設ページ</a>
+				<a href="/hami-preview/recipes/hakata-gourmet/">博多編の食べもの案内</a>
 				<a href="/hami-preview/isekai/">異世界転生！？編の特設ページ</a>
 				<a href="/hami-preview/recipes/miru-day-food-guide/">ミルちゃんの1日・作中メニュー案内</a>
 				<a href="/hami-preview/hiroshima/">広島旅行特別編</a>
@@ -2625,6 +2713,56 @@ const hamiStructuredData = {
 		font-family: "Yomogi", "M PLUS Rounded 1c", sans-serif;
 		font-size: 0.82rem;
 		font-weight: 700;
+	}
+
+	.hakata-spotlight {
+		border-color: rgba(184, 50, 43, 0.2);
+		background:
+			radial-gradient(circle at 8% 8%, rgba(255, 214, 150, 0.6), transparent 21%),
+			radial-gradient(circle at 92% 92%, rgba(226, 92, 70, 0.22), transparent 30%),
+			linear-gradient(135deg, #fff1e6, #fffaf2 52%, #fbe4d8);
+	}
+
+	.hakata-spotlight::after {
+		background: rgba(184, 50, 43, 0.08);
+	}
+
+	.hakata-spotlight .hiroshima-launch-badge {
+		border-color: rgba(184, 50, 43, 0.22);
+		color: #8c2a24;
+		box-shadow: 0 8px 18px rgba(184, 50, 43, 0.11);
+	}
+
+	.hakata-spotlight .hiroshima-launch-badge span,
+	.hakata-spotlight .hiroshima-spotlight-actions a {
+		background: #b8322b;
+		border-color: #b8322b;
+	}
+
+	.hakata-spotlight .section-kicker,
+	.hakata-spotlight h2 em,
+	.hakata-spotlight .hiroshima-spotlight-visual figcaption {
+		color: #b8322b;
+	}
+
+	.hakata-spotlight .hiroshima-spotlight-copy > p:not(.section-kicker) {
+		color: #6b4a42;
+	}
+
+	.hakata-spotlight .hiroshima-spotlight-actions a {
+		box-shadow: 0 9px 0 rgba(112, 30, 24, 0.22), 0 16px 28px rgba(184, 50, 43, 0.16);
+	}
+
+	.hakata-spotlight .hiroshima-spotlight-actions a + a {
+		background: rgba(255, 255, 255, 0.8);
+		border-color: rgba(184, 50, 43, 0.42);
+		color: #8c2a24;
+		box-shadow: 0 9px 0 rgba(184, 50, 43, 0.12), 0 16px 28px rgba(184, 50, 43, 0.1);
+	}
+
+	.hakata-spotlight .hiroshima-spotlight-visual {
+		box-shadow: 0 24px 44px rgba(102, 42, 30, 0.2);
+		transform: rotate(1.6deg);
 	}
 
 	.isekai-spotlight {

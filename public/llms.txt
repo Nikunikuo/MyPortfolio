@@ -16,9 +16,10 @@
 - Type: 日常系ごはんアニメ / short food anime
 - Summary: ハミちゃんの日常飯 is a cute, cozy, slightly strange food anime. ハミちゃん loves eating, ミルちゃん is quiet but boldly food-driven, and あくたん is a tough, spicy-food-loving woman who is secretly sensitive to hot temperatures. Everyday meals become small emotional incidents.
 - Production: Most production stages of ハミちゃんの日常飯 use AI.
-- Main characters: 羽村美緒 / ハミちゃん, 美沙尾ぷるむ / ミルちゃん, 阿久科辛子 / あくたん
-- Public main episodes: 14, from 背徳の卵かけご飯編 through 郷愁のルンダン編.
-- Recipes: https://niku.studio/hami-preview/recipes/ — one household recipe page for each of the 14 episodes, with ingredients, steps, character comments, and episode video links.
+- Main characters: 羽村美緒 / ハミちゃん, 美沙尾ぷるむ / ミルちゃん, 阿久科辛子 / あくたん, and 林素 / リン・スー (a Chinese restaurant owner and martial artist)
+- Public main episodes: 30, from 背徳の卵かけご飯編 through 博多でおなかパンパン！編 (the latest, a 20-minute special released 2026-12-05).
+- Special pages: 広島旅行特別編 https://niku.studio/hami-preview/hiroshima/ , 異世界転生！？編 https://niku.studio/hami-preview/isekai/ , 博多でおなかパンパン！編 https://niku.studio/hami-preview/hakata/ (with an in-story food guide at https://niku.studio/hami-preview/recipes/hakata-gourmet/ ).
+- Recipes: https://niku.studio/hami-preview/recipes/ — household recipe pages for the first 14 episodes, with ingredients, steps, character comments, and episode video links.
 - Fanwork guidelines: https://niku.studio/hami-preview/fanworks/ — guidance for fan art, videos, AI-assisted works, individual small-scale sales, credits, and prohibited uses. Recommended hashtag: #ハミちゃんの日常飯
 - Official goods: https://nikuoosika.booth.pm/ — official BOOTH shop 大鹿堂, featuring ハミちゃんの日常飯 clear files and acrylic stands.
 - Watch: https://www.youtube.com/playlist?list=PLQowZoIyUibREBdE8UuNSy5B2t5l7RFOi

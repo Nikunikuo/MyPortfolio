@@ -3183,3 +3183,185 @@ h3 {
 		transition: none;
 	}
 }
+
+/* 博多でおなかパンパン！編: 明太子の赤と、豚骨スープのクリーム */
+.hakata-hero {
+	background:
+		radial-gradient(circle at 84% 12%, rgba(226, 92, 70, 0.26), transparent 26%),
+		radial-gradient(circle at 6% 90%, rgba(248, 200, 90, 0.22), transparent 30%),
+		linear-gradient(145deg, #fff6ec 0%, #fffaf2 52%, #fbeee2 100%);
+}
+
+.hakata-hero h1 {
+	font-size: clamp(2.45rem, 3.7vw, 3.85rem);
+}
+
+.hakata-hero h1 em,
+.hakata-guide-hero h1 em,
+.hakata-feature h2 em,
+.hakata-special-callout .hiroshima-special-callout__copy h2 em {
+	color: #b8322b;
+	font-style: normal;
+}
+
+.hakata-hero .hiroshima-hero__badges span {
+	border-color: rgba(184, 50, 43, 0.26);
+	color: #a32c26;
+}
+
+.hakata-hero .hiroshima-hero__visual figcaption,
+.hakata-route .hiroshima-route__tram figcaption {
+	color: #a32c26;
+}
+
+.hakata-route .hiroshima-route__list li > span {
+	background: #b8322b;
+}
+
+.hakata-route .hiroshima-route__list small,
+.hakata-voices blockquote span,
+.hakata-crawl .isekai-party-card__gear {
+	color: #b8322b;
+}
+
+.hakata-crawl .isekai-party-card {
+	border-color: rgba(184, 50, 43, 0.15);
+	box-shadow: 0 13px 33px rgba(102, 42, 30, 0.09);
+}
+
+.hakata-crawl .isekai-party-card__visual {
+	display: block;
+	background: #f6e6da;
+}
+
+.hakata-crawl .isekai-party-card__visual img {
+	transition: transform 260ms ease;
+}
+
+.hakata-crawl .isekai-party-card__visual:hover img {
+	transform: scale(1.04);
+}
+
+.hakata-crawl .isekai-party-card__visual > span {
+	border-color: rgba(255, 226, 190, 0.75);
+	background: rgba(150, 38, 32, 0.92);
+	color: #fff1dc;
+}
+
+.hakata-crawl .isekai-party-card.is-skipped .isekai-party-card__visual > span {
+	background: rgba(64, 46, 40, 0.88);
+}
+
+.hakata-crawl .isekai-party-card.is-skipped .isekai-party-card__visual img {
+	filter: saturate(0.75);
+}
+
+.hakata-crawl h3 {
+	font-size: 1.12rem;
+}
+
+.isekai-party-card__copy > p.hakata-crawl__dish {
+	margin-bottom: 8px;
+	color: var(--hami-ink);
+	font-size: 0.86rem;
+	font-weight: 700;
+	line-height: 1.55;
+}
+
+.hakata-feature {
+	background:
+		radial-gradient(circle at 92% 12%, rgba(226, 92, 70, 0.16), transparent 26%),
+		linear-gradient(150deg, #fff8ee 0%, #fbeee0 100%);
+}
+
+.hakata-feature--sea {
+	background:
+		radial-gradient(circle at 8% 14%, rgba(104, 186, 214, 0.24), transparent 28%),
+		linear-gradient(150deg, #f3fafc 0%, #fff8ee 100%);
+}
+
+.hakata-feature--sea h2 em {
+	color: #1f6f8b;
+}
+
+.hakata-watch-band {
+	background:
+		radial-gradient(circle at 86% 14%, rgba(248, 200, 90, 0.26), transparent 23%),
+		linear-gradient(135deg, #4a1a17, #8c2a24 52%, #b8463a);
+}
+
+.hakata-watch-band .hiroshima-watch-thumbnail::after {
+	background: linear-gradient(135deg, rgba(60, 18, 14, 0.03), rgba(60, 18, 14, 0.4));
+}
+
+.hakata-watch-band .hiroshima-watch-thumbnail > span {
+	background: rgba(150, 38, 32, 0.94);
+}
+
+.hakata-guide .hiroshima-guide-card__visual > span {
+	background: #b8322b;
+}
+
+.hakata-guide .hiroshima-guide-card blockquote span {
+	color: #b8322b;
+}
+
+.hakata-shops-note__list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin: 0 0 18px;
+	padding: 0;
+	list-style: none;
+}
+
+.hakata-shops-note__list li {
+	padding: 6px 13px;
+	border: 1px solid rgba(184, 50, 43, 0.24);
+	border-radius: 999px;
+	background: var(--hami-paper);
+	color: #a32c26;
+	font-size: 0.86rem;
+	font-weight: 700;
+}
+
+.hakata-shops-note > div > p {
+	margin-bottom: 0;
+	color: var(--hami-muted);
+	font-size: 0.9rem;
+}
+
+.hakata-special-callout {
+	border-color: rgba(184, 50, 43, 0.2);
+	background:
+		radial-gradient(circle at 6% 8%, rgba(248, 200, 90, 0.36), transparent 24%),
+		radial-gradient(circle at 98% 96%, rgba(226, 92, 70, 0.16), transparent 34%),
+		linear-gradient(135deg, #fff4ea 0%, #fffaf2 54%, #fbeadd 100%);
+	box-shadow: 0 18px 46px rgba(102, 42, 30, 0.12);
+}
+
+.hakata-special-callout .hiroshima-special-callout__visual {
+	box-shadow: 0 18px 36px rgba(102, 42, 30, 0.17);
+}
+
+.hakata-special-callout .hiroshima-special-callout__visual > span {
+	border-color: #b8322b;
+	color: #8c2a24;
+	font-size: 0.76rem;
+}
+
+@media (max-width: 720px) {
+	.hakata-hero h1 {
+		font-size: clamp(2.1rem, 9.6vw, 3.2rem);
+	}
+
+	.hakata-crawl h3 {
+		font-size: 1.04rem;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.hakata-crawl .isekai-party-card__visual img {
+		transition: none;
+	}
+}
