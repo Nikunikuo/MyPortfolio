@@ -901,6 +901,16 @@ const hamiStructuredData = {
 					))}
 				</div>
 				<HamiImage
+					src="/images/hami/akutan-dynamic.avif"
+					alt="あくたん"
+					class="float-character akutan"
+				/>
+				<HamiImage
+					src="/images/hami/linsu-dynamic.avif"
+					alt="リンスー"
+					class="float-character linsu"
+				/>
+				<HamiImage
 					src="/images/hami/hami-dynamic.avif"
 					alt="ハミちゃん"
 					class="float-character hami"
@@ -1284,8 +1294,8 @@ const hamiStructuredData = {
 					</article>
 				</div>
 				<figure class="trio-lineup">
-					<HamiImage src="/images/hami/character-lineup.avif" alt="ハミちゃん、ミルちゃん、あくたんの全身と身長差" />
-					<figcaption>小さなリアクション王、静かな大食い、赤い姉御。三人の身長差です。</figcaption>
+					<HamiImage src="/images/hami/character-lineup.avif" alt="ハミちゃん、ミルちゃん、あくたん、リンスーの全身と身長差" />
+					<figcaption>小さなリアクション王、<wbr />静かな大食い、<wbr />赤い姉御、<wbr />拳法使いの店主。<wbr />四人の身長差です。</figcaption>
 				</figure>
 			</section>
 
@@ -1380,7 +1390,7 @@ const hamiStructuredData = {
 					</article>
 					<HamiImage
 						src="/images/hami/character-lineup.avif"
-						alt="ハミちゃん、ミルちゃん、あくたんの全身設定"
+						alt="ハミちゃん、ミルちゃん、あくたん、リンスーの全身設定"
 						class="board-lineup"
 						loading="lazy"
 					/>
@@ -2015,6 +2025,24 @@ const hamiStructuredData = {
 		animation-delay: -1.7s;
 	}
 
+	.float-character.akutan {
+		z-index: 3;
+		left: clamp(-6rem, -5vw, -1rem);
+		bottom: 8rem;
+		width: min(30rem, 31vw);
+		max-height: 76vh;
+		animation-delay: -3.1s;
+	}
+
+	.float-character.linsu {
+		z-index: 5;
+		right: clamp(-3rem, -2vw, -0.5rem);
+		bottom: -0.5rem;
+		width: min(23rem, 24vw);
+		max-height: 54vh;
+		animation-delay: -0.8s;
+	}
+
 	@keyframes floaty {
 		0%,
 		100% {
@@ -2499,6 +2527,8 @@ const hamiStructuredData = {
 		font-size: 1.2rem;
 		font-weight: 700;
 		line-height: 1.8;
+		word-break: keep-all;
+		overflow-wrap: anywhere;
 	}
 
 	.hiroshima-spotlight {
@@ -3956,6 +3986,16 @@ const hamiStructuredData = {
 			width: min(34rem, 42vw);
 		}
 
+		.float-character.akutan {
+			width: min(22rem, 26vw);
+			bottom: 9rem;
+		}
+
+		.float-character.linsu {
+			width: min(17rem, 19vw);
+			right: -0.6rem;
+		}
+
 		.materials-board-section {
 			grid-template-columns: 1fr;
 		}
@@ -4105,6 +4145,26 @@ const hamiStructuredData = {
 			justify-self: start;
 			width: min(9.6rem, 30vw);
 			margin-left: -0.5rem;
+		}
+
+		.float-character.akutan {
+			inset: auto;
+			grid-area: hami;
+			justify-self: start;
+			width: min(7.4rem, 23vw);
+			max-height: 11rem;
+			margin-left: -1.6rem;
+			margin-bottom: 1.2rem;
+		}
+
+		.float-character.linsu {
+			inset: auto;
+			grid-area: miru;
+			justify-self: end;
+			width: min(6.2rem, 19vw);
+			max-height: 9rem;
+			margin-right: -1.3rem;
+			margin-bottom: -0.6rem;
 		}
 
 		.hero-copy h1,
