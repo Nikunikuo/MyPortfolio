@@ -901,22 +901,22 @@ const hamiStructuredData = {
 					))}
 				</div>
 				<HamiImage
-					src="/images/hami/akutan-dynamic.avif"
+					src="/images/hami/hero/hero-akutan.avif"
 					alt="あくたん"
 					class="float-character akutan"
 				/>
 				<HamiImage
-					src="/images/hami/linsu-dynamic.avif"
+					src="/images/hami/hero/hero-linsu.avif"
 					alt="リンスー"
 					class="float-character linsu"
 				/>
 				<HamiImage
-					src="/images/hami/hami-dynamic.avif"
+					src="/images/hami/hero/hero-hami.avif"
 					alt="ハミちゃん"
 					class="float-character hami"
 				/>
 				<HamiImage
-					src="/images/hami/miru-dynamic.avif"
+					src="/images/hami/hero/hero-miru.avif"
 					alt="ミルちゃん"
 					class="float-character miru"
 				/>
@@ -1999,47 +1999,47 @@ const hamiStructuredData = {
 		line-height: 1.1;
 	}
 
+	.proposal-a {
+		/* Akutan is the tallest; the others are sized to the official height lineup. */
+		--stand-h: min(82%, 47vw, 56rem);
+		--stand-edge: clamp(0.4rem, 2.4vw, 4rem);
+	}
+
 	.float-character {
 		position: absolute;
 		z-index: 4;
+		bottom: 1.4rem;
 		width: auto;
 		max-width: none;
-		max-height: 86vh;
+		height: var(--stand-h);
 		object-fit: contain;
-		filter: drop-shadow(0 20px 18px rgba(88, 57, 37, 0.2));
+		filter: drop-shadow(0 18px 16px rgba(88, 57, 37, 0.18));
 		animation: floaty 5s ease-in-out infinite;
-	}
-
-	.float-character.hami {
-		left: clamp(0.5rem, 1.2vw, 1.4rem);
-		bottom: 2.2rem;
-		width: min(40rem, 43vw);
-		max-height: 82vh;
-	}
-
-	.float-character.miru {
-		right: clamp(0.2rem, 0.8vw, 1.1rem);
-		bottom: 1rem;
-		width: min(43rem, 47vw);
-		max-height: 82vh;
-		animation-delay: -1.7s;
 	}
 
 	.float-character.akutan {
 		z-index: 3;
-		left: clamp(-6rem, -5vw, -1rem);
-		bottom: 8rem;
-		width: min(30rem, 31vw);
-		max-height: 76vh;
+		left: var(--stand-edge);
 		animation-delay: -3.1s;
 	}
 
+	.float-character.hami {
+		left: calc(var(--stand-edge) + var(--stand-h) * 0.2);
+		bottom: 1rem;
+		height: calc(var(--stand-h) * 0.8);
+	}
+
+	.float-character.miru {
+		z-index: 3;
+		right: var(--stand-edge);
+		height: calc(var(--stand-h) * 0.98);
+		animation-delay: -1.7s;
+	}
+
 	.float-character.linsu {
-		z-index: 5;
-		right: clamp(-3rem, -2vw, -0.5rem);
-		bottom: -0.5rem;
-		width: min(23rem, 24vw);
-		max-height: 54vh;
+		right: calc(var(--stand-edge) + var(--stand-h) * 0.12);
+		bottom: 0.9rem;
+		height: calc(var(--stand-h) * 0.74);
 		animation-delay: -0.8s;
 	}
 
@@ -3973,27 +3973,13 @@ const hamiStructuredData = {
 			margin: 0 auto;
 		}
 
-		.float-character {
-			opacity: 0.9;
-			max-height: 72vh;
-		}
-
-		.float-character.hami {
-			width: min(31rem, 39vw);
-		}
-
-		.float-character.miru {
-			width: min(34rem, 42vw);
-		}
-
-		.float-character.akutan {
-			width: min(22rem, 26vw);
-			bottom: 9rem;
+		.proposal-a {
+			--stand-h: min(70%, 44vw);
+			--stand-edge: 0.4rem;
 		}
 
 		.float-character.linsu {
-			width: min(17rem, 19vw);
-			right: -0.6rem;
+			right: calc(var(--stand-edge) + var(--stand-h) * 0.03);
 		}
 
 		.materials-board-section {
@@ -4124,47 +4110,43 @@ const hamiStructuredData = {
 			display: none;
 		}
 
+		.proposal-a {
+			--stand-h: min(11.5rem, 46vw);
+		}
+
 		.float-character {
 			position: relative;
 			inset: auto;
 			align-self: end;
-			max-width: 100%;
-			max-height: 14rem;
 			animation-duration: 5.8s;
-		}
-
-		.float-character.hami {
-			grid-area: hami;
-			justify-self: end;
-			width: min(9rem, 28vw);
-			margin-right: -0.45rem;
-		}
-
-		.float-character.miru {
-			grid-area: miru;
-			justify-self: start;
-			width: min(9.6rem, 30vw);
-			margin-left: -0.5rem;
 		}
 
 		.float-character.akutan {
 			inset: auto;
 			grid-area: hami;
 			justify-self: start;
-			width: min(7.4rem, 23vw);
-			max-height: 11rem;
-			margin-left: -1.6rem;
-			margin-bottom: 1.2rem;
+			margin-left: -0.4rem;
+		}
+
+		.float-character.hami {
+			inset: auto;
+			grid-area: hami;
+			justify-self: end;
+			margin-right: -0.6rem;
+		}
+
+		.float-character.miru {
+			inset: auto;
+			grid-area: miru;
+			justify-self: end;
+			margin-right: -0.4rem;
 		}
 
 		.float-character.linsu {
 			inset: auto;
 			grid-area: miru;
-			justify-self: end;
-			width: min(6.2rem, 19vw);
-			max-height: 9rem;
-			margin-right: -1.3rem;
-			margin-bottom: -0.6rem;
+			justify-self: start;
+			margin-left: -1.1rem;
 		}
 
 		.hero-copy h1,

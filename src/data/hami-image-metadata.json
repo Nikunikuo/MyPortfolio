@@ -1306,5 +1306,29 @@
     "height": 720,
     "bytes": 91580,
     "hasAlpha": false
+  },
+  "/images/hami/hero/hero-akutan.avif": {
+    "width": 466,
+    "height": 1600,
+    "bytes": 86866,
+    "hasAlpha": true
+  },
+  "/images/hami/hero/hero-hami.avif": {
+    "width": 656,
+    "height": 1600,
+    "bytes": 59569,
+    "hasAlpha": true
+  },
+  "/images/hami/hero/hero-miru.avif": {
+    "width": 603,
+    "height": 1600,
+    "bytes": 65097,
+    "hasAlpha": true
+  },
+  "/images/hami/hero/hero-linsu.avif": {
+    "width": 919,
+    "height": 1600,
+    "bytes": 192248,
+    "hasAlpha": true
   }
 }
