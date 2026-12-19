@@ -4,6 +4,7 @@
 
 import Footer from '../components/Footer.astro';
 // Component Imports
+import AnalyticsHead from '../components/AnalyticsHead.astro';
 import MainHead from '../components/MainHead.astro';
 import CreatorHead from '../components/CreatorHead.astro';
 import Nav from '../components/Nav.astro';
@@ -36,6 +37,7 @@ const {
 				? <CreatorHead title={title} description={description} />
 				: <MainHead title={title} description={description} />
 		}
+		<AnalyticsHead />
 		<ViewTransitions />
 		<slot name="head" />
 	</head>

@@ -1,4 +1,5 @@
 ---
+import AnalyticsHead from "../../../components/AnalyticsHead.astro";
 import Icon from "../../../components/Icon.astro";
 
 const pageTitle = "GHOSTS - 漫画";
@@ -101,6 +102,7 @@ const episodes = [
       content={new URL("/images/GHOSTS/logo.webp", Astro.site)}
     />
     <meta name="twitter:site" content="@M1RA_A_Project" />
+      <AnalyticsHead />
   </head>
   <body class="ghosts-body">
     <!-- Floating Logo -->

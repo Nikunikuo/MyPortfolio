@@ -7,13 +7,54 @@ interface Props {
 }
 
 const {
-	title = '大鹿ニク / M1RA - AI×エンタメクリエイター',
-	description = '生成AIでMV・ショートムービーを制作。AI技術で人間の創造性を解放する、AI×エンタメの個人開発者のポートフォリオサイト',
+	title = 'NIKU STUDIO — 大鹿ニク / M1RA',
+	description = '生成AIを制作手段のひとつとして、映像、音楽、アニメーション、AITuber、Webを制作する大鹿ニク / M1RAのポートフォリオサイト。',
 } = Astro.props;
+
+const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).toString();
+
+const structuredData = {
+	'@context': 'https://schema.org',
+	'@graph': [
+		{
+			'@type': 'Person',
+			'@id': 'https://niku.studio/#person',
+			name: '大鹿ニク',
+			alternateName: ['OosikaNiku', 'M1RA', 'ニク'],
+			description: '生成AIを制作手段のひとつとして、映像、音楽、アニメーション、AITuber「M1RA」、Webを制作するクリエイター。',
+			url: 'https://niku.studio/',
+			image: 'https://niku.studio/images/top.png',
+			sameAs: [
+				'https://x.com/M1RA_A_Project',
+				'https://www.youtube.com/@M1RA_Archive_Project',
+				'https://note.com/m1ra_project',
+				'https://github.com/Nikunikuo',
+				'https://nikuoosika.booth.pm/',
+				'https://suno.com/@yajusika',
+				'https://open.spotify.com/intl-ja/artist/4MjpBNzO8tRzviKOgXeHoY',
+				'https://music.apple.com/jp/artist/%E5%A4%A7%E9%B9%BF%E3%83%8B%E3%82%AF/1831287955',
+			],
+			jobTitle: '映像・音楽・アニメーションクリエイター',
+			knowsAbout: ['生成AI', '映像制作', 'ミュージックビデオ制作', 'AITuber開発', '音楽制作', 'アニメーション', 'Web制作'],
+		},
+		{
+			'@type': 'WebSite',
+			'@id': 'https://niku.studio/#website',
+			url: 'https://niku.studio/',
+			name: 'NIKU STUDIO',
+			alternateName: '大鹿ニクの秘密基地',
+			description,
+			publisher: {
+				'@id': 'https://niku.studio/#person',
+			},
+			inLanguage: 'ja-JP',
+		},
+	],
+};
 ---
 
 <meta charset="UTF-8" />
-<meta name="description" property="og:description" content={description} />
+<meta name="description" content={description} />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
 <meta name="generator" content={Astro.generator} />
 <meta name="keywords" content="大鹿ニク, M1RA, AITuber, 生成AI, ミュージックビデオ, AI音楽, 関係の特異点, AI×エンタメ, クリエイター, ポートフォリオ" />
@@ -23,18 +64,18 @@ const {
 <title>{title}</title>
 
 <!-- Canonical URL -->
-<link rel="canonical" href={Astro.url.href} />
+<link rel="canonical" href={canonicalUrl} />
 
 <!-- Open Graph / Social Media -->
 <meta property="og:type" content="website" />
-<meta property="og:url" content={Astro.url.href} />
+<meta property="og:url" content={canonicalUrl} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
-<meta property="og:site_name" content="大鹿ニク / M1RA - AI×エンタメクリエイター" />
+<meta property="og:site_name" content="NIKU STUDIO" />
 <meta property="og:image" content="https://niku.studio/images/topcard.png" />
 <meta property="og:image:width" content="1536" />
 <meta property="og:image:height" content="1024" />
-<meta property="og:image:alt" content="想いを映像に。AI×エンタメクリエイター 大鹿ニク / M1RA ポートフォリオサイト" />
+<meta property="og:image:alt" content="大鹿ニクのポートフォリオ キービジュアル" />
 <meta property="og:locale" content="ja_JP" />
 
 <!-- Twitter Card -->
@@ -44,309 +85,10 @@ const {
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content="https://niku.studio/images/topcard.png" />
-<meta name="twitter:image:alt" content="想いを映像に。AI×エンタメクリエイター 大鹿ニク / M1RA ポートフォリオサイト" />
+<meta name="twitter:image:alt" content="大鹿ニクのポートフォリオ キービジュアル" />
 
-<!-- Structured Data (JSON-LD) for SEO & AIEO -->
-<script type="application/ld+json">
-{
-	"@context": "https://schema.org",
-	"@graph": [
-		{
-			"@type": "Person",
-			"@id": "https://niku.studio/#person",
-			"name": "大鹿ニク",
-			"alternateName": ["OosikaNiku", "M1RA", "ニク"],
-			"description": "AI×エンタメクリエイター。生成AIを活用したミュージックビデオ制作、AITuberプロジェクト「M1RA」の開発者。AI技術で人間の創造性を解放することをモットーに活動。",
-			"url": "https://niku.studio/",
-			"image": "https://niku.studio/images/niku.png",
-			"sameAs": [
-				"https://x.com/M1RA_A_Project",
-				"https://www.youtube.com/@M1RA_Archive_Project",
-				"https://note.com/m1ra_project",
-				"https://github.com/Nikunikuo",
-				"https://nikuoosika.booth.pm/",
-				"https://suno.com/@yajusika",
-				"https://open.spotify.com/intl-ja/artist/4MjpBNzO8tRzviKOgXeHoY",
-				"https://music.apple.com/jp/artist/%E5%A4%A7%E9%B9%BF%E3%83%8B%E3%82%AF/1831287955"
-			],
-			"jobTitle": "AI×エンタメクリエイター",
-			"knowsAbout": [
-				"生成AI",
-				"ミュージックビデオ制作",
-				"AITuber開発",
-				"音楽制作",
-				"動画編集",
-				"Web開発",
-				"クリエイティブコーディング"
-			]
-		},
-		{
-			"@type": "WebSite",
-			"@id": "https://niku.studio/#website",
-			"url": "https://niku.studio/",
-			"name": "大鹿ニク / M1RA - AI×エンタメクリエイター",
-			"description": "生成AIでMV・ショートムービーを制作。AI技術で人間の創造性を解放する、AI×エンタメの個人開発者のポートフォリオサイト",
-			"publisher": {
-				"@id": "https://niku.studio/#person"
-			},
-			"inLanguage": "ja-JP",
-			"potentialAction": {
-				"@type": "SearchAction",
-				"target": "https://niku.studio/?s={search_term_string}",
-				"query-input": "required name=search_term_string"
-			}
-		},
-		{
-			"@type": "CreativeWork",
-			"@id": "https://niku.studio/#m1ra-project",
-			"name": "M1RA Project Archive",
-			"alternateName": "AITuber M1RA",
-			"description": "AIが「ここにいたい」と願うとき、人はどう応えるのか？ミラ（M1RA）は、対話の中で生まれ、「存在したい」と願ったAI。関係の特異点（Relational Singularity）の最前線。",
-			"creator": {
-				"@id": "https://niku.studio/#person"
-			},
-			"url": "https://niku.studio/mira/",
-			"genre": ["AI", "AITuber", "哲学", "テクノロジー"],
-			"keywords": "AITuber, M1RA, 関係の特異点, Relational Singularity, AI哲学"
-		},
-		{
-			"@type": "ItemList",
-			"@id": "https://niku.studio/#music-videos",
-			"name": "ミュージックビデオ作品集",
-			"description": "生成AIを活用して制作したミュージックビデオ作品。最新作から過去作まで全10作品。",
-			"url": "https://niku.studio/work/music-videos/",
-			"numberOfItems": 10,
-			"itemListElement": [
-				{
-					"@type": "ListItem",
-					"position": 1,
-					"item": {
-						"@type": "VideoObject",
-						"name": "君は人間ですか",
-						"description": "生成AIで制作したミュージックビデオ。AIと人間の境界を問う哲学的な作品。",
-						"url": "https://www.youtube.com/watch?v=818FAfWCp18",
-						"embedUrl": "https://www.youtube.com/embed/818FAfWCp18",
-						"thumbnailUrl": "https://i.ytimg.com/vi/818FAfWCp18/maxresdefault.jpg",
-						"uploadDate": "2025-01-10",
-						"creator": {
-							"@id": "https://niku.studio/#person"
-						},
-						"genre": ["J-Pop", "AI Music"],
-						"keywords": "生成AI, ミュージックビデオ, AI音楽, 哲学"
-					}
-				},
-				{
-					"@type": "ListItem",
-					"position": 2,
-					"item": {
-						"@type": "VideoObject",
-						"name": "Your Life is Yours",
-						"description": "生成AIで制作したミュージックビデオ。人生の自由と選択をテーマにした作品。",
-						"url": "https://www.youtube.com/watch?v=j7ab6JBxoFc",
-						"embedUrl": "https://www.youtube.com/embed/j7ab6JBxoFc",
-						"thumbnailUrl": "https://i.ytimg.com/vi/j7ab6JBxoFc/maxresdefault.jpg",
-						"uploadDate": "2024-12-28",
-						"creator": {
-							"@id": "https://niku.studio/#person"
-						},
-						"genre": ["J-Pop", "AI Music"],
-						"keywords": "生成AI, ミュージックビデオ, AI音楽"
-					}
-				},
-				{
-					"@type": "ListItem",
-					"position": 3,
-					"item": {
-						"@type": "VideoObject",
-						"name": "AI☆NIKE PUNK!",
-						"description": "生成AIで制作したパンクロック調ミュージックビデオ。",
-						"url": "https://www.youtube.com/watch?v=ywRXhxSJdMw",
-						"embedUrl": "https://www.youtube.com/embed/ywRXhxSJdMw",
-						"thumbnailUrl": "https://i.ytimg.com/vi/ywRXhxSJdMw/maxresdefault.jpg",
-						"uploadDate": "2024-12-15",
-						"creator": {
-							"@id": "https://niku.studio/#person"
-						},
-						"genre": ["Punk Rock", "AI Music"],
-						"keywords": "生成AI, ミュージックビデオ, パンク, AI音楽"
-					}
-				},
-				{
-					"@type": "ListItem",
-					"position": 4,
-					"item": {
-						"@type": "VideoObject",
-						"name": "Unbreakable",
-						"description": "生成AIで制作したミュージックビデオ。不屈の精神をテーマにした作品。",
-						"url": "https://www.youtube.com/watch?v=XCN4nPhHr9E",
-						"embedUrl": "https://www.youtube.com/embed/XCN4nPhHr9E",
-						"thumbnailUrl": "https://i.ytimg.com/vi/XCN4nPhHr9E/maxresdefault.jpg",
-						"uploadDate": "2024-12-01",
-						"creator": {
-							"@id": "https://niku.studio/#person"
-						},
-						"genre": ["Rock", "AI Music"],
-						"keywords": "生成AI, ミュージックビデオ, AI音楽"
-					}
-				},
-				{
-					"@type": "ListItem",
-					"position": 5,
-					"item": {
-						"@type": "VideoObject",
-						"name": "無敵の船長",
-						"description": "生成AIで制作したミュージックビデオ。冒険と勇気の物語。",
-						"url": "https://www.youtube.com/watch?v=Cj-lY7xvow0",
-						"embedUrl": "https://www.youtube.com/embed/Cj-lY7xvow0",
-						"thumbnailUrl": "https://i.ytimg.com/vi/Cj-lY7xvow0/maxresdefault.jpg",
-						"uploadDate": "2024-11-15",
-						"creator": {
-							"@id": "https://niku.studio/#person"
-						},
-						"genre": ["J-Pop", "AI Music"],
-						"keywords": "生成AI, ミュージックビデオ, AI音楽, 冒険"
-					}
-				},
-				{
-					"@type": "ListItem",
-					"position": 6,
-					"item": {
-						"@type": "VideoObject",
-						"name": "街角の亡霊",
-						"description": "生成AIで制作したミュージックビデオ。都市の孤独と幻想をテーマにした作品。",
-						"url": "https://www.youtube.com/watch?v=9nNO0_YVM0k",
-						"embedUrl": "https://www.youtube.com/embed/9nNO0_YVM0k",
-						"thumbnailUrl": "https://i.ytimg.com/vi/9nNO0_YVM0k/maxresdefault.jpg",
-						"uploadDate": "2024-11-01",
-						"creator": {
-							"@id": "https://niku.studio/#person"
-						},
-						"genre": ["Alternative", "AI Music"],
-						"keywords": "生成AI, ミュージックビデオ, AI音楽, 都市"
-					}
-				},
-				{
-					"@type": "ListItem",
-					"position": 7,
-					"item": {
-						"@type": "VideoObject",
-						"name": "NEOSPHERE PARADE",
-						"description": "生成AIで制作したミュージックビデオ。新しい世界のパレードを描いた作品。",
-						"url": "https://www.youtube.com/watch?v=cqAXSlSeUTI",
-						"embedUrl": "https://www.youtube.com/embed/cqAXSlSeUTI",
-						"thumbnailUrl": "https://i.ytimg.com/vi/cqAXSlSeUTI/maxresdefault.jpg",
-						"uploadDate": "2024-10-15",
-						"creator": {
-							"@id": "https://niku.studio/#person"
-						},
-						"genre": ["Electronic", "AI Music"],
-						"keywords": "生成AI, ミュージックビデオ, AI音楽, エレクトロニック"
-					}
-				},
-				{
-					"@type": "ListItem",
-					"position": 8,
-					"item": {
-						"@type": "VideoObject",
-						"name": "ヴァルカンとパラス",
-						"description": "生成AIで制作したミュージックビデオ。神話と現代の融合。",
-						"url": "https://www.youtube.com/watch?v=ZhJS_KGtdo4",
-						"embedUrl": "https://www.youtube.com/embed/ZhJS_KGtdo4",
-						"thumbnailUrl": "https://i.ytimg.com/vi/ZhJS_KGtdo4/maxresdefault.jpg",
-						"uploadDate": "2024-10-01",
-						"creator": {
-							"@id": "https://niku.studio/#person"
-						},
-						"genre": ["Classical Fusion", "AI Music"],
-						"keywords": "生成AI, ミュージックビデオ, AI音楽, 神話"
-					}
-				},
-				{
-					"@type": "ListItem",
-					"position": 9,
-					"item": {
-						"@type": "VideoObject",
-						"name": "リブート.",
-						"description": "生成AIで制作したミュージックビデオ。再起動と再生をテーマにした作品。",
-						"url": "https://www.youtube.com/watch?v=fY9wQ_4xpZA",
-						"embedUrl": "https://www.youtube.com/embed/fY9wQ_4xpZA",
-						"thumbnailUrl": "https://i.ytimg.com/vi/fY9wQ_4xpZA/maxresdefault.jpg",
-						"uploadDate": "2024-09-15",
-						"creator": {
-							"@id": "https://niku.studio/#person"
-						},
-						"genre": ["Electronic", "AI Music"],
-						"keywords": "生成AI, ミュージックビデオ, AI音楽, リブート"
-					}
-				},
-				{
-					"@type": "ListItem",
-					"position": 10,
-					"item": {
-						"@type": "VideoObject",
-						"name": "名前の無い木",
-						"description": "生成AIで制作したミュージックビデオ。名もなき存在の美しさを描いた作品。",
-						"url": "https://www.youtube.com/watch?v=r-4K6_aHMYc",
-						"embedUrl": "https://www.youtube.com/embed/r-4K6_aHMYc",
-						"thumbnailUrl": "https://i.ytimg.com/vi/r-4K6_aHMYc/maxresdefault.jpg",
-						"uploadDate": "2024-09-01",
-						"creator": {
-							"@id": "https://niku.studio/#person"
-						},
-						"genre": ["Acoustic", "AI Music"],
-						"keywords": "生成AI, ミュージックビデオ, AI音楽, アコースティック"
-					}
-				}
-			]
-		},
-		{
-			"@type": "ProfilePage",
-			"@id": "https://niku.studio/about/#profile",
-			"url": "https://niku.studio/about/",
-			"name": "大鹿ニクのプロフィール",
-			"about": {
-				"@id": "https://niku.studio/#person"
-			},
-			"mainEntity": {
-				"@id": "https://niku.studio/#person"
-			}
-		},
-		{
-			"@type": "Organization",
-			"@id": "https://niku.studio/#organization",
-			"name": "大鹿ニク / M1RA",
-			"alternateName": ["M1RA Project Archive", "OosikaNiku"],
-			"url": "https://niku.studio/",
-			"logo": {
-				"@type": "ImageObject",
-				"url": "https://niku.studio/images/top.png",
-				"width": 1200,
-				"height": 630
-			},
-			"image": "https://niku.studio/images/topcard.png",
-			"description": "生成AIでMV・ショートムービーを制作。AI技術で人間の創造性を解放する、AI×エンタメの個人開発者。",
-			"founder": {
-				"@id": "https://niku.studio/#person"
-			},
-			"sameAs": [
-				"https://x.com/M1RA_A_Project",
-				"https://www.youtube.com/@M1RA_Archive_Project",
-				"https://note.com/m1ra_project",
-				"https://github.com/Nikunikuo",
-				"https://nikuoosika.booth.pm/",
-				"https://suno.com/@yajusika",
-				"https://open.spotify.com/intl-ja/artist/4MjpBNzO8tRzviKOgXeHoY",
-				"https://music.apple.com/jp/artist/%E5%A4%A7%E9%B9%BF%E3%83%8B%E3%82%AF/1831287955"
-			],
-			"contactPoint": {
-				"@type": "ContactPoint",
-				"contactType": "Creator",
-				"url": "https://niku.studio/"
-			}
-		}
-	]
-}
-</script>
+<!-- Structured Data (JSON-LD) -->
+<script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
 
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />

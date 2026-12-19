@@ -1,4 +1,5 @@
 ---
+import AnalyticsHead from "../../../../components/AnalyticsHead.astro";
 import MangaViewer from "../../../../components/MangaViewer.astro";
 
 const images = Array.from(
@@ -17,7 +18,8 @@ const title = "GHOSTS - EP.2 灰色の花園";
         <title>{title}</title>
         <meta name="robots" content="noindex" />
         <!-- ビューアページは検索インデックス不要かも -->
-    </head>
+        <AnalyticsHead />
+  </head>
     <body>
         <MangaViewer images={images} title={title} backLink="/ghosts/manga/" />
     </body>

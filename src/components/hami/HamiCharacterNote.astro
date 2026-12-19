@@ -21,7 +21,16 @@ const {
 const isHami = character === 'hami';
 const isMiru = character === 'miru';
 const isAkutan = character === 'akutan';
-const displayName = isHami ? 'ハミちゃん' : isMiru ? 'ミルちゃん' : isAkutan ? 'あくたん' : character;
+const isLinsu = character === 'linsu';
+const displayName = isHami
+	? 'ハミちゃん'
+	: isMiru
+		? 'ミルちゃん'
+		: isAkutan
+			? 'あくたん'
+			: isLinsu
+				? 'リンスー（林素）'
+				: character;
 const asset = isHami
 	? slotName === 'steps' || slotName === 'safety'
 		? '/images/hami/recipes/characters/hami-flustered.avif'
@@ -32,7 +41,9 @@ const asset = isHami
 			: '/images/hami/recipes/characters/miru-tip.avif'
 		: isAkutan
 			? '/images/hami/recipes/characters/akutan-spicy.avif'
-			: null;
+			: isLinsu
+				? '/images/hami/hero/hero-linsu.avif'
+				: null;
 ---
 
 <aside class:list={['character-note', `character-note--${character}`, { 'character-note--compact': compact }]} aria-label={`${displayName}のコメント`}>

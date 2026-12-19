@@ -1,4 +1,10 @@
 {
+  "/images/hami/akutan-dynamic.avif": {
+    "width": 1024,
+    "height": 1536,
+    "bytes": 75025,
+    "hasAlpha": true
+  },
   "/images/hami/akutan-expressions.avif": {
     "width": 1672,
     "height": 941,
@@ -71,6 +77,138 @@
     "bytes": 193168,
     "hasAlpha": false
   },
+  "/images/hami/episodes/-sxfuDfWgAg.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 126707,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/aAWnrbF4AoY.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 154952,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/AZ5NiRogRuE.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 59701,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/CoywZlZIZ2I.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 228337,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/DjfHjLy1CG0.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 236290,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/EmdY-7tIWR4.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 248829,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/f9z3gu9EyOM.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 84579,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/FMjbhGjBM-Y.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 166655,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/FYOVKbMo71M.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 84716,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/gRXfHoLbauQ.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 260539,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/h2GPU6QLrAA.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 81031,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/JhQOreeJBo8.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 268137,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/mSerpmgt3QI.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 216045,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/On2j6cLnock.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 208550,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/oo-4TibyV4o.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 61033,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/Qmwu4k7h_Uk.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 184097,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/s9z_1Q8TCn4.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 152642,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/tp-gq5wO7oY.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 227851,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/VTDq3S32Sxg.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 165846,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/XSGU7V812bQ.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 91580,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/XY7RDIplJZg.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 180394,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/zhsU84XZQ3g.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 262717,
+    "hasAlpha": false
+  },
   "/images/hami/food-pile.avif": {
     "width": 1800,
     "height": 1100,
@@ -95,6 +233,126 @@
     "bytes": 144348,
     "hasAlpha": false
   },
+  "/images/hami/hakata/flight-home.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 30520,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/hakata-key-visual.avif": {
+    "width": 1600,
+    "height": 902,
+    "bytes": 447362,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/hakataya-ramen.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 55048,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/hakataya-tray.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 38412,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/hamburg.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 35893,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/heaven.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 30371,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/ika-dream.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 71421,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/ika-sugata.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 57654,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/ika-tempura.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 35042,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/ikkousha-foam.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 12439,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/ikkousha.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 32256,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/issou-line.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 84850,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/izakaya-feast.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 55608,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/izakaya-hami.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 48769,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/meat-sushi.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 23619,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/nekota-meet.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 60185,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/sashimi-teishoku.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 53784,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/steak-laugh.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 39215,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/steak-set.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 37306,
+    "hasAlpha": false
+  },
+  "/images/hami/hakata/umanari.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 53758,
+    "hasAlpha": false
+  },
   "/images/hami/hami-cutout.avif": {
     "width": 263,
     "height": 838,
@@ -113,29 +371,29 @@
     "bytes": 88778,
     "hasAlpha": false
   },
-  "/images/hami/hot-sand-beauty.avif": {
-    "width": 2048,
-    "height": 1152,
-    "bytes": 133479,
-    "hasAlpha": false
+  "/images/hami/hero/hero-akutan.avif": {
+    "width": 466,
+    "height": 1600,
+    "bytes": 86866,
+    "hasAlpha": true
   },
-  "/images/hami/hot-sand-eating.avif": {
-    "width": 2048,
-    "height": 1152,
-    "bytes": 160571,
-    "hasAlpha": false
+  "/images/hami/hero/hero-hami.avif": {
+    "width": 656,
+    "height": 1600,
+    "bytes": 59569,
+    "hasAlpha": true
   },
-  "/images/hami/hot-sand-kitchen.avif": {
-    "width": 2048,
-    "height": 1152,
-    "bytes": 185580,
-    "hasAlpha": false
+  "/images/hami/hero/hero-linsu.avif": {
+    "width": 919,
+    "height": 1600,
+    "bytes": 192248,
+    "hasAlpha": true
   },
-  "/images/hami/hotdog-card.avif": {
-    "width": 1672,
-    "height": 941,
-    "bytes": 53012,
-    "hasAlpha": false
+  "/images/hami/hero/hero-miru.avif": {
+    "width": 603,
+    "height": 1600,
+    "bytes": 65097,
+    "hasAlpha": true
   },
   "/images/hami/hiroshima/anago-meshi.avif": {
     "width": 1200,
@@ -173,11 +431,125 @@
     "bytes": 59650,
     "hasAlpha": false
   },
+  "/images/hami/hot-sand-beauty.avif": {
+    "width": 2048,
+    "height": 1152,
+    "bytes": 133479,
+    "hasAlpha": false
+  },
+  "/images/hami/hot-sand-eating.avif": {
+    "width": 2048,
+    "height": 1152,
+    "bytes": 160571,
+    "hasAlpha": false
+  },
+  "/images/hami/hot-sand-kitchen.avif": {
+    "width": 2048,
+    "height": 1152,
+    "bytes": 185580,
+    "hasAlpha": false
+  },
+  "/images/hami/hotdog-card.avif": {
+    "width": 1672,
+    "height": 941,
+    "bytes": 53012,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/bread-dip.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 49413,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/camp-prep.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 109861,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/crown-boar.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 45615,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/floating-pot.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 69709,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/happy-boar.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 43954,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/isekai-key-visual.avif": {
+    "width": 1672,
+    "height": 941,
+    "bytes": 395245,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/lunch.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 76731,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/party-akutan.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 70961,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/party-hami.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 45686,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/party-miru.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 67488,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/party-rinsu.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 58312,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/trail-bridge.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 121594,
+    "hasAlpha": false
+  },
+  "/images/hami/isekai/white-stew.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 49967,
+    "hasAlpha": false
+  },
   "/images/hami/karaage-card.avif": {
     "width": 1254,
     "height": 1254,
     "bytes": 137692,
     "hasAlpha": false
+  },
+  "/images/hami/linsu-chahan-meal.avif": {
+    "width": 1672,
+    "height": 941,
+    "bytes": 119049,
+    "hasAlpha": false
+  },
+  "/images/hami/linsu-dynamic.avif": {
+    "width": 1024,
+    "height": 1536,
+    "bytes": 121335,
+    "hasAlpha": true
   },
   "/images/hami/logo.avif": {
     "width": 1376,
@@ -256,6 +628,24 @@
     "height": 1254,
     "bytes": 16388,
     "hasAlpha": true
+  },
+  "/images/hami/mil-day/mil-day-youtube-thumbnail.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 121827,
+    "hasAlpha": false
+  },
+  "/images/hami/mil-day/rambo-eggs.avif": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 72289,
+    "hasAlpha": false
+  },
+  "/images/hami/mil-day/terminal-crackers.avif": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 48505,
+    "hasAlpha": false
   },
   "/images/hami/miru-cutout.avif": {
     "width": 338,
@@ -340,6 +730,48 @@
     "height": 1536,
     "bytes": 101927,
     "hasAlpha": true
+  },
+  "/images/hami/recipes/episodes/akutan-stewed-hamburg/ending.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 78854,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/akutan-stewed-hamburg/hero.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 86620,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/akutan-stewed-hamburg/step-01.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 45662,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/akutan-stewed-hamburg/step-02.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 47639,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/akutan-stewed-hamburg/step-03.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 68263,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/akutan-stewed-hamburg/step-04.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 68063,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/akutan-stewed-hamburg/step-05.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 86620,
+    "hasAlpha": false
   },
   "/images/hami/recipes/episodes/ameoto-yaki-gyoza/ending.avif": {
     "width": 1600,
@@ -581,6 +1013,66 @@
     "bytes": 42814,
     "hasAlpha": false
   },
+  "/images/hami/recipes/episodes/favorite-parfait-party/ending.avif": {
+    "width": 1200,
+    "height": 675,
+    "bytes": 120448,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/favorite-parfait-party/hero.avif": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 189131,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/flying-hotcake/ending.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 49695,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/flying-hotcake/hero.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 24877,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/flying-hotcake/step-01.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 41768,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/flying-hotcake/step-02.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 12865,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/flying-hotcake/step-03.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 21362,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/flying-hotcake/step-04.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 24877,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/flying-hotcake/step-05.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 25541,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/flying-hotcake/step-06.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 20871,
+    "hasAlpha": false
+  },
   "/images/hami/recipes/episodes/fried-egg-breakfast-war/ending.avif": {
     "width": 1600,
     "height": 1000,
@@ -627,6 +1119,54 @@
     "width": 1600,
     "height": 1000,
     "bytes": 62012,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/kaiten-katayakisoba/ending.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 26690,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/kaiten-katayakisoba/hero.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 59627,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/kaiten-katayakisoba/step-01.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 39989,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/kaiten-katayakisoba/step-02.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 59627,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/kaiten-katayakisoba/step-03.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 40432,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/kaiten-katayakisoba/step-04.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 45229,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/kaiten-katayakisoba/step-05.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 33518,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/kaiten-katayakisoba/step-06.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 47691,
     "hasAlpha": false
   },
   "/images/hami/recipes/episodes/karaage-crisp-reheat/ending.avif": {
@@ -731,6 +1271,102 @@
     "bytes": 61667,
     "hasAlpha": false
   },
+  "/images/hami/recipes/episodes/linsu-egg-chahan/ending.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 41495,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/linsu-egg-chahan/hero.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 58195,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/linsu-egg-chahan/step-01.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 46580,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/linsu-egg-chahan/step-02.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 45528,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/linsu-egg-chahan/step-03.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 33710,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/linsu-egg-chahan/step-04.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 32607,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/linsu-egg-chahan/step-05.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 39065,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/linsu-egg-chahan/step-06.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 58195,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/linsu-egg-chahan/step-07.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 35051,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/midnight-wiener-don/ending.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 58452,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/midnight-wiener-don/hero.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 44145,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/midnight-wiener-don/step-01.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 33612,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/midnight-wiener-don/step-02.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 28132,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/midnight-wiener-don/step-03.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 34291,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/midnight-wiener-don/step-04.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 44145,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/midnight-wiener-don/step-05.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 56876,
+    "hasAlpha": false
+  },
   "/images/hami/recipes/episodes/nostalgic-rendang/ending.avif": {
     "width": 1600,
     "height": 1000,
@@ -833,6 +1469,60 @@
     "bytes": 69402,
     "hasAlpha": false
   },
+  "/images/hami/recipes/episodes/twin-katsudon/ending.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 54200,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/twin-katsudon/hero.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 38446,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/twin-katsudon/step-01.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 52435,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/twin-katsudon/step-02.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 40010,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/twin-katsudon/step-03.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 44973,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/twin-katsudon/step-04.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 38446,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/twin-katsudon/step-05.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 35535,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/twin-katsudon/step-06.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 40041,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/twin-katsudon/step-07.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 43759,
+    "hasAlpha": false
+  },
   "/images/hami/recipes/generated/cinema-three-hotdogs/ingredients.avif": {
     "width": 1672,
     "height": 941,
@@ -855,6 +1545,24 @@
     "width": 1672,
     "height": 941,
     "bytes": 168095,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/generated/favorite-parfait-party/mango-passion.avif": {
+    "width": 1000,
+    "height": 1250,
+    "bytes": 52293,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/generated/favorite-parfait-party/raspberry-millefeuille.avif": {
+    "width": 1000,
+    "height": 1250,
+    "bytes": 77766,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/generated/favorite-parfait-party/strawberry-pistachio.avif": {
+    "width": 1000,
+    "height": 1250,
+    "bytes": 71436,
     "hasAlpha": false
   },
   "/images/hami/recipes/generated/fried-egg-breakfast-war/ingredients.avif": {
@@ -927,408 +1635,6 @@
     "width": 720,
     "height": 1254,
     "bytes": 19100,
-    "hasAlpha": true
-  },
-  "/images/hami/recipes/generated/favorite-parfait-party/strawberry-pistachio.avif": {
-    "width": 1000,
-    "height": 1250,
-    "bytes": 71436,
-    "hasAlpha": false
-  },
-  "/images/hami/recipes/generated/favorite-parfait-party/mango-passion.avif": {
-    "width": 1000,
-    "height": 1250,
-    "bytes": 52293,
-    "hasAlpha": false
-  },
-  "/images/hami/recipes/generated/favorite-parfait-party/raspberry-millefeuille.avif": {
-    "width": 1000,
-    "height": 1250,
-    "bytes": 77766,
-    "hasAlpha": false
-  },
-  "/images/hami/recipes/episodes/favorite-parfait-party/hero.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 189131,
-    "hasAlpha": false
-  },
-  "/images/hami/recipes/episodes/favorite-parfait-party/ending.avif": {
-    "width": 1200,
-    "height": 675,
-    "bytes": 120448,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/-sxfuDfWgAg.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 126707,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/XY7RDIplJZg.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 180394,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/tp-gq5wO7oY.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 227851,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/mSerpmgt3QI.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 216045,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/DjfHjLy1CG0.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 236290,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/EmdY-7tIWR4.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 248829,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/f9z3gu9EyOM.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 84579,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/CoywZlZIZ2I.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 228337,
-    "hasAlpha": false
-  },
-  "/images/hami/mil-day/rambo-eggs.avif": {
-    "width": 1536,
-    "height": 1024,
-    "bytes": 72289,
-    "hasAlpha": false
-  },
-  "/images/hami/mil-day/terminal-crackers.avif": {
-    "width": 1536,
-    "height": 1024,
-    "bytes": 48505,
-    "hasAlpha": false
-  },
-  "/images/hami/mil-day/mil-day-youtube-thumbnail.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 121827,
-    "hasAlpha": false
-  },
-  "/images/hami/isekai/party-hami.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 45686,
-    "hasAlpha": false
-  },
-  "/images/hami/isekai/party-miru.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 67488,
-    "hasAlpha": false
-  },
-  "/images/hami/isekai/party-akutan.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 70961,
-    "hasAlpha": false
-  },
-  "/images/hami/isekai/party-rinsu.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 58312,
-    "hasAlpha": false
-  },
-  "/images/hami/isekai/trail-bridge.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 121594,
-    "hasAlpha": false
-  },
-  "/images/hami/isekai/camp-prep.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 109861,
-    "hasAlpha": false
-  },
-  "/images/hami/isekai/crown-boar.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 45615,
-    "hasAlpha": false
-  },
-  "/images/hami/isekai/floating-pot.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 69709,
-    "hasAlpha": false
-  },
-  "/images/hami/isekai/white-stew.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 49967,
-    "hasAlpha": false
-  },
-  "/images/hami/isekai/bread-dip.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 49413,
-    "hasAlpha": false
-  },
-  "/images/hami/isekai/lunch.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 76731,
-    "hasAlpha": false
-  },
-  "/images/hami/isekai/happy-boar.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 43954,
-    "hasAlpha": false
-  },
-  "/images/hami/isekai/isekai-key-visual.avif": {
-    "width": 1672,
-    "height": 941,
-    "bytes": 395245,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/zhsU84XZQ3g.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 262717,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/Qmwu4k7h_Uk.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 184097,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/VTDq3S32Sxg.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 165846,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/FMjbhGjBM-Y.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 166655,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/AZ5NiRogRuE.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 59701,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/gRXfHoLbauQ.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 260539,
-    "hasAlpha": false
-  },
-  "/images/hami/akutan-dynamic.avif": {
-    "width": 1024,
-    "height": 1536,
-    "bytes": 75025,
-    "hasAlpha": true
-  },
-  "/images/hami/linsu-dynamic.avif": {
-    "width": 1024,
-    "height": 1536,
-    "bytes": 121335,
-    "hasAlpha": true
-  },
-  "/images/hami/linsu-chahan-meal.avif": {
-    "width": 1672,
-    "height": 941,
-    "bytes": 119049,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/flight-home.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 30520,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/hakataya-ramen.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 55048,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/hakataya-tray.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 38412,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/hamburg.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 35893,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/heaven.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 30371,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/ika-dream.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 71421,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/ika-sugata.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 57654,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/ika-tempura.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 35042,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/ikkousha-foam.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 12439,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/ikkousha.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 32256,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/issou-line.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 84850,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/izakaya-feast.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 55608,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/izakaya-hami.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 48769,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/meat-sushi.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 23619,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/nekota-meet.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 60185,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/sashimi-teishoku.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 53784,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/steak-laugh.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 39215,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/steak-set.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 37306,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/umanari.avif": {
-    "width": 1600,
-    "height": 900,
-    "bytes": 53758,
-    "hasAlpha": false
-  },
-  "/images/hami/hakata/hakata-key-visual.avif": {
-    "width": 1600,
-    "height": 902,
-    "bytes": 447362,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/s9z_1Q8TCn4.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 152642,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/aAWnrbF4AoY.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 154952,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/On2j6cLnock.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 208550,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/JhQOreeJBo8.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 268137,
-    "hasAlpha": false
-  },
-  "/images/hami/episodes/XSGU7V812bQ.avif": {
-    "width": 1280,
-    "height": 720,
-    "bytes": 91580,
-    "hasAlpha": false
-  },
-  "/images/hami/hero/hero-akutan.avif": {
-    "width": 466,
-    "height": 1600,
-    "bytes": 86866,
-    "hasAlpha": true
-  },
-  "/images/hami/hero/hero-hami.avif": {
-    "width": 656,
-    "height": 1600,
-    "bytes": 59569,
-    "hasAlpha": true
-  },
-  "/images/hami/hero/hero-miru.avif": {
-    "width": 603,
-    "height": 1600,
-    "bytes": 65097,
-    "hasAlpha": true
-  },
-  "/images/hami/hero/hero-linsu.avif": {
-    "width": 919,
-    "height": 1600,
-    "bytes": 192248,
     "hasAlpha": true
   }
 }

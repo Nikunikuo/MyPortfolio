@@ -1,5 +1,6 @@
 ---
 import HamiImage from '../../../components/hami/HamiImage.astro';
+import HamiRecipeNextActions from '../../../components/hami/HamiRecipeNextActions.astro';
 import HamiRecipeLayout from '../../../layouts/HamiRecipeLayout.astro';
 
 const canonicalPath = '/hami-preview/recipes/hiroshima-gourmet/';
@@ -216,4 +217,10 @@ const structuredData = {
 			</div>
 		</div>
 	</section>
+
+	<HamiRecipeNextActions
+		contextLabel="hiroshima-gourmet"
+		episodeTitle="広島旅行特別編"
+		watchUrl={youtubeUrl}
+	/>
 </HamiRecipeLayout>

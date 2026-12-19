@@ -1,0 +1,320 @@
+---
+import HamiImage from './HamiImage.astro';
+
+interface Props {
+	contextLabel: string;
+	episodeTitle?: string;
+	watchUrl?: string;
+	showAllRecipesLink?: boolean;
+}
+
+const {
+	contextLabel,
+	episodeTitle,
+	watchUrl,
+	showAllRecipesLink = true,
+} = Astro.props;
+
+const youtubeChannelSubscribeUrl =
+	'https://www.youtube.com/@M1RA_Archive_Project?sub_confirmation=1';
+const youtubePlaylistUrl =
+	'https://www.youtube.com/playlist?list=PLQowZoIyUibREBdE8UuNSy5B2t5l7RFOi';
+const boothShopUrl = 'https://nikuoosika.booth.pm/';
+---
+
+<section class="recipe-next-actions" aria-labelledby="recipe-next-actions-title">
+	<div class="recipe-container">
+		<header class="recipe-next-actions__header">
+			<p class="section-kicker">NEXT TABLE · WATCH &amp; GOODS</p>
+			<h2 id="recipe-next-actions-title">ごちそうさまの、そのつぎへ。</h2>
+			<p>
+				料理の元になった本編アニメ、新作が届くYouTubeチャンネル、公式BOOTHショップ「大鹿堂」のグッズもあわせてどうぞ。
+			</p>
+		</header>
+
+		<div class="recipe-next-actions__grid">
+			<article class="next-action-card next-action-card--youtube">
+				<p class="next-action-card__kicker">YOUTUBE ANIME</p>
+				<h3>本編アニメと新作をチェック</h3>
+				<p>
+					{episodeTitle
+						? `『${episodeTitle}』の空気やセリフは動画でぜひ。チャンネル登録しておくと、最新話の更新が届きます。`
+						: 'ハミちゃん・ミルちゃん・あくたん・リンスーの食卓を動画で。チャンネル登録で最新話の公開通知が届きます。'}
+				</p>
+				<div class="next-action-card__actions">
+					<a
+						class="pill-button pill-button--coral"
+						href={youtubeChannelSubscribeUrl}
+						target="_blank"
+						rel="noopener noreferrer"
+						data-analytics-event="hami_youtube_subscribe"
+						data-analytics-category="recipe_next_cta"
+						data-analytics-label={contextLabel}
+					>
+						YouTubeチャンネル登録 <span aria-hidden="true">↗</span>
+					</a>
+					{watchUrl ? (
+						<a
+							class="next-action-link"
+							href={watchUrl}
+							target="_blank"
+							rel="noopener noreferrer"
+							data-analytics-event="hami_episode_watch"
+							data-analytics-category="recipe_next_cta"
+							data-analytics-label={contextLabel}
+						>
+							この回の本編を見る <span aria-hidden="true">↗</span>
+						</a>
+					) : (
+						<a
+							class="next-action-link"
+							href={youtubePlaylistUrl}
+							target="_blank"
+							rel="noopener noreferrer"
+							data-analytics-event="hami_playlist_click"
+							data-analytics-category="recipe_next_cta"
+							data-analytics-label={contextLabel}
+						>
+							シリーズ再生リストを見る <span aria-hidden="true">↗</span>
+						</a>
+					)}
+				</div>
+			</article>
+
+			<article class="next-action-card next-action-card--booth">
+				<div class="next-action-card__goods-copy">
+					<p class="next-action-card__kicker">OFFICIAL GOODS · 大鹿堂</p>
+					<h3>公式グッズを机の上へ</h3>
+					<p>
+						A4クリアファイルやキャラクターのアクリルスタンドを、公式BOOTHショップ「大鹿堂」で販売しています。
+					</p>
+					<div class="next-action-card__actions">
+						<a
+							class="pill-button pill-button--chocolate"
+							href={boothShopUrl}
+							target="_blank"
+							rel="noopener noreferrer"
+							data-analytics-event="hami_booth_click"
+							data-analytics-category="recipe_next_cta"
+							data-analytics-label={contextLabel}
+						>
+							BOOTH「大鹿堂」を見る <span aria-hidden="true">↗</span>
+						</a>
+					</div>
+				</div>
+				<div class="next-action-card__goods-thumbs" aria-hidden="true">
+					<HamiImage
+						src="/images/hami/booth/clearfile-trio.avif"
+						alt=""
+						class="next-action-thumb next-action-thumb--file"
+					/>
+					<HamiImage
+						src="/images/hami/booth/acrylic-hami.avif"
+						alt=""
+						class="next-action-thumb next-action-thumb--stand"
+					/>
+				</div>
+			</article>
+		</div>
+
+		<nav class="recipe-next-actions__sublinks" aria-label="ハミちゃんの日常飯 関連ページ">
+			<a href="/hami-preview/">シリーズ特設サイトトップ →</a>
+			{showAllRecipesLink && <a href="/hami-preview/recipes/">おうち再現レシピ一覧 →</a>}
+			<a href={youtubePlaylistUrl} target="_blank" rel="noopener noreferrer">YouTube再生リスト ↗</a>
+			<a href="/hami-preview/fanworks/">二次創作ガイドライン →</a>
+		</nav>
+	</div>
+</section>
+
+<style>
+	.recipe-next-actions {
+		margin-top: 64px;
+		padding: 64px 0 56px;
+		border-top: 1px solid var(--hami-line);
+		background:
+			radial-gradient(circle at 86% 14%, rgba(248, 200, 90, 0.25), transparent 32%),
+			linear-gradient(180deg, rgba(255, 251, 244, 0.96) 0%, #fff4e4 100%);
+	}
+
+	.recipe-next-actions__header {
+		max-width: 680px;
+		margin-bottom: 30px;
+	}
+
+	.recipe-next-actions__header h2 {
+		margin-bottom: 10px;
+		font-size: clamp(1.75rem, 3vw, 2.5rem);
+		color: var(--hami-chocolate);
+	}
+
+	.recipe-next-actions__header p:last-child {
+		margin-bottom: 0;
+		color: var(--hami-muted);
+		font-size: 0.94rem;
+	}
+
+	.recipe-next-actions__grid {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+		gap: 24px;
+	}
+
+	.next-action-card {
+		display: flex;
+		flex-direction: column;
+		justify-content: space-between;
+		gap: 14px;
+		padding: 28px 30px;
+		border: 1px solid rgba(93, 53, 39, 0.14);
+		border-radius: 26px;
+		background: var(--hami-paper);
+		box-shadow: 0 14px 34px rgba(93, 53, 39, 0.08);
+	}
+
+	.next-action-card--youtube {
+		border-top: 6px solid var(--hami-coral);
+	}
+
+	.next-action-card--booth {
+		display: grid;
+		grid-template-columns: minmax(0, 1.15fr) minmax(150px, 0.85fr);
+		align-items: center;
+		gap: 20px;
+		border-top: 6px solid var(--hami-yellow);
+	}
+
+	.next-action-card__kicker {
+		margin-bottom: 6px;
+		color: var(--hami-coral-dark);
+		font-size: 0.7rem;
+		font-weight: 800;
+		letter-spacing: 0.14em;
+	}
+
+	.next-action-card h3 {
+		margin-bottom: 8px;
+		font-size: 1.35rem;
+		color: var(--hami-chocolate);
+	}
+
+	.next-action-card p:not(.next-action-card__kicker) {
+		margin-bottom: 0;
+		color: var(--hami-muted);
+		font-size: 0.9rem;
+		line-height: 1.75;
+	}
+
+	.next-action-card__actions {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 12px 16px;
+		margin-top: 18px;
+	}
+
+	.pill-button--coral {
+		background: var(--hami-coral);
+		color: #fff;
+		box-shadow: 4px 5px 0 rgba(93, 53, 39, 0.18);
+	}
+
+	.pill-button--coral:hover {
+		background: var(--hami-coral-dark);
+	}
+
+	.pill-button--chocolate {
+		background: var(--hami-chocolate);
+		color: var(--hami-cream);
+		box-shadow: 4px 5px 0 rgba(248, 200, 90, 0.75);
+	}
+
+	.pill-button--chocolate:hover {
+		background: #432419;
+	}
+
+	.next-action-link {
+		color: var(--hami-coral-dark);
+		font-size: 0.86rem;
+		font-weight: 800;
+		text-decoration: none;
+		border-bottom: 2px solid rgba(200, 79, 62, 0.35);
+		padding-bottom: 2px;
+	}
+
+	.next-action-link:hover {
+		border-bottom-color: var(--hami-coral-dark);
+	}
+
+	.next-action-card__goods-thumbs {
+		position: relative;
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 10px;
+		align-items: center;
+	}
+
+	.next-action-thumb {
+		width: 100%;
+		aspect-ratio: 1;
+		border: 4px solid #fff;
+		border-radius: 18px;
+		object-fit: cover;
+		background: #fff9ef;
+		box-shadow: 0 10px 24px rgba(93, 53, 39, 0.13);
+	}
+
+	.next-action-thumb--file {
+		transform: rotate(-3deg);
+	}
+
+	.next-action-thumb--stand {
+		transform: rotate(3deg);
+	}
+
+	.recipe-next-actions__sublinks {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px 24px;
+		margin-top: 24px;
+		padding-top: 20px;
+		border-top: 1px dashed rgba(93, 53, 39, 0.18);
+	}
+
+	.recipe-next-actions__sublinks a {
+		color: var(--hami-chocolate);
+		font-size: 0.84rem;
+		font-weight: 800;
+		text-decoration: none;
+	}
+
+	.recipe-next-actions__sublinks a:hover {
+		color: var(--hami-coral-dark);
+		text-decoration: underline;
+		text-underline-offset: 4px;
+	}
+
+	@media (max-width: 900px) {
+		.recipe-next-actions__grid {
+			grid-template-columns: 1fr;
+		}
+	}
+
+	@media (max-width: 600px) {
+		.recipe-next-actions {
+			margin-top: 44px;
+			padding: 46px 0 42px;
+		}
+
+		.next-action-card {
+			padding: 22px 20px;
+		}
+
+		.next-action-card--booth {
+			grid-template-columns: 1fr;
+		}
+
+		.next-action-card__goods-thumbs {
+			max-width: 240px;
+		}
+	}
+</style>

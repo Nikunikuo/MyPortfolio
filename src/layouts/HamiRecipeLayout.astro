@@ -1,4 +1,5 @@
 ---
+import AnalyticsHead from '../components/AnalyticsHead.astro';
 import '../styles/hami-recipes.css';
 
 type NavigationLink = {
@@ -60,6 +61,7 @@ const absoluteOgImage = new URL(ogImage, Astro.site ?? Astro.url.origin);
 		<meta name="twitter:description" content={description} />
 		<meta name="twitter:image" content={absoluteOgImage} />
 		<title>{title}</title>
+		<AnalyticsHead />
 		{structuredData && (
 			<script
 				type="application/ld+json"
@@ -105,6 +107,8 @@ const absoluteOgImage = new URL(ogImage, Astro.site ?? Astro.url.origin);
 				<a href="/hami-preview/recipes/">全レシピ</a>
 				<a href="/hami-preview/fanworks/">二次創作ガイドライン</a>
 				<a href="/hami-preview/">シリーズ特設サイト</a>
+				<a href="https://nikuoosika.booth.pm/" target="_blank" rel="noopener noreferrer" data-analytics-event="hami_booth_click" data-analytics-category="recipe_footer" data-analytics-label="footer_booth">公式グッズ（BOOTH）</a>
+				<a href="https://www.youtube.com/playlist?list=PLQowZoIyUibREBdE8UuNSy5B2t5l7RFOi" target="_blank" rel="noopener noreferrer" data-analytics-event="hami_playlist_click" data-analytics-category="recipe_footer" data-analytics-label="footer_playlist">YouTube再生リスト</a>
 				<a href="/">NIKU STUDIO</a>
 			</div>
 		</footer>

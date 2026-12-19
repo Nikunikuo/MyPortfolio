@@ -1,4 +1,5 @@
 ---
+import AnalyticsHead from "../components/AnalyticsHead.astro";
 import GhostsNav from "../components/GhostsNav.astro";
 
 interface Props {
@@ -27,6 +28,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
     />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
+    <AnalyticsHead />
 
     <!-- SEO -->
     <title>{title}</title>

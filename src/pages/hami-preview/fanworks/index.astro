@@ -1,5 +1,7 @@
 ---
+import AnalyticsHead from '../../../components/AnalyticsHead.astro';
 import HamiImage from '../../../components/hami/HamiImage.astro';
+import { recipes } from '../../../data/hamiRecipes';
 
 const canonicalPath = '/hami-preview/fanworks/';
 const siteUrl = Astro.site ?? new URL('https://niku.studio');
@@ -67,7 +69,7 @@ const structuredData = {
 				url: new URL('/hami-preview/', siteUrl).toString(),
 			},
 			datePublished: '2026-07-19',
-			dateModified: '2026-07-19',
+			dateModified: '2026-12-19',
 		},
 		{
 			'@type': 'FAQPage',
@@ -142,6 +144,7 @@ const structuredData = {
 			rel="stylesheet"
 		/>
 		<title>{pageTitle}</title>
+		<AnalyticsHead />
 		<meta property="og:type" content="website" />
 		<meta property="og:site_name" content="ハミちゃんの日常飯" />
 		<meta property="og:locale" content="ja_JP" />
@@ -182,7 +185,7 @@ const structuredData = {
 					<p class="eyebrow">FANWORK GUIDELINES</p>
 					<h1 id="fanwork-title">二次創作、<br />おかわり大歓迎です。</h1>
 					<p>
-						ハミちゃん、ミルちゃん、あくたんを好きになってくれた気持ちから生まれる、
+						ハミちゃん、ミルちゃん、あくたん、林素（リン・スー）を好きになってくれた気持ちから生まれる、
 						イラスト、漫画、小説、動画、配信、<span class="phrase-keep">AI作品などを歓迎します。</span>
 					</p>
 					<a class="utensil-link" href="#quick-check">まず早見表を確認する</a>
@@ -366,7 +369,7 @@ const structuredData = {
 				</div>
 				<nav aria-label="関連ページ">
 					<a class="utensil-link utensil-link--light" href="/hami-preview/">特設サイトへ戻る</a>
-					<a class="utensil-link utensil-link--light" href="/hami-preview/recipes/">全14品のレシピ</a>
+					<a class="utensil-link utensil-link--light" href="/hami-preview/recipes/">全{recipes.length}品のレシピ</a>
 				</nav>
 			</section>
 		</main>

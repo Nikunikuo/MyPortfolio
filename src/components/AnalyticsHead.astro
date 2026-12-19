@@ -1,0 +1,72 @@
+---
+import { analyticsConfig } from '../config/analytics';
+
+const { gaMeasurementId, gscVerification } = analyticsConfig;
+---
+
+{gscVerification && (
+	<meta name="google-site-verification" content={gscVerification} />
+)}
+
+{gaMeasurementId && (
+	<>
+		<script
+			async
+			src={`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(gaMeasurementId)}`}
+		></script>
+		<script is:inline define:vars={{ gaMeasurementId }}>
+			(() => {
+				window.dataLayer = window.dataLayer || [];
+				if (typeof window.gtag !== 'function') {
+					window.gtag = function gtag() {
+						window.dataLayer.push(arguments);
+					};
+				}
+
+				if (!window.__nikuGaInitialized) {
+					window.__nikuGaInitialized = true;
+					window.gtag('js', new Date());
+					window.gtag('config', gaMeasurementId, {
+						send_page_view: false,
+					});
+
+					const sendPageView = () => {
+						const locationKey = `${window.location.pathname}${window.location.search}`;
+						if (window.__nikuGaLastPath === locationKey) return;
+						window.__nikuGaLastPath = locationKey;
+						window.gtag('event', 'page_view', {
+							page_title: document.title,
+							page_location: window.location.href,
+							page_path: locationKey,
+						});
+					};
+
+					document.addEventListener('astro:page-load', sendPageView);
+					if (document.readyState === 'loading') {
+						document.addEventListener('DOMContentLoaded', sendPageView, { once: true });
+					} else {
+						sendPageView();
+					}
+
+					document.addEventListener('click', (event) => {
+						const target = event.target instanceof Element
+							? event.target.closest('[data-analytics-event]')
+							: null;
+						if (!target) return;
+						const eventName = target.getAttribute('data-analytics-event');
+						if (!eventName) return;
+						const label = target.getAttribute('data-analytics-label') || undefined;
+						const category = target.getAttribute('data-analytics-category') || undefined;
+						const href = target instanceof HTMLAnchorElement ? target.href : undefined;
+						window.gtag('event', eventName, {
+							event_category: category,
+							event_label: label,
+							link_url: href,
+							page_path: window.location.pathname,
+						});
+					});
+				}
+			})();
+		</script>
+	</>
+)}

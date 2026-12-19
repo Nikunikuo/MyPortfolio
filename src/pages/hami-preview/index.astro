@@ -1,4 +1,5 @@
 ---
+import AnalyticsHead from '../../components/AnalyticsHead.astro';
 import HamiImage from '../../components/hami/HamiImage.astro';
 import { recipes } from '../../data/hamiRecipes';
 
@@ -125,6 +126,7 @@ const episodes = [
 		image: '/images/hami/episodes/-sxfuDfWgAg.avif',
 		copy: 'あくたんの家に招かれたハミとミル。三人分の煮込みハンバーグに、意外な素顔がのぞく。',
 		youtubeId: '-sxfuDfWgAg',
+		recipeHref: '/hami-preview/recipes/akutan-stewed-hamburg/',
 	},
 	{
 		no: 'PARFAIT',
@@ -144,6 +146,7 @@ const episodes = [
 		image: '/images/hami/episodes/XY7RDIplJZg.avif',
 		copy: '同じカツ丼を頼んだはずのミルとあくたん。卵とじとソース、思わぬすれ違いの食堂回。',
 		youtubeId: 'XY7RDIplJZg',
+		recipeHref: '/hami-preview/recipes/twin-katsudon/',
 	},
 	{
 		no: 'TRIAL',
@@ -162,6 +165,7 @@ const episodes = [
 		image: '/images/hami/episodes/mSerpmgt3QI.avif',
 		copy: '財布探しで知り合った飯店の店主・林素。ハミはお礼のチャーハンをごちそうになる。',
 		youtubeId: 'mSerpmgt3QI',
+		recipeHref: '/hami-preview/recipes/linsu-egg-chahan/',
 	},
 	{
 		no: 'YAKISOBA',
@@ -171,6 +175,7 @@ const episodes = [
 		image: '/images/hami/episodes/DjfHjLy1CG0.avif',
 		copy: '回転テーブルに並ぶカタ焼きそば。四人で分けるはずが、食べる順番をめぐって大騒ぎ。',
 		youtubeId: 'DjfHjLy1CG0',
+		recipeHref: '/hami-preview/recipes/kaiten-katayakisoba/',
 	},
 	{
 		no: 'CURRY',
@@ -254,6 +259,7 @@ const episodes = [
 		image: '/images/hami/episodes/On2j6cLnock.avif',
 		copy: 'フライパンでホットケーキを返したいハミちゃんに、リンスーの拳法特訓。座布団が飛び、ホットケーキも飛ぶ。',
 		youtubeId: 'On2j6cLnock',
+		recipeHref: '/hami-preview/recipes/flying-hotcake/',
 	},
 	{
 		no: 'HAKATA',
@@ -265,11 +271,38 @@ const episodes = [
 		youtubeId: 'JhQOreeJBo8',
 		pageHref: '/hami-preview/hakata/',
 		recipeHref: '/hami-preview/recipes/hakata-gourmet/',
+	},
+	{
+		no: 'ODEN',
+		episodeNumberUnconfirmed: true,
+		title: 'コンビニおでん運搬編',
+		food: 'コンビニおでん',
+		image: '/images/hami/episodes/FYOVKbMo71M.avif',
+		copy: '雪の夜、フチまで出汁がなみなみのコンビニおでんを一滴もこぼさず運ぶ極限ミッション。凍結路面と路地裏のボス猫を越えた先に待つのは。',
+		youtubeId: 'FYOVKbMo71M',
+	},
+	{
+		no: 'MISSION',
+		episodeNumberUnconfirmed: true,
+		title: '深夜2時の極秘潜入ミッション編',
+		food: '深夜のウインナー丼',
+		image: '/images/hami/episodes/h2GPU6QLrAA.avif',
+		copy: '深夜2時、音を出さずに冷蔵庫を目指す三人の極秘潜入。時計を外し、鳴る床を越えたはずが、最後は盛大にウインナーを焼いてしまう。',
+		youtubeId: 'h2GPU6QLrAA',
+		recipeHref: '/hami-preview/recipes/midnight-wiener-don/',
 		isLatest: true,
 	},
 ];
 
 const specials = [
+	{
+		no: 'BEHIND 3',
+		title: 'AIエージェントにFilmora 16を操作させて、AIアニメを1本仕上げてみた',
+		food: 'メイキング',
+		image: '/images/hami/episodes/oo-4TibyV4o.avif',
+		copy: '編集工程までAIエージェントに任せて、ハミちゃんの本編を仕上げる実験回。',
+		youtubeId: 'oo-4TibyV4o',
+	},
 	{
 		no: 'BEHIND 2',
 		title: '制作の裏側：Topview T1 vs Seedance 2.5 ガチ比較編',
@@ -496,7 +529,7 @@ const siteUrl = Astro.site ?? new URL('https://niku.studio');
 const canonicalUrl = new URL('/hami-preview/', siteUrl).toString();
 const pageTitle = 'ハミちゃんの日常飯 | 日常系ごはんアニメ特設サイト';
 const pageDescription =
-	`ハミちゃんの日常飯は、食べることが大好きなハミちゃん、無口で食欲旺盛なミルちゃん、激辛に強く猫舌なあくたんを中心に、中華飯店の店主・林素も食卓を囲む日常系ごはんアニメです。公開済みの本編${mainEpisodeCount}本、広島旅行特別編、対応する家庭向けレシピを案内しています。最新本編は20分の長尺特別編「博多でおなかパンパン！編」です。`;
+	`ハミちゃんの日常飯は、食べることが大好きなハミちゃん、無口で食欲旺盛なミルちゃん、激辛に強く猫舌なあくたんを中心に、中華飯店の店主・林素も食卓を囲む日常系ごはんアニメです。公開済みの本編${mainEpisodeCount}本、広島旅行・博多特別編、対応する家庭向けレシピ全${recipeCount}品を案内しています。最新本編は「${latestEpisode.title}」です。`;
 const pageKeywords = [
 	'ハミちゃんの日常飯',
 	'ハミちゃん',
@@ -552,6 +585,10 @@ const pageKeywords = [
 	'博多ラーメン',
 	'豚骨ラーメン',
 	'イカの姿造り',
+	'コンビニおでん運搬編',
+	'コンビニおでん',
+	'深夜2時の極秘潜入ミッション編',
+	'ウインナー丼',
 ].join(', ');
 const ogImageUrl = new URL('/images/hami/gekikara-card.png', siteUrl).toString();
 const logoUrl = new URL('/images/hami/logo.png', siteUrl).toString();
@@ -646,7 +683,7 @@ const hamiStructuredData = {
 			},
 			breadcrumb: { '@id': `${canonicalUrl}#breadcrumb` },
 			datePublished: '2026-06-03',
-			dateModified: '2026-12-06',
+			dateModified: '2026-12-19',
 			relatedLink: [
 				new URL('/hami-preview/recipes/', siteUrl).toString(),
 				new URL('/hami-preview/hakata/', siteUrl).toString(),
@@ -845,6 +882,7 @@ const hamiStructuredData = {
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<title>{pageTitle}</title>
+		<AnalyticsHead />
 		<meta property="og:type" content="website" />
 		<meta property="og:url" content={canonicalUrl} />
 		<meta property="og:title" content={pageTitle} />
@@ -857,7 +895,7 @@ const hamiStructuredData = {
 		<meta property="og:image:height" content="720" />
 		<meta property="og:image:alt" content="ハミちゃんの日常飯。ハミちゃん、ミルちゃん、あくたんと激辛ラーメンが描かれたキービジュアル。" />
 		<meta property="og:locale" content="ja_JP" />
-		<meta property="og:updated_time" content="2026-10-09T00:00:00+09:00" />
+		<meta property="og:updated_time" content="2026-12-19T00:00:00+09:00" />
 		<meta name="twitter:card" content="summary_large_image" />
 		<meta name="twitter:site" content="@M1RA_A_Project" />
 		<meta name="twitter:creator" content="@M1RA_A_Project" />
@@ -986,7 +1024,7 @@ const hamiStructuredData = {
 						)}
 						{latestEpisode.recipeHref && (
 							<a class="watch-direct-link" href={latestEpisode.recipeHref}>
-								作中メニュー案内を見る <span aria-hidden="true">→</span>
+								この回のレシピを見る <span aria-hidden="true">→</span>
 							</a>
 						)}
 					</div>
@@ -1122,10 +1160,27 @@ const hamiStructuredData = {
 					</div>
 				</div>
 				<ul class="recipe-dish-ribbon" aria-label="収録レシピ">
-					<li>卵かけご飯</li><li>ナポリタン</li><li>ホットドッグ</li><li>からあげ</li><li>トースト</li>
-					<li>オムライス</li><li>ホットサンド</li><li>たいやき</li><li>プリン</li><li>目玉焼き</li>
-					<li>チレス・エン・ノガーダ</li><li>焼き餃子</li><li>激辛ラーメン</li>
-					<li>ルンダン</li><li><a href="/hami-preview/recipes/favorite-parfait-party/">3人のパフェ</a></li>
+					<li><a href="/hami-preview/recipes/butter-rayu-tkg/">卵かけご飯</a></li>
+					<li><a href="/hami-preview/recipes/kissaten-napolitan/">ナポリタン</a></li>
+					<li><a href="/hami-preview/recipes/cinema-three-hotdogs/">ホットドッグ</a></li>
+					<li><a href="/hami-preview/recipes/karaage-crisp-reheat/">からあげ</a></li>
+					<li><a href="/hami-preview/recipes/double-cheese-ham-toast/">トースト</a></li>
+					<li><a href="/hami-preview/recipes/friendship-fuwatoro-omurice/">オムライス</a></li>
+					<li><a href="/hami-preview/recipes/tuna-tomato-hot-sand/">ホットサンド</a></li>
+					<li><a href="/hami-preview/recipes/dreamy-anko-taiyaki/">たいやき</a></li>
+					<li><a href="/hami-preview/recipes/hardboiled-caramel-pudding/">プリン</a></li>
+					<li><a href="/hami-preview/recipes/fried-egg-breakfast-war/">目玉焼き</a></li>
+					<li><a href="/hami-preview/recipes/chiles-en-nogada-two-ways/">チレス・エン・ノガーダ</a></li>
+					<li><a href="/hami-preview/recipes/ameoto-yaki-gyoza/">焼き餃子</a></li>
+					<li><a href="/hami-preview/recipes/home-spicy-miso-ramen/">激辛ラーメン</a></li>
+					<li><a href="/hami-preview/recipes/nostalgic-rendang/">ルンダン</a></li>
+					<li><a href="/hami-preview/recipes/akutan-stewed-hamburg/">煮込みハンバーグ</a></li>
+					<li><a href="/hami-preview/recipes/favorite-parfait-party/">3人のパフェ</a></li>
+					<li><a href="/hami-preview/recipes/twin-katsudon/">双璧のカツ丼</a></li>
+					<li><a href="/hami-preview/recipes/linsu-egg-chahan/">町中華チャーハン</a></li>
+					<li><a href="/hami-preview/recipes/kaiten-katayakisoba/">カタ焼きそば</a></li>
+					<li><a href="/hami-preview/recipes/flying-hotcake/">厚焼きホットケーキ</a></li>
+					<li><a href="/hami-preview/recipes/midnight-wiener-don/">深夜のウインナー丼</a></li>
 				</ul>
 			</section>
 
@@ -1138,7 +1193,15 @@ const hamiStructuredData = {
 							三人とごはんを詰め込んだクリアファイルと、机の上で待ってくれるアクリルスタンド。
 							公式BOOTHショップ「大鹿堂」で販売中です。
 						</p>
-						<a class="goods-shop-link" href={boothShopUrl} target="_blank" rel="noreferrer">
+						<a
+							class="goods-shop-link"
+							href={boothShopUrl}
+							target="_blank"
+							rel="noreferrer"
+							data-analytics-event="hami_booth_click"
+							data-analytics-category="hami_preview"
+							data-analytics-label="goods_section_main"
+						>
 							<span><small>OFFICIAL BOOTH SHOP</small><strong>大鹿堂で全商品を見る</strong></span>
 							<b aria-hidden="true">↗</b>
 						</a>
@@ -3195,12 +3258,28 @@ const hamiStructuredData = {
 		gap: 0;
 		margin: 0;
 		padding: 0;
-		overflow: hidden;
+		overflow-x: auto;
+		overflow-y: hidden;
+		scrollbar-width: none;
 		background: var(--butter);
 		color: var(--chili-dark);
 		border-top: 4px solid rgba(255, 255, 255, 0.85);
 		list-style: none;
 		white-space: nowrap;
+	}
+
+	.recipe-dish-ribbon::-webkit-scrollbar {
+		display: none;
+	}
+
+	.recipe-dish-ribbon a {
+		color: inherit;
+		text-decoration: none;
+	}
+
+	.recipe-dish-ribbon a:hover {
+		text-decoration: underline;
+		text-underline-offset: 3px;
 	}
 
 	.recipe-dish-ribbon li {

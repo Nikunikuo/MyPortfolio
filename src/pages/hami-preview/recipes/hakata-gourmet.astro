@@ -1,5 +1,6 @@
 ---
 import HamiImage from '../../../components/hami/HamiImage.astro';
+import HamiRecipeNextActions from '../../../components/hami/HamiRecipeNextActions.astro';
 import HamiRecipeLayout from '../../../layouts/HamiRecipeLayout.astro';
 
 const canonicalPath = '/hami-preview/recipes/hakata-gourmet/';
@@ -262,4 +263,10 @@ const structuredData = {
 			</div>
 		</div>
 	</section>
+
+	<HamiRecipeNextActions
+		contextLabel="hakata-gourmet"
+		episodeTitle="博多でおなかパンパン！編"
+		watchUrl={youtubeUrl}
+	/>
 </HamiRecipeLayout>

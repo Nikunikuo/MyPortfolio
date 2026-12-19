@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import HamiCharacterNote from '../../../components/hami/HamiCharacterNote.astro';
 import HamiImage from '../../../components/hami/HamiImage.astro';
 import HamiParfaitMenu from '../../../components/hami/HamiParfaitMenu.astro';
+import HamiRecipeNextActions from '../../../components/hami/HamiRecipeNextActions.astro';
 import HamiRecipeLayout from '../../../layouts/HamiRecipeLayout.astro';
 import {
 	episodeImagePath,
@@ -33,10 +34,19 @@ const next = index < recipes.length - 1 ? recipes[index + 1] : undefined;
 const canonicalPath = recipePath(recipe.slug);
 const heroImage = episodeImagePath(recipe.slug, 'hero.jpg');
 const heroSocialImage = episodeSocialImagePath(recipe.slug, 'hero.jpg');
-const title = `${recipe.dishTitle}の作り方 | ハミちゃんの日常飯`;
+const title = recipe.meta.seoTitle ?? `${recipe.dishTitle}の作り方 | ハミちゃんの日常飯`;
 const youtubeId = recipe.meta.youtubeId;
 const releaseLabel = recipe.meta.releaseLabel ?? 'YouTube公開準備中';
-const description = `${recipe.episodeTitle}「${recipe.dishTitle}」を家庭で再現する材料と8つの手順。${recipe.time}、${recipe.servings}。${youtubeId ? '本編動画も掲載。' : isParfait ? '3人それぞれのパフェをイラストとともに紹介。' : `本編は${releaseLabel}。`}`;
+const description =
+	recipe.meta.seoDescription ??
+	`${recipe.episodeTitle}「${recipe.dishTitle}」を家庭で再現する材料と8つの手順。${recipe.time}、${recipe.servings}。${youtubeId ? '本編動画も掲載。' : isParfait ? '3人それぞれのパフェをイラストとともに紹介。' : `本編は${releaseLabel}。`}`;
+const heroBadge =
+	recipe.meta.badgeLabel ??
+	(isParfait
+		? 'PARFAIT PARTY'
+		: `EPISODE ${String(recipe.meta.episodeNumber).padStart(2, '0')}`);
+const formatQuote = (raw: string) =>
+	raw.startsWith('「') && raw.endsWith('」') ? raw : `「${raw}」`;
 
 const generatedRoot = join(
 	process.cwd(),
@@ -100,6 +110,10 @@ const structuredData = [
 			url: new URL('/', Astro.site ?? Astro.url.origin).href,
 		},
 		recipeYield: `${recipe.servings}・${recipe.yield}`,
+		...(recipe.meta.totalTimeIso ? { totalTime: recipe.meta.totalTimeIso } : {}),
+		...(recipe.meta.recipeCategory ? { recipeCategory: recipe.meta.recipeCategory } : {}),
+		...(recipe.meta.recipeCuisine ? { recipeCuisine: recipe.meta.recipeCuisine } : {}),
+		...(recipe.meta.keywords?.length ? { keywords: recipe.meta.keywords.join(', ') } : {}),
 		recipeIngredient: recipe.ingredientGroups.flatMap((group) =>
 			group.items.map((item) => `${item.amount} ${item.name}`)
 		),
@@ -173,7 +187,7 @@ const structuredData = [
 		<header class="recipe-detail-hero recipe-container">
 			<div class="recipe-detail-hero__image">
 				<HamiImage src={heroImage} alt={isParfait ? 'ハミちゃん、ミルちゃん、あくたんと3種類のパフェ。既存のGPT-image-2制作イラスト' : `${recipe.dishTitle}の本編カット`} />
-				<span>{isParfait ? 'PARFAIT PARTY' : `EPISODE ${String(recipe.meta.episodeNumber).padStart(2, '0')}`}</span>
+				<span>{heroBadge}</span>
 				{isParfait && <p class="parfait-art-caption">パフェ編の制作イラストより。本編カットではありません。</p>}
 			</div>
 			<div class="recipe-detail-hero__copy">
@@ -319,7 +333,7 @@ const structuredData = [
 										</span>
 									</div>
 									<p>{step.body}</p>
-									{step.quote && <blockquote>「{step.quote}」</blockquote>}
+									{step.quote && <blockquote>{formatQuote(step.quote)}</blockquote>}
 								</div>
 								{stepImage && (
 									<HamiImage src={stepImage} alt={`手順${stepIndex + 1}「${step.title}」の本編カット`} />
@@ -403,7 +417,18 @@ const structuredData = [
 								allowfullscreen
 							></iframe>
 						</div>
-						<p class="recipe-video__fallback"><a href={watchUrl} target="_blank" rel="noopener noreferrer">YouTubeで本編を開く</a></p>
+						<p class="recipe-video__fallback">
+							<a
+								href={watchUrl}
+								target="_blank"
+								rel="noopener noreferrer"
+								data-analytics-event="hami_episode_watch"
+								data-analytics-category="recipe_video"
+								data-analytics-label={recipe.slug}
+							>
+								YouTubeで本編を開く
+							</a>
+						</p>
 					</>
 				) : (
 					<div class="recipe-video__coming-soon" role="status">
@@ -418,7 +443,7 @@ const structuredData = [
 				<HamiImage src={episodeImagePath(recipe.slug, 'ending.jpg')} alt={isParfait ? '3人でパフェを楽しむ、パフェ編の制作イラスト' : `${recipe.episodeTitle}のエンディングカット`} />
 				<div>
 					<p class="section-kicker">AFTER THE MEAL</p>
-					{recipe.endingQuote && <blockquote>「{recipe.endingQuote}」</blockquote>}
+					{recipe.endingQuote && <blockquote>{formatQuote(recipe.endingQuote)}</blockquote>}
 					<p>{recipe.endingText}</p>
 					{endingComment && (
 						<HamiCharacterNote character={endingComment.character} text={endingComment.text} slotName="ending" compact />
@@ -426,6 +451,12 @@ const structuredData = [
 				</div>
 			</section>
 		</div>
+
+		<HamiRecipeNextActions
+			contextLabel={recipe.slug}
+			episodeTitle={recipe.episodeTitle}
+			watchUrl={watchUrl}
+		/>
 
 		<nav class="recipe-pagination recipe-container" aria-label="前後のレシピ">
 			{previous ? (

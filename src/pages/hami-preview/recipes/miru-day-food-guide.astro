@@ -1,5 +1,6 @@
 ---
 import HamiImage from '../../../components/hami/HamiImage.astro';
+import HamiRecipeNextActions from '../../../components/hami/HamiRecipeNextActions.astro';
 import HamiRecipeLayout from '../../../layouts/HamiRecipeLayout.astro';
 
 const canonicalPath = '/hami-preview/recipes/miru-day-food-guide/';
@@ -202,4 +203,10 @@ const structuredData = {
 			</div>
 		</div>
 	</section>
+
+	<HamiRecipeNextActions
+		contextLabel="miru-day-food-guide"
+		episodeTitle="ミルちゃんの1日編"
+		watchUrl={youtubeUrl}
+	/>
 </HamiRecipeLayout>
