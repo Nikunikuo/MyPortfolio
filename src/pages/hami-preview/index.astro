@@ -290,6 +290,29 @@ const episodes = [
 		copy: '深夜2時、音を出さずに冷蔵庫を目指す三人の極秘潜入。時計を外し、鳴る床を越えたはずが、最後は盛大にウインナーを焼いてしまう。',
 		youtubeId: 'h2GPU6QLrAA',
 		recipeHref: '/hami-preview/recipes/midnight-wiener-don/',
+	},
+	{
+		no: 'RICE',
+		episodeNumberUnconfirmed: true,
+		title: '聖夜の白ごはん編',
+		food: 'バター醤油のステーキ丼',
+		image: '/images/hami/episodes/w6ghohY_Mc0.avif',
+		copy: '本番より一週間早いクリスマスパーティー。お客さんのリンスーがごちそうを前にベルを鳴らして頼んだのは、白いごはんだった。',
+		youtubeId: 'w6ghohY_Mc0',
+		recipeHref: '/hami-preview/recipes/garlic-butter-steak-don/',
+	},
+	{
+		no: 'XMAS',
+		episodeNumberUnconfirmed: true,
+		title: 'かぶりつきクリスマス編',
+		food: '七面鳥のローストといちごサンタのケーキ',
+		image: '/images/hami/episodes/7wW70qR-wKw.avif',
+		copy: '四人で同時に骨付き肉へかぶりつきたい。七面鳥を焼くハミちゃんとリンスー、内緒のケーキを作るあくたんとミルちゃんのクリスマス当日。',
+		youtubeId: '7wW70qR-wKw',
+		recipeHref: '/hami-preview/recipes/herb-butter-roast-legs/',
+		recipeLabel: 'ハーブバターローストのレシピを見る',
+		secondRecipeHref: '/hami-preview/recipes/strawberry-santa-cake/',
+		secondRecipeLabel: 'いちごサンタのケーキのレシピを見る',
 		isLatest: true,
 	},
 ];
@@ -589,6 +612,12 @@ const pageKeywords = [
 	'コンビニおでん',
 	'深夜2時の極秘潜入ミッション編',
 	'ウインナー丼',
+	'聖夜の白ごはん編',
+	'ステーキ丼',
+	'かぶりつきクリスマス編',
+	'クリスマス',
+	'七面鳥',
+	'クリスマスケーキ',
 ].join(', ');
 const ogImageUrl = new URL('/images/hami/gekikara-card.png', siteUrl).toString();
 const logoUrl = new URL('/images/hami/logo.png', siteUrl).toString();
@@ -683,7 +712,7 @@ const hamiStructuredData = {
 			},
 			breadcrumb: { '@id': `${canonicalUrl}#breadcrumb` },
 			datePublished: '2026-06-03',
-			dateModified: '2026-12-19',
+			dateModified: '2026-12-25',
 			relatedLink: [
 				new URL('/hami-preview/recipes/', siteUrl).toString(),
 				new URL('/hami-preview/hakata/', siteUrl).toString(),
@@ -895,7 +924,7 @@ const hamiStructuredData = {
 		<meta property="og:image:height" content="720" />
 		<meta property="og:image:alt" content="ハミちゃんの日常飯。ハミちゃん、ミルちゃん、あくたんと激辛ラーメンが描かれたキービジュアル。" />
 		<meta property="og:locale" content="ja_JP" />
-		<meta property="og:updated_time" content="2026-12-19T00:00:00+09:00" />
+		<meta property="og:updated_time" content="2026-12-25T00:00:00+09:00" />
 		<meta name="twitter:card" content="summary_large_image" />
 		<meta name="twitter:site" content="@M1RA_A_Project" />
 		<meta name="twitter:creator" content="@M1RA_A_Project" />
@@ -1024,7 +1053,12 @@ const hamiStructuredData = {
 						)}
 						{latestEpisode.recipeHref && (
 							<a class="watch-direct-link" href={latestEpisode.recipeHref}>
-								この回のレシピを見る <span aria-hidden="true">→</span>
+								{latestEpisode.recipeLabel ?? 'この回のレシピを見る'} <span aria-hidden="true">→</span>
+							</a>
+						)}
+						{latestEpisode.secondRecipeHref && (
+							<a class="watch-direct-link" href={latestEpisode.secondRecipeHref}>
+								{latestEpisode.secondRecipeLabel} <span aria-hidden="true">→</span>
 							</a>
 						)}
 					</div>
@@ -1181,6 +1215,9 @@ const hamiStructuredData = {
 					<li><a href="/hami-preview/recipes/kaiten-katayakisoba/">カタ焼きそば</a></li>
 					<li><a href="/hami-preview/recipes/flying-hotcake/">厚焼きホットケーキ</a></li>
 					<li><a href="/hami-preview/recipes/midnight-wiener-don/">深夜のウインナー丼</a></li>
+					<li><a href="/hami-preview/recipes/garlic-butter-steak-don/">バター醤油ステーキ丼</a></li>
+					<li><a href="/hami-preview/recipes/herb-butter-roast-legs/">ハーブバターロースト</a></li>
+					<li><a href="/hami-preview/recipes/strawberry-santa-cake/">いちごサンタのケーキ</a></li>
 				</ul>
 			</section>
 

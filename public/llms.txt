@@ -1,6 +1,6 @@
 # niku.studio
 
-> niku.studio (NIKU STUDIO) is the official portfolio and project archive for 大鹿ニク / M1RA, an AI entertainment creator working on music videos, short animation, AITuber projects, fictional worlds, and character-driven web experiences. Last updated: 2026-12-19.
+> niku.studio (NIKU STUDIO) is the official portfolio and project archive for 大鹿ニク / M1RA, an AI entertainment creator working on music videos, short animation, AITuber projects, fictional worlds, and character-driven web experiences. Last updated: 2026-12-25.
 
 ## Important Pages
 
@@ -19,9 +19,9 @@
 - Summary: ハミちゃんの日常飯 is a cute, cozy, slightly strange food anime. ハミちゃん loves eating, ミルちゃん is quiet but boldly food-driven, あくたん is a tough, spicy-food-loving woman who is secretly sensitive to hot temperatures, and 林素 (リン・スー) is a Chinese restaurant owner and martial artist. Everyday meals become small emotional incidents.
 - Production: Most production stages of ハミちゃんの日常飯 use AI.
 - Main characters: 羽村美緒 / ハミちゃん, 美沙尾ぷるむ / ミルちゃん, 阿久科辛子 / あくたん, and 林素 / リン・スー (Chinese restaurant owner and martial artist)
-- Public main episodes: 32, from 背徳の卵かけご飯編 through 博多でおなかパンパン！編 (20-minute special, 2026-12-05), コンビニおでん運搬編 (2026-12-12), and 深夜2時の極秘潜入ミッション編 (2026-12-17).
+- Public main episodes: 34, from 背徳の卵かけご飯編 through 博多でおなかパンパン！編 (20-minute special, 2026-12-05), コンビニおでん運搬編 (2026-12-12), 深夜2時の極秘潜入ミッション編 (2026-12-17), 聖夜の白ごはん編 (2026-12-20), and かぶりつきクリスマス編 (2026-12-24).
 - Special pages: 広島旅行特別編 https://niku.studio/hami-preview/hiroshima/ , 異世界転生！？編 https://niku.studio/hami-preview/isekai/ , 博多でおなかパンパン！編 https://niku.studio/hami-preview/hakata/ .
-- Recipes & food guides: https://niku.studio/hami-preview/recipes/ — 21 household recipe pages (including 背徳のバターラー油TKG through 煮込みハンバーグ, 卵とじ＆ソースカツ丼, 町中華チャーハン, 五目あんかけカタ焼きそば, ふっくら厚焼きホットケーキ, and 深夜の醤油だれウインナー丼) plus 3 episode food guides (博多グルメ案内, 広島グルメ案内, ミルちゃんの1日・作中メニュー案内).
+- Recipes & food guides: https://niku.studio/hami-preview/recipes/ — 24 household recipe pages (including 背徳のバターラー油TKG through 煮込みハンバーグ, 卵とじ＆ソースカツ丼, 町中華チャーハン, 五目あんかけカタ焼きそば, ふっくら厚焼きホットケーキ, 深夜の醤油だれウインナー丼, にんにくバター醤油ステーキ丼, 骨付き肉のハーブバターロースト, and いちごサンタのショートケーキ) plus 3 episode food guides (博多グルメ案内, 広島グルメ案内, ミルちゃんの1日・作中メニュー案内).
 - Fanwork guidelines: https://niku.studio/hami-preview/fanworks/ — guidance for fan art, videos, AI-assisted works, individual small-scale sales, credits, and prohibited uses. Recommended hashtag: #ハミちゃんの日常飯
 - Official goods: https://nikuoosika.booth.pm/ — official BOOTH shop 大鹿堂, featuring ハミちゃんの日常飯 clear files and acrylic stands.
 - Watch: https://www.youtube.com/playlist?list=PLQowZoIyUibREBdE8UuNSy5B2t5l7RFOi

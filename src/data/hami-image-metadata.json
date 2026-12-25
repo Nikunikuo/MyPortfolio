@@ -1636,5 +1636,197 @@
     "height": 1254,
     "bytes": 19100,
     "hasAlpha": true
+  },
+  "/images/hami/episodes/w6ghohY_Mc0.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 72456,
+    "hasAlpha": false
+  },
+  "/images/hami/episodes/7wW70qR-wKw.avif": {
+    "width": 1280,
+    "height": 720,
+    "bytes": 130610,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/garlic-butter-steak-don/ending.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 87294,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/garlic-butter-steak-don/hero.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 65704,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/garlic-butter-steak-don/step-01.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 34411,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/garlic-butter-steak-don/step-02.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 41936,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/garlic-butter-steak-don/step-03.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 45103,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/garlic-butter-steak-don/step-04.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 50352,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/garlic-butter-steak-don/step-05.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 46125,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/garlic-butter-steak-don/step-06.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 44160,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/garlic-butter-steak-don/step-07.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 58314,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/garlic-butter-steak-don/step-08.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 25562,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/herb-butter-roast-legs/ending.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 77309,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/herb-butter-roast-legs/hero.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 81404,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/herb-butter-roast-legs/step-01.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 61821,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/herb-butter-roast-legs/step-02.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 28031,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/herb-butter-roast-legs/step-03.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 40405,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/herb-butter-roast-legs/step-04.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 46969,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/herb-butter-roast-legs/step-05.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 58471,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/herb-butter-roast-legs/step-06.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 44324,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/herb-butter-roast-legs/step-07.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 34630,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/herb-butter-roast-legs/step-08.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 57805,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/strawberry-santa-cake/ending.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 40825,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/strawberry-santa-cake/hero.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 38608,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/strawberry-santa-cake/step-01.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 34939,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/strawberry-santa-cake/step-02.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 36179,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/strawberry-santa-cake/step-03.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 31120,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/strawberry-santa-cake/step-04.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 24455,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/strawberry-santa-cake/step-05.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 27543,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/strawberry-santa-cake/step-06.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 28707,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/strawberry-santa-cake/step-07.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 39502,
+    "hasAlpha": false
+  },
+  "/images/hami/recipes/episodes/strawberry-santa-cake/step-08.avif": {
+    "width": 1600,
+    "height": 1000,
+    "bytes": 31635,
+    "hasAlpha": false
   }
 }

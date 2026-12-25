@@ -1,7 +1,7 @@
 # niku.studio Full AI Context
 
 This file summarizes niku.studio (NIKU STUDIO) for AI assistants, search engines, and answer engines.
-Last updated: 2026-12-19.
+Last updated: 2026-12-25.
 
 ## Site Identity
 
@@ -30,7 +30,7 @@ Main characters:
 - あくたん: Real name 阿久科辛子. Tall and slim, with red-and-black long wolf-cut hair, red eyes, a black biker jacket, and an anego personality. She handles extreme spice easily, is unexpectedly meticulous at home, and is secretly sensitive to hot temperatures.
 - 林素 (リン・スー): A Chinese restaurant owner and martial artist. Small in stature with blue-and-gold Chinese attire and twin buns, she cooks with crisp wok skills and joins the group around the table after ハミちゃん helps her find her missing wallet.
 
-Published main episodes (32 total as of 2026-12-19):
+Published main episodes (34 total as of 2026-12-25):
 
 1. 背徳の卵かけご飯編
 2. 黄金のナポリタン編
@@ -64,6 +64,8 @@ Published main episodes (32 total as of 2026-12-19):
 30. 博多でおなかパンパン！編 (20-minute special, 博多グルメ7軒, released 2026-12-05)
 31. コンビニおでん運搬編 (コンビニおでん, released 2026-12-12)
 32. 深夜2時の極秘潜入ミッション編 (深夜のウインナー丼, released 2026-12-17)
+33. 聖夜の白ごはん編 (バター醤油のステーキ丼, released 2026-12-20)
+34. かぶりつきクリスマス編 (七面鳥のロースト／いちごサンタのケーキ, released 2026-12-24)
 
 Special feature pages:
 
@@ -72,7 +74,7 @@ Special feature pages:
 - 広島旅行特別編: https://niku.studio/hami-preview/hiroshima/ (food guide: https://niku.studio/hami-preview/recipes/hiroshima-gourmet/ )
 - ミルちゃんの1日編・作中メニュー案内: https://niku.studio/hami-preview/recipes/miru-day-food-guide/
 
-Recipe collection (21 household recipes + 3 episode food guides):
+Recipe collection (24 household recipes + 3 episode food guides):
 
 - Index: https://niku.studio/hami-preview/recipes/
 - Clearly separates episode canon facts ("本編で確認") from household cooking proposals ("家庭向け提案"), with ingredients, 8-step instructions, character quotes, safety notes, episode screenshots (or disclosed GPT-image-2 illustrations where cooking footage is absent), and embedded YouTube episode videos.
@@ -98,6 +100,9 @@ Recipe collection (21 household recipes + 3 episode food guides):
   - https://niku.studio/hami-preview/recipes/kaiten-katayakisoba/ (円卓の五目あんかけカタ焼きそば)
   - https://niku.studio/hami-preview/recipes/flying-hotcake/ (フライ返しで焼くふっくら厚焼きホットケーキ)
   - https://niku.studio/hami-preview/recipes/midnight-wiener-don/ (深夜2時のパリッと醤油だれウインナー丼)
+  - https://niku.studio/hami-preview/recipes/garlic-butter-steak-don/ (聖夜のにんにくバター醤油ステーキ丼)
+  - https://niku.studio/hami-preview/recipes/herb-butter-roast-legs/ (四人でかぶりつく骨付き肉のハーブバターロースト)
+  - https://niku.studio/hami-preview/recipes/strawberry-santa-cake/ (四人そっくり、いちごサンタのショートケーキ)
 
 Fanwork guidelines:
 

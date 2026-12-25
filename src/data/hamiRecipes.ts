@@ -286,6 +286,48 @@ const recipeMetaBySlug: Record<string, RecipeMeta> = {
 		recipeCuisine: '和食',
 		keywords: ['ウインナー丼 レシピ 簡単', 'ウインナー 醤油だれ 丼', '深夜飯 簡単 10分以内', 'ハミちゃんの日常飯'],
 	},
+	'garlic-butter-steak-don': {
+		episodeNumber: 22,
+		episodeNumberUnconfirmed: true,
+		badgeLabel: 'RICE',
+		youtubeId: 'w6ghohY_Mc0',
+		hasGeneratedMedia: false,
+		seoTitle: 'にんにくバター醤油ステーキ丼の作り方｜フライパンのたれまで味わうレシピ | ハミちゃんの日常飯',
+		seoDescription:
+			'厚切りステーキを焼いた脂でにんにくとバターを熱し、醤油を加えたたれをごはんにかけるステーキ丼の作り方（2人分・約30分）。焼き時間と休ませ方も、『ハミちゃんの日常飯』聖夜の白ごはん編より紹介。',
+		totalTimeIso: 'PT30M',
+		recipeCategory: '丼もの・主食',
+		recipeCuisine: '和食',
+		keywords: ['ステーキ丼 レシピ', 'にんにくバター醤油 ステーキ', 'ステーキ 焼き方 フライパン', 'ハミちゃんの日常飯'],
+	},
+	'herb-butter-roast-legs': {
+		episodeNumber: 23,
+		episodeNumberUnconfirmed: true,
+		badgeLabel: 'XMAS',
+		youtubeId: '7wW70qR-wKw',
+		hasGeneratedMedia: false,
+		seoTitle: '骨付き鶏もも肉のハーブバターローストの作り方｜クリスマスのオーブン料理 | ハミちゃんの日常飯',
+		seoDescription:
+			'骨付き鶏もも肉にローズマリーとタイムのハーブバターを塗り、レモンや野菜とオーブンで焼くローストの作り方（4人分・約1時間20分）。中心温度の確かめ方も、『ハミちゃんの日常飯』かぶりつきクリスマス編より紹介。',
+		totalTimeIso: 'PT1H20M',
+		recipeCategory: '主菜・オーブン料理',
+		recipeCuisine: '洋食',
+		keywords: ['ローストチキンレッグ レシピ', '骨付き鶏もも肉 オーブン', 'ハーブバター チキン', 'クリスマス チキン レシピ', 'ハミちゃんの日常飯'],
+	},
+	'strawberry-santa-cake': {
+		episodeNumber: 23,
+		episodeNumberUnconfirmed: true,
+		badgeLabel: 'XMAS',
+		youtubeId: '7wW70qR-wKw',
+		hasGeneratedMedia: false,
+		seoTitle: 'いちごサンタのショートケーキの作り方｜18cm型のクリスマスケーキ | ハミちゃんの日常飯',
+		seoDescription:
+			'共立てのスポンジを焼き、生クリームといちごで仕上げて、チョコペンで顔を描いたいちごサンタをのせるショートケーキの作り方（18cm型・約2時間）。『ハミちゃんの日常飯』かぶりつきクリスマス編より紹介。',
+		totalTimeIso: 'PT2H',
+		recipeCategory: 'デザート・ケーキ',
+		recipeCuisine: '洋菓子',
+		keywords: ['いちごサンタ 作り方', 'クリスマスケーキ レシピ 18cm', 'ショートケーキ 手作り', 'ハミちゃんの日常飯'],
+	},
 };
 
 export const recipes = [
